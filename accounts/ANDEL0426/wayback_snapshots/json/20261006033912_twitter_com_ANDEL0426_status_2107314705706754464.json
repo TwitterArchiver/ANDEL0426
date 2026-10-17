@@ -1,0 +1,537 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107081146786078720"
+      ],
+      "media_source_tweet_id": [
+        "2107081155828982087"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1390782787301494785",
+          "name": "Touhou Project"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1390782787301494785",
+          "name": "Touhou Project"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1403427158953922560",
+          "name": "Shooting games"
+        }
+      }
+    ],
+    "conversation_id": "2107314705706754464",
+    "created_at": "2026-10-06T03:39:12.000Z",
+    "display_text_range": [
+      0,
+      83
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T04:39:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107314705706754464"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 59,
+          "start": 51,
+          "tag": "秋季例大祭13"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1934279582724816896",
+          "start": 3,
+          "username": "nagix_3a"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/a0ke0qXKw7",
+          "end": 83,
+          "expanded_url": "https://x.com/nagix_3a/status/2107081155828982087/photo/1",
+          "media_key": "3_2107081146786078720",
+          "start": 60,
+          "url": "https://t.co/a0ke0qXKw7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107314705706754464",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2107081146786078720"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 43
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107081155828982087",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @nagix_3a: Cosplay　霧雨魔理沙\n\n「辛気臭い春を返してもらうぜ、死人嬢！」\n\n#秋季例大祭13 https://t.co/a0ke0qXKw7"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2107081146786078720",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT3bI6MbYAAzvPa.jpg",
+        "width": 1338
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107081146786078720"
+          ],
+          "media_source_tweet_id": [
+            "2107081155828982087"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1390782787301494785",
+              "name": "Touhou Project"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1390782787301494785",
+              "name": "Touhou Project"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1403427158953922560",
+              "name": "Shooting games"
+            }
+          }
+        ],
+        "conversation_id": "2107314705706754464",
+        "created_at": "2026-10-06T03:39:12.000Z",
+        "display_text_range": [
+          0,
+          83
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T04:39:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107314705706754464"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 59,
+              "start": 51,
+              "tag": "秋季例大祭13"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1934279582724816896",
+              "start": 3,
+              "username": "nagix_3a"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/a0ke0qXKw7",
+              "end": 83,
+              "expanded_url": "https://x.com/nagix_3a/status/2107081155828982087/photo/1",
+              "media_key": "3_2107081146786078720",
+              "start": 60,
+              "url": "https://t.co/a0ke0qXKw7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107314705706754464",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2107081146786078720"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 43
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107081155828982087",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @nagix_3a: Cosplay　霧雨魔理沙\n\n「辛気臭い春を返してもらうぜ、死人嬢！」\n\n#秋季例大祭13 https://t.co/a0ke0qXKw7"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107081146786078720"
+          ]
+        },
+        "author_id": "1934279582724816896",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1390782787301494785",
+              "name": "Touhou Project"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1390782787301494785",
+              "name": "Touhou Project"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1403427158953922560",
+              "name": "Shooting games"
+            }
+          }
+        ],
+        "conversation_id": "2107081155828982087",
+        "created_at": "2026-10-05T12:11:09.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T13:11:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107081155828982087"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 45,
+              "start": 37,
+              "tag": "秋季例大祭13"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/a0ke0qXKw7",
+              "end": 69,
+              "expanded_url": "https://x.com/nagix_3a/status/2107081155828982087/photo/1",
+              "media_key": "3_2107081146786078720",
+              "start": 46,
+              "url": "https://t.co/a0ke0qXKw7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107081155828982087",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2107081146786078720"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 53,
+          "impression_count": 6518,
+          "like_count": 543,
+          "quote_count": 4,
+          "reply_count": 1,
+          "retweet_count": 43
+        },
+        "reply_settings": "everyone",
+        "text": "Cosplay　霧雨魔理沙\n\n「辛気臭い春を返してもらうぜ、死人嬢！」\n\n#秋季例大祭13 https://t.co/a0ke0qXKw7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n亲人@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 38,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 110,
+                "start": 98,
+                "username": "PoisonN8964"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2107314705706754464",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1573,
+          "following_count": 766,
+          "like_count": 4754,
+          "listed_count": 1,
+          "media_count": 237,
+          "tweet_count": 2398
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-15T15:59:49.000Z",
+        "description": "なぎさと申します/重加工/リアル多忙民/好きなものを好きなだけ🐈‍⬛",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/nagix_3a",
+                "end": 23,
+                "expanded_url": "https://lit.link/nagix_3a",
+                "start": 0,
+                "url": "https://t.co/bRDs0SKFMw"
+              }
+            ]
+          }
+        },
+        "id": "1934279582724816896",
+        "is_identity_verified": false,
+        "location": "返信激激激遅,多忙",
+        "most_recent_tweet_id": "2107252963425362244",
+        "name": "渚@例大祭つ51ab",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934279582724816896/1779452622",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2006934192228323328/cchyn9S__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2246,
+          "following_count": 165,
+          "like_count": 3637,
+          "listed_count": 41,
+          "media_count": 82,
+          "tweet_count": 1761
+        },
+        "url": "https://t.co/bRDs0SKFMw",
+        "username": "nagix_3a",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

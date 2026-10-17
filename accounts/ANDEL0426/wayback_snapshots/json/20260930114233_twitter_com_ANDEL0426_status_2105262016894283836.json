@@ -1,0 +1,383 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2098533033167015937"
+      ],
+      "media_source_tweet_id": [
+        "2098819427290792420"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2105262016894283836",
+    "created_at": "2026-09-30T11:42:33.000Z",
+    "display_text_range": [
+      0,
+      107
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-30T12:42:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2105262016894283836"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1748754518853009410",
+          "start": 3,
+          "username": "izkikimf"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/eevGQAa7qb",
+          "end": 107,
+          "expanded_url": "https://x.com/tomiezequiel15/status/2098819427290792420/video/1",
+          "media_key": "13_2098533033167015937",
+          "start": 84,
+          "url": "https://t.co/eevGQAa7qb"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105262016894283836",
+    "lang": "pt",
+    "media_metadata": [
+      {
+        "media_key": "13_2098533033167015937"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 8170
+    },
+    "referenced_tweets": [
+      {
+        "id": "2104946828387013035",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @izkikimf: To passando por uma mistura de depressão e tesão\nVou gozar e me matar https://t.co/eevGQAa7qb"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 19156,
+        "height": 480,
+        "media_key": "13_2098533033167015937",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2098533033167015937/img/JvBIsPfHhDbat__x.jpg",
+        "public_metrics": {
+          "view_count": 1679145
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2098533033167015937/vid/avc1/360x270/i2P6_t4_xjcJa3xO.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2098533033167015937/vid/avc1/480x360/-Nh2cnuLRLT2-e2M.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2098533033167015937/vid/avc1/640x480/wBNmaABYfhKXgPfX.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2098533033167015937/pl/EIcZuRRBTXZtSYNG.m3u8?v=cfc"
+          }
+        ],
+        "width": 640
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2098533033167015937"
+          ],
+          "media_source_tweet_id": [
+            "2098819427290792420"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2105262016894283836",
+        "created_at": "2026-09-30T11:42:33.000Z",
+        "display_text_range": [
+          0,
+          107
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-30T12:42:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105262016894283836"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1748754518853009410",
+              "start": 3,
+              "username": "izkikimf"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/eevGQAa7qb",
+              "end": 107,
+              "expanded_url": "https://x.com/tomiezequiel15/status/2098819427290792420/video/1",
+              "media_key": "13_2098533033167015937",
+              "start": 84,
+              "url": "https://t.co/eevGQAa7qb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105262016894283836",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "13_2098533033167015937"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 8170
+        },
+        "referenced_tweets": [
+          {
+            "id": "2104946828387013035",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @izkikimf: To passando por uma mistura de depressão e tesão\nVou gozar e me matar https://t.co/eevGQAa7qb"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2098533033167015937"
+          ],
+          "media_source_tweet_id": [
+            "2098819427290792420"
+          ]
+        },
+        "author_id": "1748754518853009410",
+        "conversation_id": "2104946828387013035",
+        "created_at": "2026-09-29T14:50:06.000Z",
+        "display_text_range": [
+          0,
+          93
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-29T15:50:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2104946828387013035"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/eevGQAa7qb",
+              "end": 93,
+              "expanded_url": "https://x.com/tomiezequiel15/status/2098819427290792420/video/1",
+              "media_key": "13_2098533033167015937",
+              "start": 70,
+              "url": "https://t.co/eevGQAa7qb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104946828387013035",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "13_2098533033167015937"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1352,
+          "impression_count": 277137,
+          "like_count": 27370,
+          "quote_count": 228,
+          "reply_count": 103,
+          "retweet_count": 8170
+        },
+        "reply_settings": "everyone",
+        "text": "To passando por uma mistura de depressão e tesão\nVou gozar e me matar https://t.co/eevGQAa7qb"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2098533033167015937"
+          ]
+        },
+        "author_id": "2172799250",
+        "conversation_id": "2098819427290792420",
+        "created_at": "2026-09-12T17:02:00.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-12T18:02:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2098819427290792420"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ANgyU7Uo80",
+              "end": 78,
+              "expanded_url": "https://x.com/tomiezequiel15/status/2098819427290792420/video/1",
+              "media_key": "13_2098533033167015937",
+              "start": 55,
+              "url": "https://t.co/ANgyU7Uo80"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2098819427290792420",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "13_2098533033167015937"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1259,
+          "impression_count": 2207846,
+          "like_count": 18060,
+          "quote_count": 112,
+          "reply_count": 20,
+          "retweet_count": 4605
+        },
+        "reply_settings": "everyone",
+        "text": "la vida cuando aceptas que no perteneces a ningún lado https://t.co/ANgyU7Uo80"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜无性别认同\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 48,
+                "start": 34,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 106,
+                "start": 96,
+                "username": "adCa00414"
+              },
+              {
+                "end": 121,
+                "start": 111,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2105262016894283836",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102977624972853248/F1ibTcqF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1479,
+          "following_count": 687,
+          "like_count": 4123,
+          "listed_count": 1,
+          "media_count": 198,
+          "tweet_count": 1985
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-20T17:09:13.000Z",
+        "description": "Meio esquisita do cabelo vermelho \n19y\n⋆˚꩜｡Sweet cherry pie",
+        "id": "1748754518853009410",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2105260760494408050",
+        "name": "É Kiki 𖦹",
+        "pinned_tweet_id": "2102807094403424757",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1748754518853009410/1789793536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101172499975180288/o1ycsj1__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 343,
+          "following_count": 106,
+          "like_count": 766,
+          "listed_count": 0,
+          "media_count": 77,
+          "tweet_count": 536
+        },
+        "url": "",
+        "username": "izkikimf",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,442 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2104173635753902080"
+      ],
+      "media_source_tweet_id": [
+        "2104173640690679895"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      }
+    ],
+    "conversation_id": "2104212409623945321",
+    "created_at": "2026-09-27T14:11:47.000Z",
+    "display_text_range": [
+      0,
+      85
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-27T15:11:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2104212409623945321"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 61,
+          "start": 55,
+          "tag": "小樽アニパ"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 19,
+          "id": "313130458",
+          "start": 3,
+          "username": "YakumoYukariM14"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/fdW74AmWpi",
+          "end": 85,
+          "expanded_url": "https://x.com/YakumoYukariM14/status/2104173640690679895/photo/1",
+          "media_key": "3_2104173635753902080",
+          "start": 62,
+          "url": "https://t.co/fdW74AmWpi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2104212409623945321",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2104173635753902080"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 23
+    },
+    "referenced_tweets": [
+      {
+        "id": "2104173640690679895",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @YakumoYukariM14: Cosplay/コスプレ\n\n東方Project / 十六夜咲夜\n\n #小樽アニパ https://t.co/fdW74AmWpi"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2104173635753902080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTOGxfjagAADpwG.jpg",
+        "width": 1366
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2104173635753902080"
+          ],
+          "media_source_tweet_id": [
+            "2104173640690679895"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2104212409623945321",
+        "created_at": "2026-09-27T14:11:47.000Z",
+        "display_text_range": [
+          0,
+          85
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-27T15:11:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2104212409623945321"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 61,
+              "start": 55,
+              "tag": "小樽アニパ"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 19,
+              "id": "313130458",
+              "start": 3,
+              "username": "YakumoYukariM14"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/fdW74AmWpi",
+              "end": 85,
+              "expanded_url": "https://x.com/YakumoYukariM14/status/2104173640690679895/photo/1",
+              "media_key": "3_2104173635753902080",
+              "start": 62,
+              "url": "https://t.co/fdW74AmWpi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104212409623945321",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2104173635753902080"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 23
+        },
+        "referenced_tweets": [
+          {
+            "id": "2104173640690679895",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @YakumoYukariM14: Cosplay/コスプレ\n\n東方Project / 十六夜咲夜\n\n #小樽アニパ https://t.co/fdW74AmWpi"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2104173635753902080"
+          ]
+        },
+        "author_id": "313130458",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2104173640690679895",
+        "created_at": "2026-09-27T11:37:44.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-27T12:37:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2104173640690679895"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 40,
+              "start": 34,
+              "tag": "小樽アニパ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/fdW74AmWpi",
+              "end": 64,
+              "expanded_url": "https://x.com/YakumoYukariM14/status/2104173640690679895/photo/1",
+              "media_key": "3_2104173635753902080",
+              "start": 41,
+              "url": "https://t.co/fdW74AmWpi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104173640690679895",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2104173635753902080"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 1019,
+          "like_count": 104,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 23
+        },
+        "reply_settings": "everyone",
+        "text": "Cosplay/コスプレ\n\n東方Project / 十六夜咲夜\n\n #小樽アニパ https://t.co/fdW74AmWpi"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜无性别烟鬼喵｜互fo\n日本語下手desu 好兄弟@yoruheartpath\n非眼熟私信只回口令\n🚪30 纯绿墙外不加v 非得加的话150\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 46,
+                "start": 32,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 92,
+                "start": 82,
+                "username": "adCa00414"
+              },
+              {
+                "end": 107,
+                "start": 97,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "海女美术大学",
+        "most_recent_tweet_id": "2104212409623945321",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102977624972853248/F1ibTcqF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1467,
+          "following_count": 616,
+          "like_count": 3805,
+          "listed_count": 1,
+          "media_count": 185,
+          "tweet_count": 1834
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-06-08T05:49:38.000Z",
+        "description": "多趣味 コスプレ嫌な人はブロック推奨♥@HydrangeaGVB",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 32,
+                "start": 19,
+                "username": "HydrangeaGVB"
+              }
+            ]
+          }
+        },
+        "id": "313130458",
+        "is_identity_verified": false,
+        "location": "北海道 ",
+        "most_recent_tweet_id": "2104192359164760411",
+        "name": "Noire（ノワール）",
+        "pinned_tweet_id": "2076497509808304333",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/313130458/1789308661",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099138448057868288/z-8V8xO5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1001,
+          "following_count": 672,
+          "like_count": 30154,
+          "listed_count": 7,
+          "media_count": 374,
+          "tweet_count": 8293
+        },
+        "url": "",
+        "username": "YakumoYukariM14",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

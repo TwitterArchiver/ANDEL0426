@@ -1,0 +1,361 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2103430700154392576"
+      ],
+      "media_source_tweet_id": [
+        "2103430724305231883"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2103722948901404766",
+    "created_at": "2026-09-26T05:46:50.000Z",
+    "display_text_range": [
+      0,
+      76
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-26T06:46:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2103722948901404766"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 40,
+          "start": 26,
+          "tag": "東方Projectᅠᅠᅠᅠ"
+        },
+        {
+          "end": 48,
+          "start": 42,
+          "tag": "パチュリー"
+        },
+        {
+          "end": 52,
+          "start": 49,
+          "tag": "東方"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1646481240000954370",
+          "start": 3,
+          "username": "uta_kome2248"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/0eMV9FNdfB",
+          "end": 76,
+          "expanded_url": "https://x.com/uta_kome2248/status/2103430724305231883/photo/1",
+          "media_key": "3_2103430700154392576",
+          "start": 53,
+          "url": "https://t.co/0eMV9FNdfB"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2103722948901404766",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2103430700154392576"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 212
+    },
+    "referenced_tweets": [
+      {
+        "id": "2103430724305231883",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @uta_kome2248: パチュリーさん #東方Projectᅠᅠᅠᅠ  #パチュリー #東方 https://t.co/0eMV9FNdfB"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2103430700154392576",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTDjE8xakAA4Di9.jpg",
+        "width": 1449
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2103430700154392576"
+          ],
+          "media_source_tweet_id": [
+            "2103430724305231883"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2103722948901404766",
+        "created_at": "2026-09-26T05:46:50.000Z",
+        "display_text_range": [
+          0,
+          76
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-26T06:46:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2103722948901404766"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 40,
+              "start": 26,
+              "tag": "東方Projectᅠᅠᅠᅠ"
+            },
+            {
+              "end": 48,
+              "start": 42,
+              "tag": "パチュリー"
+            },
+            {
+              "end": 52,
+              "start": 49,
+              "tag": "東方"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1646481240000954370",
+              "start": 3,
+              "username": "uta_kome2248"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/0eMV9FNdfB",
+              "end": 76,
+              "expanded_url": "https://x.com/uta_kome2248/status/2103430724305231883/photo/1",
+              "media_key": "3_2103430700154392576",
+              "start": 53,
+              "url": "https://t.co/0eMV9FNdfB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103722948901404766",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2103430700154392576"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 212
+        },
+        "referenced_tweets": [
+          {
+            "id": "2103430724305231883",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @uta_kome2248: パチュリーさん #東方Projectᅠᅠᅠᅠ  #パチュリー #東方 https://t.co/0eMV9FNdfB"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2103430700154392576"
+          ]
+        },
+        "author_id": "1646481240000954370",
+        "conversation_id": "2103430724305231883",
+        "created_at": "2026-09-25T10:25:39.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-25T11:25:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2103430724305231883"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 22,
+              "start": 8,
+              "tag": "東方Projectᅠᅠᅠᅠ"
+            },
+            {
+              "end": 30,
+              "start": 24,
+              "tag": "パチュリー"
+            },
+            {
+              "end": 34,
+              "start": 31,
+              "tag": "東方"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/0eMV9FNdfB",
+              "end": 58,
+              "expanded_url": "https://x.com/uta_kome2248/status/2103430724305231883/photo/1",
+              "media_key": "3_2103430700154392576",
+              "start": 35,
+              "url": "https://t.co/0eMV9FNdfB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103430724305231883",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2103430700154392576"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 155,
+          "impression_count": 8748,
+          "like_count": 1342,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 212
+        },
+        "reply_settings": "everyone",
+        "text": "パチュリーさん #東方Projectᅠᅠᅠᅠ  #パチュリー #東方 https://t.co/0eMV9FNdfB"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜无性别烟鬼喵｜互fo\n日本語下手desu 好兄弟@yoruheartpath\n非眼熟私信只回口令\n🚪30 纯绿墙外不加v 非得加的话150\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 46,
+                "start": 32,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 92,
+                "start": 82,
+                "username": "adCa00414"
+              },
+              {
+                "end": 107,
+                "start": 97,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "海女美术大学",
+        "most_recent_tweet_id": "2103722948901404766",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102977624972853248/F1ibTcqF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1448,
+          "following_count": 611,
+          "like_count": 3679,
+          "listed_count": 1,
+          "media_count": 177,
+          "tweet_count": 1770
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-04-13T11:51:50.000Z",
+        "description": "雑多| \nマイペースに投稿\npixiv→ https://t.co/ZTSsx3IKnF\n無断転載、使用・AI学習禁止",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/94626034",
+                "end": 44,
+                "expanded_url": "https://www.pixiv.net/users/94626034",
+                "start": 21,
+                "url": "https://t.co/ZTSsx3IKnF"
+              }
+            ]
+          }
+        },
+        "id": "1646481240000954370",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2103430724305231883",
+        "name": "うた",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1646481240000954370/1781517098",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059955897057918978/ZWJjU3Jc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 392,
+          "following_count": 145,
+          "like_count": 1869,
+          "listed_count": 1,
+          "media_count": 117,
+          "tweet_count": 180
+        },
+        "url": "",
+        "username": "uta_kome2248",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

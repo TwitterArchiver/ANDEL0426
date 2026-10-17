@@ -1,0 +1,293 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107045163734573056"
+      ],
+      "media_source_tweet_id": [
+        "2107045199537225880"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2107316007568322902",
+    "created_at": "2026-10-06T03:44:22.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T04:44:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107316007568322902"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1375838646004195338",
+          "start": 3,
+          "username": "ArayaReveries"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/QiXujFptPj",
+          "end": 44,
+          "expanded_url": "https://x.com/ArayaReveries/status/2107045199537225880/photo/1",
+          "media_key": "3_2107045163734573056",
+          "start": 21,
+          "url": "https://t.co/QiXujFptPj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107316007568322902",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2107045163734573056"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 253
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107045199537225880",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ArayaReveries: 🪶 https://t.co/QiXujFptPj"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2107045163734573056",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT26aa4aoAAkdIF.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107045163734573056"
+          ],
+          "media_source_tweet_id": [
+            "2107045199537225880"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2107316007568322902",
+        "created_at": "2026-10-06T03:44:22.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T04:44:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107316007568322902"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1375838646004195338",
+              "start": 3,
+              "username": "ArayaReveries"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/QiXujFptPj",
+              "end": 44,
+              "expanded_url": "https://x.com/ArayaReveries/status/2107045199537225880/photo/1",
+              "media_key": "3_2107045163734573056",
+              "start": 21,
+              "url": "https://t.co/QiXujFptPj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107316007568322902",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2107045163734573056"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 253
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107045199537225880",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ArayaReveries: 🪶 https://t.co/QiXujFptPj"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107045163734573056"
+          ]
+        },
+        "author_id": "1375838646004195338",
+        "conversation_id": "2107045199537225880",
+        "created_at": "2026-10-05T09:48:17.000Z",
+        "display_text_range": [
+          0,
+          1
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T10:48:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107045199537225880"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/QiXujFptPj",
+              "end": 25,
+              "expanded_url": "https://x.com/ArayaReveries/status/2107045199537225880/photo/1",
+              "media_key": "3_2107045163734573056",
+              "start": 2,
+              "url": "https://t.co/QiXujFptPj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107045199537225880",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2107045163734573056"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 185,
+          "impression_count": 11857,
+          "like_count": 1764,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 253
+        },
+        "reply_settings": "everyone",
+        "text": "🪶 https://t.co/QiXujFptPj"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n亲人@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 38,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 110,
+                "start": 98,
+                "username": "PoisonN8964"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2107316007568322902",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1573,
+          "following_count": 766,
+          "like_count": 4766,
+          "listed_count": 1,
+          "media_count": 237,
+          "tweet_count": 2409
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-03-27T15:54:44.000Z",
+        "description": "",
+        "id": "1375838646004195338",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107231509434515739",
+        "name": "兔角",
+        "pinned_tweet_id": "2059622977411641773",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1375838646004195338/1779887536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2080216338954629120/FjYVJM33_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6851,
+          "following_count": 261,
+          "like_count": 4175,
+          "listed_count": 54,
+          "media_count": 496,
+          "tweet_count": 769
+        },
+        "url": "",
+        "username": "ArayaReveries",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

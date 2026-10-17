@@ -1,0 +1,359 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2106366264709173248"
+      ],
+      "media_source_tweet_id": [
+        "2106366414647128540"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2106624609068232715",
+    "created_at": "2026-10-04T05:57:00.000Z",
+    "display_text_range": [
+      0,
+      73
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-04T06:57:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106624609068232715"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 42,
+          "start": 34,
+          "tag": "FemmeFA"
+        },
+        {
+          "end": 49,
+          "start": 43,
+          "tag": "ファムFA"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1119966128464203776",
+          "start": 3,
+          "username": "HUSHIKAGE"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/rgOJbzqApK",
+          "end": 73,
+          "expanded_url": "https://x.com/HUSHIKAGE/status/2106366414647128540/photo/1",
+          "media_key": "3_2106366264709173248",
+          "start": 50,
+          "url": "https://t.co/rgOJbzqApK"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106624609068232715",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2106366264709173248"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2206
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106366414647128540",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @HUSHIKAGE: ファム・スールちゃん　一目惚れだった\n#FemmeFA #ファムFA https://t.co/rgOJbzqApK"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2125,
+        "media_key": "3_2106366264709173248",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTtQ9S7bUAAYgXB.jpg",
+        "width": 1800
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106366264709173248"
+          ],
+          "media_source_tweet_id": [
+            "2106366414647128540"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2106624609068232715",
+        "created_at": "2026-10-04T05:57:00.000Z",
+        "display_text_range": [
+          0,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T06:57:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106624609068232715"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 42,
+              "start": 34,
+              "tag": "FemmeFA"
+            },
+            {
+              "end": 49,
+              "start": 43,
+              "tag": "ファムFA"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1119966128464203776",
+              "start": 3,
+              "username": "HUSHIKAGE"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/rgOJbzqApK",
+              "end": 73,
+              "expanded_url": "https://x.com/HUSHIKAGE/status/2106366414647128540/photo/1",
+              "media_key": "3_2106366264709173248",
+              "start": 50,
+              "url": "https://t.co/rgOJbzqApK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106624609068232715",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2106366264709173248"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2206
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106366414647128540",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @HUSHIKAGE: ファム・スールちゃん　一目惚れだった\n#FemmeFA #ファムFA https://t.co/rgOJbzqApK"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106366264709173248"
+          ]
+        },
+        "author_id": "1119966128464203776",
+        "conversation_id": "2106366414647128540",
+        "created_at": "2026-10-03T12:51:02.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T13:51:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106366414647128540"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 27,
+              "start": 19,
+              "tag": "FemmeFA"
+            },
+            {
+              "end": 34,
+              "start": 28,
+              "tag": "ファムFA"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/rgOJbzqApK",
+              "end": 58,
+              "expanded_url": "https://x.com/HUSHIKAGE/status/2106366414647128540/photo/1",
+              "media_key": "3_2106366264709173248",
+              "start": 35,
+              "url": "https://t.co/rgOJbzqApK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106366414647128540",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2106366264709173248"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2290,
+          "impression_count": 174786,
+          "like_count": 19367,
+          "quote_count": 13,
+          "reply_count": 11,
+          "retweet_count": 2206
+        },
+        "reply_settings": "everyone",
+        "text": "ファム・スールちゃん　一目惚れだった\n#FemmeFA #ファムFA https://t.co/rgOJbzqApK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 38,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 110,
+                "start": 100,
+                "username": "adCa00414"
+              },
+              {
+                "end": 125,
+                "start": 115,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2106624609068232715",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1543,
+          "following_count": 753,
+          "like_count": 4701,
+          "listed_count": 1,
+          "media_count": 229,
+          "tweet_count": 2325
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-04-21T14:08:27.000Z",
+        "description": "illustrator｜『雨森潤奈』イラスト｜2027年1月以降納品のお仕事募集中(全年齢/企業様のみ)｜✉️rsledejouet@gmail.com｜skeb✑https://t.co/7nM9ugDnoM",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "skeb.jp/@HUSHIKAGE",
+                "end": 105,
+                "expanded_url": "https://skeb.jp/@HUSHIKAGE",
+                "start": 82,
+                "url": "https://t.co/7nM9ugDnoM"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "rsledejouet.fanbox.cc",
+                "end": 23,
+                "expanded_url": "http://rsledejouet.fanbox.cc",
+                "start": 0,
+                "url": "https://t.co/Kik2878MYU"
+              }
+            ]
+          }
+        },
+        "id": "1119966128464203776",
+        "is_identity_verified": false,
+        "location": "Prohibit to repost./イラスト使用禁止",
+        "most_recent_tweet_id": "2106607204287820176",
+        "name": "潮崎しの",
+        "pinned_tweet_id": "1791424445049176257",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1119966128464203776/1780508066",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059674118115758081/f3mtjaJd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 57858,
+          "following_count": 166,
+          "like_count": 17422,
+          "listed_count": 462,
+          "media_count": 75,
+          "tweet_count": 7900
+        },
+        "url": "https://t.co/Kik2878MYU",
+        "username": "HUSHIKAGE",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

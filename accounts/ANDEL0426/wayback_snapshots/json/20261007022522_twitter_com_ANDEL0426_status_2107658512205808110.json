@@ -1,0 +1,417 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107601658423422977",
+        "3_2107601658360520704",
+        "3_2107601658431856640"
+      ],
+      "media_source_tweet_id": [
+        "2107601717999378669",
+        "2107601717999378669",
+        "2107601717999378669"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2107658512205808110",
+    "created_at": "2026-10-07T02:25:22.000Z",
+    "display_text_range": [
+      0,
+      45
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T03:25:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107658512205808110"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "821925271716532224",
+          "start": 3,
+          "username": "naga_masanaga"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/v0Z0t1AGlS",
+          "end": 45,
+          "expanded_url": "https://x.com/naga_masanaga/status/2107601717999378669/photo/1",
+          "media_key": "3_2107601658423422977",
+          "start": 22,
+          "url": "https://t.co/v0Z0t1AGlS"
+        },
+        {
+          "display_url": "pic.x.com/v0Z0t1AGlS",
+          "end": 45,
+          "expanded_url": "https://x.com/naga_masanaga/status/2107601717999378669/photo/1",
+          "media_key": "3_2107601658360520704",
+          "start": 22,
+          "url": "https://t.co/v0Z0t1AGlS"
+        },
+        {
+          "display_url": "pic.x.com/v0Z0t1AGlS",
+          "end": 45,
+          "expanded_url": "https://x.com/naga_masanaga/status/2107601717999378669/photo/1",
+          "media_key": "3_2107601658431856640",
+          "start": 22,
+          "url": "https://t.co/v0Z0t1AGlS"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107658512205808110",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2107601658423422977"
+      },
+      {
+        "media_key": "3_2107601658360520704"
+      },
+      {
+        "media_key": "3_2107601658431856640"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 190
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107601717999378669",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @naga_masanaga: 🦊🎀 https://t.co/v0Z0t1AGlS"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2107601658423422977",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT-0irJaMAEOaJt.jpg",
+        "width": 1152
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2107601658360520704",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT-0iq6aYAAW1WY.jpg",
+        "width": 614
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2107601658431856640",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT-0irLa4AABKS0.jpg",
+        "width": 1152
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107601658423422977",
+            "3_2107601658360520704",
+            "3_2107601658431856640"
+          ],
+          "media_source_tweet_id": [
+            "2107601717999378669",
+            "2107601717999378669",
+            "2107601717999378669"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2107658512205808110",
+        "created_at": "2026-10-07T02:25:22.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T03:25:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107658512205808110"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "821925271716532224",
+              "start": 3,
+              "username": "naga_masanaga"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/v0Z0t1AGlS",
+              "end": 45,
+              "expanded_url": "https://x.com/naga_masanaga/status/2107601717999378669/photo/1",
+              "media_key": "3_2107601658423422977",
+              "start": 22,
+              "url": "https://t.co/v0Z0t1AGlS"
+            },
+            {
+              "display_url": "pic.x.com/v0Z0t1AGlS",
+              "end": 45,
+              "expanded_url": "https://x.com/naga_masanaga/status/2107601717999378669/photo/1",
+              "media_key": "3_2107601658360520704",
+              "start": 22,
+              "url": "https://t.co/v0Z0t1AGlS"
+            },
+            {
+              "display_url": "pic.x.com/v0Z0t1AGlS",
+              "end": 45,
+              "expanded_url": "https://x.com/naga_masanaga/status/2107601717999378669/photo/1",
+              "media_key": "3_2107601658431856640",
+              "start": 22,
+              "url": "https://t.co/v0Z0t1AGlS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107658512205808110",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2107601658423422977"
+          },
+          {
+            "media_key": "3_2107601658360520704"
+          },
+          {
+            "media_key": "3_2107601658431856640"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 190
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107601717999378669",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @naga_masanaga: 🦊🎀 https://t.co/v0Z0t1AGlS"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107601658423422977",
+            "3_2107601658360520704",
+            "3_2107601658431856640"
+          ]
+        },
+        "author_id": "821925271716532224",
+        "conversation_id": "2107601717999378669",
+        "created_at": "2026-10-06T22:39:41.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T23:39:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107601717999378669"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/v0Z0t1AGlS",
+              "end": 26,
+              "expanded_url": "https://x.com/naga_masanaga/status/2107601717999378669/photo/1",
+              "media_key": "3_2107601658423422977",
+              "start": 3,
+              "url": "https://t.co/v0Z0t1AGlS"
+            },
+            {
+              "display_url": "pic.x.com/v0Z0t1AGlS",
+              "end": 26,
+              "expanded_url": "https://x.com/naga_masanaga/status/2107601717999378669/photo/1",
+              "media_key": "3_2107601658360520704",
+              "start": 3,
+              "url": "https://t.co/v0Z0t1AGlS"
+            },
+            {
+              "display_url": "pic.x.com/v0Z0t1AGlS",
+              "end": 26,
+              "expanded_url": "https://x.com/naga_masanaga/status/2107601717999378669/photo/1",
+              "media_key": "3_2107601658431856640",
+              "start": 3,
+              "url": "https://t.co/v0Z0t1AGlS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107601717999378669",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2107601658423422977"
+          },
+          {
+            "media_key": "3_2107601658360520704"
+          },
+          {
+            "media_key": "3_2107601658431856640"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 107,
+          "impression_count": 8306,
+          "like_count": 1187,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 190
+        },
+        "reply_settings": "everyone",
+        "text": "🦊🎀 https://t.co/v0Z0t1AGlS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n亲人@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 38,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 110,
+                "start": 98,
+                "username": "PoisonN8964"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2107658512205808110",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1607,
+          "following_count": 781,
+          "like_count": 4871,
+          "listed_count": 1,
+          "media_count": 238,
+          "tweet_count": 2475
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-01-19T03:40:30.000Z",
+        "description": "百合と主従と擬似親子が好きなただの関西人です！【Mail】naga.masanaga0116@gmail.com 【Commission】https://t.co/dF7k5fHcYh【Shop】 https://t.co/uiqJo3vHQ9",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "skeb.jp/@naga_masanaga",
+                "end": 92,
+                "expanded_url": "https://skeb.jp/@naga_masanaga",
+                "start": 69,
+                "url": "https://t.co/dF7k5fHcYh"
+              },
+              {
+                "display_url": "naga-masanaga.booth.pm",
+                "end": 122,
+                "expanded_url": "https://naga-masanaga.booth.pm/",
+                "start": 99,
+                "url": "https://t.co/uiqJo3vHQ9"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/member.php?id=…",
+                "end": 23,
+                "expanded_url": "http://www.pixiv.net/member.php?id=2219278",
+                "start": 0,
+                "url": "https://t.co/OtjamBJflO"
+              }
+            ]
+          }
+        },
+        "id": "821925271716532224",
+        "is_identity_verified": false,
+        "location": "ccc36",
+        "most_recent_tweet_id": "2107602308444090751",
+        "name": "政長🐤紅楼夢J-05ab",
+        "pinned_tweet_id": "2107088140884439238",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/821925271716532224/1704371540",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1351033545448415233/u35ftqI6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 74130,
+          "following_count": 991,
+          "like_count": 44052,
+          "listed_count": 694,
+          "media_count": 902,
+          "tweet_count": 48905
+        },
+        "url": "https://t.co/OtjamBJflO",
+        "username": "naga_masanaga",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

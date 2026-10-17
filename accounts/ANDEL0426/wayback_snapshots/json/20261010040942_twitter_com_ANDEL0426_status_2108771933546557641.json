@@ -1,0 +1,313 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108517402820628480"
+      ],
+      "media_source_tweet_id": [
+        "2108517428745715844"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2108771933546557641",
+    "created_at": "2026-10-10T04:09:42.000Z",
+    "display_text_range": [
+      0,
+      47
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T05:09:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108771933546557641"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 20,
+          "start": 15,
+          "tag": "OCㅤㅤ"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1430130543874613249",
+          "start": 3,
+          "username": "_boukun__"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/7xkyaNOCzV",
+          "end": 47,
+          "expanded_url": "https://x.com/_boukun__/status/2108517428745715844/photo/1",
+          "media_key": "3_2108517402820628480",
+          "start": 24,
+          "url": "https://t.co/7xkyaNOCzV"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108771933546557641",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2108517402820628480"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 223
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108517428745715844",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @_boukun__: #OCㅤㅤ 魔女 https://t.co/7xkyaNOCzV"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2108517402820628480",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUL1aA3aUAAFX0q.jpg",
+        "width": 2083
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108517402820628480"
+          ],
+          "media_source_tweet_id": [
+            "2108517428745715844"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2108771933546557641",
+        "created_at": "2026-10-10T04:09:42.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T05:09:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108771933546557641"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 20,
+              "start": 15,
+              "tag": "OCㅤㅤ"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1430130543874613249",
+              "start": 3,
+              "username": "_boukun__"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/7xkyaNOCzV",
+              "end": 47,
+              "expanded_url": "https://x.com/_boukun__/status/2108517428745715844/photo/1",
+              "media_key": "3_2108517402820628480",
+              "start": 24,
+              "url": "https://t.co/7xkyaNOCzV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108771933546557641",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2108517402820628480"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 223
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108517428745715844",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @_boukun__: #OCㅤㅤ 魔女 https://t.co/7xkyaNOCzV"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108517402820628480"
+          ]
+        },
+        "author_id": "1430130543874613249",
+        "conversation_id": "2108517428745715844",
+        "created_at": "2026-10-09T11:18:24.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T12:18:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108517428745715844"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 5,
+              "start": 0,
+              "tag": "OCㅤㅤ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/7xkyaNOCzV",
+              "end": 32,
+              "expanded_url": "https://x.com/_boukun__/status/2108517428745715844/photo/1",
+              "media_key": "3_2108517402820628480",
+              "start": 9,
+              "url": "https://t.co/7xkyaNOCzV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108517428745715844",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2108517402820628480"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 309,
+          "impression_count": 19113,
+          "like_count": 2763,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 223
+        },
+        "reply_settings": "everyone",
+        "text": "#OCㅤㅤ 魔女 https://t.co/7xkyaNOCzV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n自拍都是高p和本人线下无联系\n亲人@PoisonN8964\n@yaniko3301",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 42,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 66,
+                "start": 55,
+                "username": "yaniko3301"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2108771933546557641",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1659,
+          "following_count": 838,
+          "like_count": 5029,
+          "listed_count": 1,
+          "media_count": 244,
+          "tweet_count": 2595
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-08-24T11:31:14.000Z",
+        "description": "=暴君/黑阳。Thank you for liking my work.\n\n🚫AI。",
+        "id": "1430130543874613249",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108517428745715844",
+        "name": "二重暴君",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1430130543874613249/1765290924",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2083895549175242753/M368p5Uj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1015,
+          "following_count": 491,
+          "like_count": 363,
+          "listed_count": 7,
+          "media_count": 134,
+          "tweet_count": 255
+        },
+        "url": "",
+        "username": "_boukun__",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

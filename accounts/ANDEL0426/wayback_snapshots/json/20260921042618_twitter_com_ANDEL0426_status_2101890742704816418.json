@@ -1,0 +1,346 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2101541640607522816"
+      ],
+      "media_source_tweet_id": [
+        "2101541657649070406"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2101890742704816418",
+    "created_at": "2026-09-21T04:26:18.000Z",
+    "display_text_range": [
+      0,
+      60
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-21T05:26:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2101890742704816418"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 36,
+          "start": 28,
+          "tag": "アコスタ京まふ"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1785565333195288576",
+          "start": 3,
+          "username": "Ramu_rice16"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/gmCxzliTXB",
+          "end": 60,
+          "expanded_url": "https://x.com/Ramu_rice16/status/2101541657649070406/photo/1",
+          "media_key": "3_2101541640607522816",
+          "start": 37,
+          "url": "https://t.co/gmCxzliTXB"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2101890742704816418",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2101541640607522816"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 101
+    },
+    "referenced_tweets": [
+      {
+        "id": "2101541657649070406",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Ramu_rice16: 咲夜さんでいます♡\n #アコスタ京まふ https://t.co/gmCxzliTXB"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2101541640607522816",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSos_NkaYAAHq_8.jpg",
+        "width": 1189
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2101541640607522816"
+          ],
+          "media_source_tweet_id": [
+            "2101541657649070406"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2101890742704816418",
+        "created_at": "2026-09-21T04:26:18.000Z",
+        "display_text_range": [
+          0,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-21T05:26:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2101890742704816418"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 36,
+              "start": 28,
+              "tag": "アコスタ京まふ"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1785565333195288576",
+              "start": 3,
+              "username": "Ramu_rice16"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/gmCxzliTXB",
+              "end": 60,
+              "expanded_url": "https://x.com/Ramu_rice16/status/2101541657649070406/photo/1",
+              "media_key": "3_2101541640607522816",
+              "start": 37,
+              "url": "https://t.co/gmCxzliTXB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2101890742704816418",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2101541640607522816"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 101
+        },
+        "referenced_tweets": [
+          {
+            "id": "2101541657649070406",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Ramu_rice16: 咲夜さんでいます♡\n #アコスタ京まふ https://t.co/gmCxzliTXB"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2101541640607522816"
+          ]
+        },
+        "author_id": "1785565333195288576",
+        "conversation_id": "2101541657649070406",
+        "created_at": "2026-09-20T05:19:10.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-20T06:19:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2101541657649070406"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 19,
+              "start": 11,
+              "tag": "アコスタ京まふ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/gmCxzliTXB",
+              "end": 43,
+              "expanded_url": "https://x.com/Ramu_rice16/status/2101541657649070406/photo/1",
+              "media_key": "3_2101541640607522816",
+              "start": 20,
+              "url": "https://t.co/gmCxzliTXB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2101541657649070406",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2101541640607522816"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 68,
+          "impression_count": 10720,
+          "like_count": 1274,
+          "quote_count": 2,
+          "reply_count": 4,
+          "retweet_count": 101
+        },
+        "reply_settings": "everyone",
+        "text": "咲夜さんでいます♡\n #アコスタ京まふ https://t.co/gmCxzliTXB"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜无性别烟鬼喵｜互fo\n肉便器@xxs1966 好兄弟@yoruheartpath\n非眼熟私信只回口令\n🚪30 纯绿墙外不加v 非得加的话150\n2.0 @adCa00414 3.0 @hamisa414",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 22,
+                "username": "xxs1966"
+              },
+              {
+                "end": 48,
+                "start": 34,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 94,
+                "start": 84,
+                "username": "adCa00414"
+              },
+              {
+                "end": 109,
+                "start": 99,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "海女美术大学",
+        "most_recent_tweet_id": "2101890742704816418",
+        "name": "ADadAD钙",
+        "pinned_tweet_id": "2099893847480562079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092259186067619840/00LCCI8x_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1314,
+          "following_count": 504,
+          "like_count": 2902,
+          "listed_count": 1,
+          "media_count": 140,
+          "tweet_count": 1452
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-01T07:02:17.000Z",
+        "description": "18関西/衣装製作🪡\nHelsing 東方Project KH♡\nｵﾀｸ垢@Ramugohan",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 47,
+                "start": 37,
+                "username": "Ramugohan"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/Ramurice16",
+                "end": 23,
+                "expanded_url": "https://lit.link/Ramurice16",
+                "start": 0,
+                "url": "https://t.co/vVJZHc03Yk"
+              }
+            ]
+          }
+        },
+        "id": "1785565333195288576",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2101847962477601126",
+        "name": "らむねごはん",
+        "pinned_tweet_id": "1984531777210499467",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1785565333195288576/1775403645",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1984617781623734279/UXH2iLq0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 16651,
+          "following_count": 490,
+          "like_count": 17301,
+          "listed_count": 74,
+          "media_count": 471,
+          "tweet_count": 7528
+        },
+        "url": "https://t.co/vVJZHc03Yk",
+        "username": "Ramu_rice16",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,326 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108562149056647168"
+      ],
+      "media_source_tweet_id": [
+        "2108562159030677766"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2108771827653001522",
+    "created_at": "2026-10-10T04:09:17.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T05:09:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108771827653001522"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 20,
+          "start": 15,
+          "tag": "鏡音リン"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1914720392423596032",
+          "start": 3,
+          "username": "AmelCola_"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/iKcENzFQTI",
+          "end": 44,
+          "expanded_url": "https://x.com/AmelCola_/status/2108562159030677766/photo/1",
+          "media_key": "3_2108562149056647168",
+          "start": 21,
+          "url": "https://t.co/iKcENzFQTI"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108771827653001522",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2108562149056647168"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 454
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108562159030677766",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @AmelCola_: #鏡音リン https://t.co/iKcENzFQTI"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1446,
+        "media_key": "3_2108562149056647168",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUMeGllbEAAuTf1.jpg",
+        "width": 964
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108562149056647168"
+          ],
+          "media_source_tweet_id": [
+            "2108562159030677766"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2108771827653001522",
+        "created_at": "2026-10-10T04:09:17.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T05:09:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108771827653001522"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 20,
+              "start": 15,
+              "tag": "鏡音リン"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1914720392423596032",
+              "start": 3,
+              "username": "AmelCola_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/iKcENzFQTI",
+              "end": 44,
+              "expanded_url": "https://x.com/AmelCola_/status/2108562159030677766/photo/1",
+              "media_key": "3_2108562149056647168",
+              "start": 21,
+              "url": "https://t.co/iKcENzFQTI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108771827653001522",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2108562149056647168"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 454
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108562159030677766",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @AmelCola_: #鏡音リン https://t.co/iKcENzFQTI"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108562149056647168"
+          ]
+        },
+        "author_id": "1914720392423596032",
+        "conversation_id": "2108562159030677766",
+        "created_at": "2026-10-09T14:16:08.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T15:16:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108562159030677766"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 5,
+              "start": 0,
+              "tag": "鏡音リン"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/iKcENzFQTI",
+              "end": 29,
+              "expanded_url": "https://x.com/AmelCola_/status/2108562159030677766/photo/1",
+              "media_key": "3_2108562149056647168",
+              "start": 6,
+              "url": "https://t.co/iKcENzFQTI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108562159030677766",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2108562149056647168"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 241,
+          "impression_count": 23661,
+          "like_count": 4263,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 454
+        },
+        "reply_settings": "everyone",
+        "text": "#鏡音リン https://t.co/iKcENzFQTI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n自拍都是高p和本人线下无联系\n亲人@PoisonN8964\n@yaniko3301",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 42,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 66,
+                "start": 55,
+                "username": "yaniko3301"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2108771841062129673",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1659,
+          "following_count": 837,
+          "like_count": 5025,
+          "listed_count": 1,
+          "media_count": 244,
+          "tweet_count": 2591
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-22T16:38:58.000Z",
+        "description": "2 artists circle: Amel & Cola 🌸\nEmail: amelcola.circle@gmail.com\nVIET/ENG OK 👌",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "facebook.com/AmelCola.circle",
+                "end": 23,
+                "expanded_url": "https://www.facebook.com/AmelCola.circle",
+                "start": 0,
+                "url": "https://t.co/swFwQTAvZQ"
+              }
+            ]
+          }
+        },
+        "id": "1914720392423596032",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108562159030677766",
+        "name": "𝐀𝐦𝐞𝐥𝐂𝐨𝐥𝐚",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1914720392423596032/1775808362",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042514419025088512/Faum5jT3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1353,
+          "following_count": 4,
+          "like_count": 39,
+          "listed_count": 6,
+          "media_count": 49,
+          "tweet_count": 78
+        },
+        "url": "https://t.co/swFwQTAvZQ",
+        "username": "AmelCola_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

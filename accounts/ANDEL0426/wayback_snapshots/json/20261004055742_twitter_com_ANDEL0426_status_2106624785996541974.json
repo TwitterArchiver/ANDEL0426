@@ -1,0 +1,319 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2106325665893261312"
+      ],
+      "media_source_tweet_id": [
+        "2106326058190741828"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2106624785996541974",
+    "created_at": "2026-10-04T05:57:42.000Z",
+    "display_text_range": [
+      0,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-04T06:57:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106624785996541974"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1780161015705190400",
+          "start": 3,
+          "username": "vxdrq"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ITJpKPbvIi",
+          "end": 46,
+          "expanded_url": "https://x.com/vxdrq/status/2106326058190741828/photo/1",
+          "media_key": "3_2106325665893261312",
+          "start": 23,
+          "url": "https://t.co/ITJpKPbvIi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106624785996541974",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2106325665893261312"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 701
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106326058190741828",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @vxdrq: 妖夢いつもありがとう👻 https://t.co/ITJpKPbvIi"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3624,
+        "media_key": "3_2106325665893261312",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTssCIjbIAA1PyH.jpg",
+        "width": 2563
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106325665893261312"
+          ],
+          "media_source_tweet_id": [
+            "2106326058190741828"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2106624785996541974",
+        "created_at": "2026-10-04T05:57:42.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T06:57:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106624785996541974"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1780161015705190400",
+              "start": 3,
+              "username": "vxdrq"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ITJpKPbvIi",
+              "end": 46,
+              "expanded_url": "https://x.com/vxdrq/status/2106326058190741828/photo/1",
+              "media_key": "3_2106325665893261312",
+              "start": 23,
+              "url": "https://t.co/ITJpKPbvIi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106624785996541974",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2106325665893261312"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 701
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106326058190741828",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @vxdrq: 妖夢いつもありがとう👻 https://t.co/ITJpKPbvIi"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106325665893261312"
+          ]
+        },
+        "author_id": "1780161015705190400",
+        "conversation_id": "2106326058190741828",
+        "created_at": "2026-10-03T10:10:40.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T11:10:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106326058190741828"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ITJpKPbvIi",
+              "end": 35,
+              "expanded_url": "https://x.com/vxdrq/status/2106326058190741828/photo/1",
+              "media_key": "3_2106325665893261312",
+              "start": 12,
+              "url": "https://t.co/ITJpKPbvIi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106326058190741828",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2106325665893261312"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1806,
+          "impression_count": 61210,
+          "like_count": 8786,
+          "quote_count": 2,
+          "reply_count": 14,
+          "retweet_count": 701
+        },
+        "reply_settings": "everyone",
+        "text": "妖夢いつもありがとう👻 https://t.co/ITJpKPbvIi"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 38,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 110,
+                "start": 100,
+                "username": "adCa00414"
+              },
+              {
+                "end": 125,
+                "start": 115,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2106624785996541974",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1543,
+          "following_count": 753,
+          "like_count": 4706,
+          "listed_count": 1,
+          "media_count": 229,
+          "tweet_count": 2328
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-04-16T09:07:35.000Z",
+        "description": "イベント申し込み済み→秋例,AIS,冬コミ\nアークナイツ,エンドフィールド,東方のイラストを描きます！\nFANBOX【https://t.co/hmoW4furKD】\nSkeb【https://t.co/rdROvjnyYk】\nEmail【vxdrq999@gmail.com】",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "vxdrq.fanbox.cc",
+                "end": 82,
+                "expanded_url": "https://vxdrq.fanbox.cc/",
+                "start": 59,
+                "url": "https://t.co/hmoW4furKD"
+              },
+              {
+                "display_url": "skeb.jp/@vxdrq",
+                "end": 112,
+                "expanded_url": "https://skeb.jp/@vxdrq",
+                "start": 89,
+                "url": "https://t.co/rdROvjnyYk"
+              }
+            ]
+          }
+        },
+        "id": "1780161015705190400",
+        "is_identity_verified": false,
+        "location": "緑一色",
+        "most_recent_tweet_id": "2106614086436057117",
+        "name": "VXDRQ@秋例か49b",
+        "pinned_tweet_id": "2105989923551809820",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780161015705190400/1771454910",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1788667550072803329/qTLoZCug_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 105534,
+          "following_count": 1000,
+          "like_count": 5926,
+          "listed_count": 613,
+          "media_count": 478,
+          "tweet_count": 2503
+        },
+        "url": "",
+        "username": "vxdrq",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

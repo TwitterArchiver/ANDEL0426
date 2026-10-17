@@ -1,0 +1,312 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2103436220034691072"
+      ],
+      "media_source_tweet_id": [
+        "2103436311910924540"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2103639361334198380",
+    "created_at": "2026-09-26T00:14:42.000Z",
+    "display_text_range": [
+      0,
+      57
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-26T01:14:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2103639361334198380"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1036478262",
+          "start": 3,
+          "username": "amagi626"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/CyfXj7wWWH",
+          "end": 57,
+          "expanded_url": "https://x.com/amagi626/status/2103436311910924540/photo/1",
+          "media_key": "3_2103436220034691072",
+          "start": 34,
+          "url": "https://t.co/CyfXj7wWWH"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2103639361334198380",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2103436220034691072"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 749
+    },
+    "referenced_tweets": [
+      {
+        "id": "2103436311910924540",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @amagi626: 水着咲夜さんと海デート💙\n照れ顔Ver https://t.co/CyfXj7wWWH"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1824,
+        "media_key": "3_2103436220034691072",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTDoGP7bsAAdsQi.jpg",
+        "width": 1932
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2103436220034691072"
+          ],
+          "media_source_tweet_id": [
+            "2103436311910924540"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2103639361334198380",
+        "created_at": "2026-09-26T00:14:42.000Z",
+        "display_text_range": [
+          0,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-26T01:14:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2103639361334198380"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1036478262",
+              "start": 3,
+              "username": "amagi626"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/CyfXj7wWWH",
+              "end": 57,
+              "expanded_url": "https://x.com/amagi626/status/2103436311910924540/photo/1",
+              "media_key": "3_2103436220034691072",
+              "start": 34,
+              "url": "https://t.co/CyfXj7wWWH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103639361334198380",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2103436220034691072"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 749
+        },
+        "referenced_tweets": [
+          {
+            "id": "2103436311910924540",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @amagi626: 水着咲夜さんと海デート💙\n照れ顔Ver https://t.co/CyfXj7wWWH"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2103436220034691072"
+          ]
+        },
+        "author_id": "1036478262",
+        "conversation_id": "2103436311910924540",
+        "created_at": "2026-09-25T10:47:51.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-25T11:47:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2103436311910924540"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/CyfXj7wWWH",
+              "end": 43,
+              "expanded_url": "https://x.com/amagi626/status/2103436311910924540/photo/1",
+              "media_key": "3_2103436220034691072",
+              "start": 20,
+              "url": "https://t.co/CyfXj7wWWH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103436311910924540",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2103436220034691072"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2034,
+          "impression_count": 57869,
+          "like_count": 9821,
+          "quote_count": 2,
+          "reply_count": 17,
+          "retweet_count": 749
+        },
+        "reply_settings": "everyone",
+        "text": "水着咲夜さんと海デート💙\n照れ顔Ver https://t.co/CyfXj7wWWH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜无性别烟鬼喵｜互fo\n日本語下手desu 好兄弟@yoruheartpath\n非眼熟私信只回口令\n🚪30 纯绿墙外不加v 非得加的话150\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 46,
+                "start": 32,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 92,
+                "start": 82,
+                "username": "adCa00414"
+              },
+              {
+                "end": 107,
+                "start": 97,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "海女美术大学",
+        "most_recent_tweet_id": "2103639371450859779",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102977624972853248/F1ibTcqF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1441,
+          "following_count": 608,
+          "like_count": 3617,
+          "listed_count": 1,
+          "media_count": 176,
+          "tweet_count": 1747
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-12-26T06:40:45.000Z",
+        "description": "かわいい絵が描きたい丸🌸\n百合もNLも好き\n現在ご依頼はお受けしておりませんぞよ\n投稿した絵は大体ファンサイトに差分とＰＳＤありますのでよろしくお願いします！\n\n各リンク固定ツイにまとめてます↓",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.me/amagi626",
+                "end": 23,
+                "expanded_url": "http://pixiv.me/amagi626",
+                "start": 0,
+                "url": "https://t.co/f3ydqAecVn"
+              }
+            ]
+          }
+        },
+        "id": "1036478262",
+        "is_identity_verified": false,
+        "location": "幻想郷立東方学園　広報室",
+        "most_recent_tweet_id": "2103635103796822330",
+        "name": "天城桜🌸",
+        "pinned_tweet_id": "2034240399695622290",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1036478262/1567430420",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1940036961072205824/c-2cQUdQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 91819,
+          "following_count": 4334,
+          "like_count": 1028,
+          "listed_count": 706,
+          "media_count": 1476,
+          "tweet_count": 40994
+        },
+        "url": "https://t.co/f3ydqAecVn",
+        "username": "amagi626",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

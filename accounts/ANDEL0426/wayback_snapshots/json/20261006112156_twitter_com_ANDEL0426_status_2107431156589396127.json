@@ -1,0 +1,292 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107326829971337216"
+      ],
+      "media_source_tweet_id": [
+        "2107326850884096186"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2107431156589396127",
+    "created_at": "2026-10-06T11:21:56.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T12:21:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107431156589396127"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1523282631445688320",
+          "start": 3,
+          "username": "kkkurosuneko"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Z0RYy6KoPo",
+          "end": 41,
+          "expanded_url": "https://x.com/kkkurosuneko/status/2107326850884096186/photo/1",
+          "media_key": "3_2107326829971337216",
+          "start": 18,
+          "url": "https://t.co/Z0RYy6KoPo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107431156589396127",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2107326829971337216"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 96
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107326850884096186",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kkkurosuneko: https://t.co/Z0RYy6KoPo"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2107326829971337216",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT66ljYXcAA-KjS.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107326829971337216"
+          ],
+          "media_source_tweet_id": [
+            "2107326850884096186"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2107431156589396127",
+        "created_at": "2026-10-06T11:21:56.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T12:21:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107431156589396127"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1523282631445688320",
+              "start": 3,
+              "username": "kkkurosuneko"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Z0RYy6KoPo",
+              "end": 41,
+              "expanded_url": "https://x.com/kkkurosuneko/status/2107326850884096186/photo/1",
+              "media_key": "3_2107326829971337216",
+              "start": 18,
+              "url": "https://t.co/Z0RYy6KoPo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107431156589396127",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2107326829971337216"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 96
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107326850884096186",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kkkurosuneko: https://t.co/Z0RYy6KoPo"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107326829971337216"
+          ]
+        },
+        "author_id": "1523282631445688320",
+        "conversation_id": "2107326850884096186",
+        "created_at": "2026-10-06T04:27:28.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T05:27:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107326850884096186"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Z0RYy6KoPo",
+              "end": 23,
+              "expanded_url": "https://x.com/kkkurosuneko/status/2107326850884096186/photo/1",
+              "media_key": "3_2107326829971337216",
+              "start": 0,
+              "url": "https://t.co/Z0RYy6KoPo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107326850884096186",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2107326829971337216"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 150,
+          "impression_count": 11943,
+          "like_count": 1519,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 96
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/Z0RYy6KoPo"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n亲人@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 38,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 110,
+                "start": 98,
+                "username": "PoisonN8964"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2107431156589396127",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1576,
+          "following_count": 772,
+          "like_count": 4799,
+          "listed_count": 1,
+          "media_count": 237,
+          "tweet_count": 2438
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-05-08T12:44:38.000Z",
+        "description": "✝️🐱 illustrator🎨\nOC💙🩷/BJD🎀MJD/日常☀️\n気の向くままに🌷\n中文/日语 ok✨英文苦手😣💦\nfollowありがとう！ᔦ • ‸ •ᔨよろしくね\n\n個人用依頼➡️米画师（id：十字neko）\n\n🚫禁止AI学习，禁止无授权在任何平台二次发布我的作品",
+        "id": "1523282631445688320",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107370421666365809",
+        "name": "クロスネコ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1523282631445688320/1689622979",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1854037640481492993/wJYbOkEO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9991,
+          "following_count": 287,
+          "like_count": 124,
+          "listed_count": 63,
+          "media_count": 276,
+          "tweet_count": 306
+        },
+        "url": "",
+        "username": "kkkurosuneko",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

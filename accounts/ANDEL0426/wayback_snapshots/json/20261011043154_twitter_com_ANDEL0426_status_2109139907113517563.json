@@ -1,0 +1,306 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109020903699095552"
+      ],
+      "media_source_tweet_id": [
+        "2109020916432916828"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2109139907113517563",
+    "created_at": "2026-10-11T04:31:54.000Z",
+    "display_text_range": [
+      0,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T05:31:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109139907113517563"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1742079663558848512",
+          "start": 3,
+          "username": "Amor233zy"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/u1OqwCJXnv",
+          "end": 38,
+          "expanded_url": "https://x.com/Amor233zy/status/2109020916432916828/photo/1",
+          "media_key": "3_2109020903699095552",
+          "start": 15,
+          "url": "https://t.co/u1OqwCJXnv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109139907113517563",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2109020903699095552"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 216
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109020916432916828",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Amor233zy: https://t.co/u1OqwCJXnv"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1200,
+        "media_key": "3_2109020903699095552",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUS_VnzboAArFGW.jpg",
+        "width": 1800
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109020903699095552"
+          ],
+          "media_source_tweet_id": [
+            "2109020916432916828"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2109139907113517563",
+        "created_at": "2026-10-11T04:31:54.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T05:31:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109139907113517563"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1742079663558848512",
+              "start": 3,
+              "username": "Amor233zy"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/u1OqwCJXnv",
+              "end": 38,
+              "expanded_url": "https://x.com/Amor233zy/status/2109020916432916828/photo/1",
+              "media_key": "3_2109020903699095552",
+              "start": 15,
+              "url": "https://t.co/u1OqwCJXnv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109139907113517563",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2109020903699095552"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 216
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109020916432916828",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Amor233zy: https://t.co/u1OqwCJXnv"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109020903699095552"
+          ]
+        },
+        "author_id": "1742079663558848512",
+        "conversation_id": "2109020916432916828",
+        "created_at": "2026-10-10T20:39:04.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T21:39:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109020916432916828"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/u1OqwCJXnv",
+              "end": 23,
+              "expanded_url": "https://x.com/Amor233zy/status/2109020916432916828/photo/1",
+              "media_key": "3_2109020903699095552",
+              "start": 0,
+              "url": "https://t.co/u1OqwCJXnv"
+            },
+            {
+              "display_url": "x.com/amor233zy/stat…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/amor233zy/status/2108698678974443610",
+              "start": 24,
+              "url": "https://t.co/w99bHyH2eD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109020916432916828",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2109020903699095552"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 123,
+          "impression_count": 10532,
+          "like_count": 1523,
+          "quote_count": 2,
+          "reply_count": 4,
+          "retweet_count": 216
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108698678974443610",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "https://t.co/u1OqwCJXnv https://t.co/w99bHyH2eD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n自拍都是高p和本人线下无联系\n亲人@PoisonN8964\n@yaniko3301",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 42,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 66,
+                "start": 55,
+                "username": "yaniko3301"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2109139907113517563",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1654,
+          "following_count": 841,
+          "like_count": 5097,
+          "listed_count": 1,
+          "media_count": 245,
+          "tweet_count": 2637
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-02T07:05:44.000Z",
+        "description": "＝阿磨🇨🇳🎨\n我画着玩💖🩷💜\nbilibili/中国tk/pixiv/小红书/lofter\n日本語勉強中！i use translator/翻訳",
+        "id": "1742079663558848512",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109026090438316087",
+        "name": "AMJJ_233",
+        "pinned_tweet_id": "2099060420720160895",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1742079663558848512/1788161627",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108634191864979456/7x5euFgK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 201,
+          "following_count": 97,
+          "like_count": 931,
+          "listed_count": 0,
+          "media_count": 56,
+          "tweet_count": 495
+        },
+        "url": "",
+        "username": "Amor233zy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

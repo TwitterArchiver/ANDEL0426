@@ -1,0 +1,324 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2103560743354523952",
+    "created_at": "2026-09-26T00:18:26.000Z",
+    "display_text_range": [
+      17,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-26T01:18:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2103640301919506560"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2063228399586541568",
+          "start": 0,
+          "username": "_QianQian_8964_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2103640301919506560",
+    "in_reply_to_user_id": "2063228399586541568",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2103560743354523952",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@_QianQian_8964_ 我的天o泡怎么了。。我记得我还在群里见过她"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2103560720839540736",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTFZVJkbAAADczC.jpg",
+        "width": 942
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2103560720839548929",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTFZVJkbIAEY9Wf.jpg",
+        "width": 942
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2103560743354523952",
+        "created_at": "2026-09-26T00:18:26.000Z",
+        "display_text_range": [
+          17,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-26T01:18:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2103640301919506560"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2063228399586541568",
+              "start": 0,
+              "username": "_QianQian_8964_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103640301919506560",
+        "in_reply_to_user_id": "2063228399586541568",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2103560743354523952",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@_QianQian_8964_ 我的天o泡怎么了。。我记得我还在群里见过她"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2103560720839540736",
+            "3_2103560720839548929"
+          ]
+        },
+        "author_id": "2063228399586541568",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "description": "Apple iPad",
+              "id": "972153731067273222",
+              "name": "Apple iPad"
+            }
+          }
+        ],
+        "conversation_id": "2103560743354523952",
+        "created_at": "2026-09-25T19:02:18.000Z",
+        "display_text_range": [
+          0,
+          134
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-25T20:02:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2103560743354523952"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/gLA3k2T8Su",
+              "end": 158,
+              "expanded_url": "https://x.com/_QianQian_8964_/status/2103560743354523952/photo/1",
+              "media_key": "3_2103560720839540736",
+              "start": 135,
+              "url": "https://t.co/gLA3k2T8Su"
+            },
+            {
+              "display_url": "pic.x.com/gLA3k2T8Su",
+              "end": 158,
+              "expanded_url": "https://x.com/_QianQian_8964_/status/2103560743354523952/photo/1",
+              "media_key": "3_2103560720839548929",
+              "start": 135,
+              "url": "https://t.co/gLA3k2T8Su"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103560743354523952",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2103560720839540736"
+          },
+          {
+            "media_key": "3_2103560720839548929"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "我不知道o泡私信的密碼。。經常收到信息但是又打不開 但是又不敢登出 這個是她最後留給我的東西了 還有iPad 網易雲帳號 我還有她的qq帳號 但是因為沒有人臉驗證還是怎麼樣被封了 不驗證就不能發消息 用不了 我們認識有兩三年了嗎 你給我很多東西呀 這些我都會好好留著的 記得她失聯前一天她給我發了很多譴責我的信息 但是我好累 我早就看了但是拖了很久才回覆 對不起 我總是拿狀態差的這種藉口去掩飾我的懶惰 我好想你我經常夢到你沒有死又夢到你發了推文但那只是夢。你回來好不好姐姐。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 386,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我不知道o泡私信的密碼。。經常收到信息但是又打不開 但是又不敢登出 這個是她最後留給我的東西了 還有iPad 網易雲帳號 我還有她的qq帳號 但是因為沒有人臉驗證還是怎麼樣被封了 不驗證就不能發消息 用不了 我們認識有兩三年了嗎 你給我很多東西呀 這些我都會好好留著的 https://t.co/gLA3k2T8Su"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜无性别烟鬼喵｜互fo\n日本語下手desu 好兄弟@yoruheartpath\n非眼熟私信只回口令\n🚪30 纯绿墙外不加v 非得加的话150\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 46,
+                "start": 32,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 92,
+                "start": 82,
+                "username": "adCa00414"
+              },
+              {
+                "end": 107,
+                "start": 97,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "海女美术大学",
+        "most_recent_tweet_id": "2103640301919506560",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102977624972853248/F1ibTcqF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1441,
+          "following_count": 608,
+          "like_count": 3618,
+          "listed_count": 1,
+          "media_count": 176,
+          "tweet_count": 1748
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-06T11:59:22.000Z",
+        "description": "@7q468438x8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 0,
+                "username": "7q468438x8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/_tomato._.fanq…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/_tomato._.fanqie_55889",
+                "start": 0,
+                "url": "https://t.co/UgvZOmQe1d"
+              }
+            ]
+          }
+        },
+        "id": "2063228399586541568",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2103602530911690956",
+        "name": "番茄操蛋🍥",
+        "pinned_tweet_id": "2089426601880813891",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2063228399586541568/1787364710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088817754745053184/CrWfdunH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 731,
+          "following_count": 235,
+          "like_count": 3018,
+          "listed_count": 0,
+          "media_count": 140,
+          "tweet_count": 1620
+        },
+        "url": "https://t.co/UgvZOmQe1d",
+        "username": "_QianQian_8964_",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

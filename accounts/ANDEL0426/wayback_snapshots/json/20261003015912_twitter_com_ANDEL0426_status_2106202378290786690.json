@@ -1,0 +1,311 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2106054029721862144"
+      ],
+      "media_source_tweet_id": [
+        "2106054033903620511"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2106202378290786690",
+    "created_at": "2026-10-03T01:59:12.000Z",
+    "display_text_range": [
+      0,
+      57
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-03T02:59:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106202378290786690"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1922285013728690179",
+          "start": 3,
+          "username": "la_carte_et"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Oo8vnJ7sN7",
+          "end": 57,
+          "expanded_url": "https://x.com/la_carte_et/status/2106054033903620511/photo/1",
+          "media_key": "3_2106054029721862144",
+          "start": 34,
+          "url": "https://t.co/Oo8vnJ7sN7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106202378290786690",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2106054029721862144"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 66
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106054033903620511",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @la_carte_et: リクエストありがとうございました https://t.co/Oo8vnJ7sN7"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2106054029721862144",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTo0-09aAAAxP99.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106054029721862144"
+          ],
+          "media_source_tweet_id": [
+            "2106054033903620511"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2106202378290786690",
+        "created_at": "2026-10-03T01:59:12.000Z",
+        "display_text_range": [
+          0,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T02:59:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106202378290786690"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1922285013728690179",
+              "start": 3,
+              "username": "la_carte_et"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Oo8vnJ7sN7",
+              "end": 57,
+              "expanded_url": "https://x.com/la_carte_et/status/2106054033903620511/photo/1",
+              "media_key": "3_2106054029721862144",
+              "start": 34,
+              "url": "https://t.co/Oo8vnJ7sN7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106202378290786690",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2106054029721862144"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 66
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106054033903620511",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @la_carte_et: リクエストありがとうございました https://t.co/Oo8vnJ7sN7"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106054029721862144"
+          ]
+        },
+        "author_id": "1922285013728690179",
+        "conversation_id": "2106054033903620511",
+        "created_at": "2026-10-02T16:09:44.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T17:09:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106054033903620511"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Oo8vnJ7sN7",
+              "end": 40,
+              "expanded_url": "https://x.com/la_carte_et/status/2106054033903620511/photo/1",
+              "media_key": "3_2106054029721862144",
+              "start": 17,
+              "url": "https://t.co/Oo8vnJ7sN7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106054033903620511",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2106054029721862144"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 96,
+          "impression_count": 4836,
+          "like_count": 703,
+          "quote_count": 3,
+          "reply_count": 0,
+          "retweet_count": 66
+        },
+        "reply_settings": "everyone",
+        "text": "リクエストありがとうございました https://t.co/Oo8vnJ7sN7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 38,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 110,
+                "start": 100,
+                "username": "adCa00414"
+              },
+              {
+                "end": 125,
+                "start": 115,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2106202378290786690",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1535,
+          "following_count": 740,
+          "like_count": 4594,
+          "listed_count": 1,
+          "media_count": 225,
+          "tweet_count": 2269
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-13T13:37:41.000Z",
+        "description": "錠剤",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/121796964",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/121796964",
+                "start": 0,
+                "url": "https://t.co/KTfeOuc3W9"
+              }
+            ]
+          }
+        },
+        "id": "1922285013728690179",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2106085573484315095",
+        "name": "Kimikes秋例く44a（新刊落としました）",
+        "pinned_tweet_id": "2101224137327095880",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1922285013728690179/1778248861",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1967695229043216385/o4vRqmQa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 633,
+          "following_count": 93,
+          "like_count": 14989,
+          "listed_count": 5,
+          "media_count": 91,
+          "tweet_count": 279
+        },
+        "url": "https://t.co/KTfeOuc3W9",
+        "username": "la_carte_et",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

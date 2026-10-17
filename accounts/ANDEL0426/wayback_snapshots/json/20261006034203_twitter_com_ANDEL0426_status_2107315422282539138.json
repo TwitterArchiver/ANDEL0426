@@ -1,0 +1,364 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107295581542744064"
+      ],
+      "media_source_tweet_id": [
+        "2107295587490300362"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2107315422282539138",
+    "created_at": "2026-10-06T03:42:03.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T04:42:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107315422282539138"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "794325236",
+          "start": 3,
+          "username": "muiko_i"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/An4ie59jaK",
+          "end": 43,
+          "expanded_url": "https://x.com/muiko_i/status/2107295587490300362/photo/1",
+          "media_key": "3_2107295581542744064",
+          "start": 20,
+          "url": "https://t.co/An4ie59jaK"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107315422282539138",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2107295581542744064"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 195
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107295587490300362",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "mentionedUsers",
+    "text": "RT @muiko_i: まどマギすき https://t.co/An4ie59jaK"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1577,
+        "media_key": "3_2107295581542744064",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT6eKp6bAAAiOhR.jpg",
+        "width": 1134
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107295581542744064"
+          ],
+          "media_source_tweet_id": [
+            "2107295587490300362"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2107315422282539138",
+        "created_at": "2026-10-06T03:42:03.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T04:42:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107315422282539138"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "794325236",
+              "start": 3,
+              "username": "muiko_i"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/An4ie59jaK",
+              "end": 43,
+              "expanded_url": "https://x.com/muiko_i/status/2107295587490300362/photo/1",
+              "media_key": "3_2107295581542744064",
+              "start": 20,
+              "url": "https://t.co/An4ie59jaK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107315422282539138",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2107295581542744064"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 195
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107295587490300362",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "mentionedUsers",
+        "text": "RT @muiko_i: まどマギすき https://t.co/An4ie59jaK"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107295581542744064"
+          ]
+        },
+        "author_id": "794325236",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10047721771",
+              "name": "魔法少女まどか☆マギカ"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2107295587490300362",
+        "created_at": "2026-10-06T02:23:14.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T03:23:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107295587490300362"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/An4ie59jaK",
+              "end": 30,
+              "expanded_url": "https://x.com/muiko_i/status/2107295587490300362/photo/1",
+              "media_key": "3_2107295581542744064",
+              "start": 7,
+              "url": "https://t.co/An4ie59jaK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107295587490300362",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2107295581542744064"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 117,
+          "impression_count": 8017,
+          "like_count": 1520,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 195
+        },
+        "reply_settings": "mentionedUsers",
+        "text": "まどマギすき https://t.co/An4ie59jaK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n亲人@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 38,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 110,
+                "start": 98,
+                "username": "PoisonN8964"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2107315422282539138",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1573,
+          "following_count": 766,
+          "like_count": 4761,
+          "listed_count": 1,
+          "media_count": 237,
+          "tweet_count": 2405
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-08-31T17:37:15.000Z",
+        "description": "漫画やイラストを描きます。「伯爵令嬢の婚約者はいつも塩対応」コミック連載中 「魔王です。女勇者の母親と再婚したので、」コミック全6巻・原作版4巻挿絵 「追放された悪役令嬢と転生男爵」コミック全4巻 他TL.メンズ向け読切、ゲーム系アンソロジー等🔸skebは一次創作オリキャラのみ受付",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "amazon.jp/hz/wishlist/ls…",
+                "end": 23,
+                "expanded_url": "https://www.amazon.jp/hz/wishlist/ls/2STSZWTBN6U6E?ref_=wl_share",
+                "start": 0,
+                "url": "https://t.co/ya9fVQT8xN"
+              }
+            ]
+          }
+        },
+        "id": "794325236",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107295587490300362",
+        "name": "郁橋むいこ/連載準備中！",
+        "pinned_tweet_id": "2092158586009088446",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/794325236/1729180004",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061559678514196480/4TyjHyuZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4498,
+          "following_count": 768,
+          "like_count": 19567,
+          "listed_count": 10,
+          "media_count": 4421,
+          "tweet_count": 51814
+        },
+        "url": "https://t.co/ya9fVQT8xN",
+        "username": "muiko_i",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

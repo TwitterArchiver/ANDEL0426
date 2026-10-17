@@ -1,0 +1,363 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107420183656861696"
+      ],
+      "media_source_tweet_id": [
+        "2107420189042344343"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2107658477003006274",
+    "created_at": "2026-10-07T02:25:13.000Z",
+    "display_text_range": [
+      0,
+      76
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T03:25:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107658477003006274"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 41,
+          "start": 27,
+          "tag": "東方Projectコスプレ"
+        },
+        {
+          "end": 52,
+          "start": 44,
+          "tag": "例大祭コスプレ"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 14,
+          "id": "742296016620134400",
+          "start": 3,
+          "username": "dekanochan"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Pbfixm4Yps",
+          "end": 76,
+          "expanded_url": "https://x.com/dekanochan/status/2107420189042344343/photo/1",
+          "media_key": "3_2107420183656861696",
+          "start": 53,
+          "url": "https://t.co/Pbfixm4Yps"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107658477003006274",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2107420183656861696"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 116
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107420189042344343",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @dekanochan: 1年前のレミ🪄︎︎\n #東方Projectコスプレ \n #例大祭コスプレ https://t.co/Pbfixm4Yps"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3433,
+        "media_key": "3_2107420183656861696",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT8Pfc9bEAAGgtn.jpg",
+        "width": 2060
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107420183656861696"
+          ],
+          "media_source_tweet_id": [
+            "2107420189042344343"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2107658477003006274",
+        "created_at": "2026-10-07T02:25:13.000Z",
+        "display_text_range": [
+          0,
+          76
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T03:25:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107658477003006274"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 41,
+              "start": 27,
+              "tag": "東方Projectコスプレ"
+            },
+            {
+              "end": 52,
+              "start": 44,
+              "tag": "例大祭コスプレ"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 14,
+              "id": "742296016620134400",
+              "start": 3,
+              "username": "dekanochan"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Pbfixm4Yps",
+              "end": 76,
+              "expanded_url": "https://x.com/dekanochan/status/2107420189042344343/photo/1",
+              "media_key": "3_2107420183656861696",
+              "start": 53,
+              "url": "https://t.co/Pbfixm4Yps"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107658477003006274",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2107420183656861696"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 116
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107420189042344343",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @dekanochan: 1年前のレミ🪄︎︎\n #東方Projectコスプレ \n #例大祭コスプレ https://t.co/Pbfixm4Yps"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107420183656861696"
+          ]
+        },
+        "author_id": "742296016620134400",
+        "conversation_id": "2107420189042344343",
+        "created_at": "2026-10-06T10:38:21.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T11:38:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107420189042344343"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 25,
+              "start": 11,
+              "tag": "東方Projectコスプレ"
+            },
+            {
+              "end": 36,
+              "start": 28,
+              "tag": "例大祭コスプレ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Pbfixm4Yps",
+              "end": 60,
+              "expanded_url": "https://x.com/dekanochan/status/2107420189042344343/photo/1",
+              "media_key": "3_2107420183656861696",
+              "start": 37,
+              "url": "https://t.co/Pbfixm4Yps"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107420189042344343",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2107420183656861696"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 121,
+          "impression_count": 13125,
+          "like_count": 1457,
+          "quote_count": 4,
+          "reply_count": 6,
+          "retweet_count": 116
+        },
+        "reply_settings": "everyone",
+        "text": "1年前のレミ🪄︎︎\n #東方Projectコスプレ \n #例大祭コスプレ https://t.co/Pbfixm4Yps"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n亲人@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 38,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 110,
+                "start": 98,
+                "username": "PoisonN8964"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2107658477003006274",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1607,
+          "following_count": 781,
+          "like_count": 4870,
+          "listed_count": 1,
+          "media_count": 238,
+          "tweet_count": 2474
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-06-13T10:02:16.000Z",
+        "description": "Cosplay｜関東20↑｜🏷️ #のちたいむ \n🌈🚹@nochitatapu 日常@PawsxTufw",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 23,
+                "start": 17,
+                "tag": "のちたいむ"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 39,
+                "start": 27,
+                "username": "nochitatapu"
+              },
+              {
+                "end": 52,
+                "start": 42,
+                "username": "PawsxTufw"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/dekanochan",
+                "end": 23,
+                "expanded_url": "https://lit.link/dekanochan",
+                "start": 0,
+                "url": "https://t.co/m38N2Yl17g"
+              }
+            ]
+          }
+        },
+        "id": "742296016620134400",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107583616473866661",
+        "name": "甘音のち︎🌷10/4秋例",
+        "pinned_tweet_id": "2105966449017995760",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/742296016620134400/1782066574",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2068746226863050752/P7DWMtg1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 36460,
+          "following_count": 504,
+          "like_count": 77113,
+          "listed_count": 265,
+          "media_count": 904,
+          "tweet_count": 31915
+        },
+        "url": "https://t.co/m38N2Yl17g",
+        "username": "dekanochan",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

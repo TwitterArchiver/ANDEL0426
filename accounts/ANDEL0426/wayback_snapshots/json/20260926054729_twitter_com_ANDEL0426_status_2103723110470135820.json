@@ -1,0 +1,344 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2103520211999887361"
+      ],
+      "media_source_tweet_id": [
+        "2103638430542651773"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2103723110470135820",
+    "created_at": "2026-09-26T05:47:29.000Z",
+    "display_text_range": [
+      0,
+      45
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-26T06:47:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2103723110470135820"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "21289864",
+          "start": 3,
+          "username": "v_galvez"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/sKFURlE6Em",
+          "end": 45,
+          "expanded_url": "https://x.com/v_galvez/status/2103638430542651773/photo/1",
+          "media_key": "3_2103520211999887361",
+          "start": 22,
+          "url": "https://t.co/sKFURlE6Em"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2103723110470135820",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2103520211999887361"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 59
+    },
+    "referenced_tweets": [
+      {
+        "id": "2103638430542651773",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @v_galvez: ｻｸﾔﾁｬﾝ！ https://t.co/sKFURlE6Em"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 970,
+        "media_key": "3_2103520211999887361",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTE0fOYbkAEOub_.jpg",
+        "width": 1000
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2103520211999887361"
+          ],
+          "media_source_tweet_id": [
+            "2103638430542651773"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2103723110470135820",
+        "created_at": "2026-09-26T05:47:29.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-26T06:47:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2103723110470135820"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "21289864",
+              "start": 3,
+              "username": "v_galvez"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/sKFURlE6Em",
+              "end": 45,
+              "expanded_url": "https://x.com/v_galvez/status/2103638430542651773/photo/1",
+              "media_key": "3_2103520211999887361",
+              "start": 22,
+              "url": "https://t.co/sKFURlE6Em"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103723110470135820",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2103520211999887361"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 59
+        },
+        "referenced_tweets": [
+          {
+            "id": "2103638430542651773",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @v_galvez: ｻｸﾔﾁｬﾝ！ https://t.co/sKFURlE6Em"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2103520211999887361"
+          ]
+        },
+        "author_id": "21289864",
+        "conversation_id": "2103638430542651773",
+        "created_at": "2026-09-26T00:11:00.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-26T01:11:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2103638430542651773"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/sKFURlE6Em",
+              "end": 31,
+              "expanded_url": "https://x.com/v_galvez/status/2103638430542651773/photo/1",
+              "media_key": "3_2103520211999887361",
+              "start": 8,
+              "url": "https://t.co/sKFURlE6Em"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103638430542651773",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2103520211999887361"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 18,
+          "impression_count": 2434,
+          "like_count": 378,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 59
+        },
+        "reply_settings": "everyone",
+        "text": "ｻｸﾔﾁｬﾝ！ https://t.co/sKFURlE6Em"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜无性别烟鬼喵｜互fo\n日本語下手desu 好兄弟@yoruheartpath\n非眼熟私信只回口令\n🚪30 纯绿墙外不加v 非得加的话150\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 46,
+                "start": 32,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 92,
+                "start": 82,
+                "username": "adCa00414"
+              },
+              {
+                "end": 107,
+                "start": 97,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "海女美术大学",
+        "most_recent_tweet_id": "2103723110470135820",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102977624972853248/F1ibTcqF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1448,
+          "following_count": 611,
+          "like_count": 3682,
+          "listed_count": 1,
+          "media_count": 177,
+          "tweet_count": 1771
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-02-19T11:07:17.000Z",
+        "description": "椛と東方で生きてます。サークル『SOMARIYA』で色々出してます\nSkeb：https://t.co/wtrkKqRkEz \n物販：https://t.co/ZVWJ4agqSL \n青空：https://t.co/aMQHqy9pbM \n他リンクまとめ：https://t.co/AZP2R8WK2b",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "skeb.jp/@v_galvez",
+                "end": 62,
+                "expanded_url": "http://skeb.jp/@v_galvez",
+                "start": 39,
+                "url": "https://t.co/wtrkKqRkEz"
+              },
+              {
+                "display_url": "somariya.booth.pm",
+                "end": 90,
+                "expanded_url": "http://somariya.booth.pm",
+                "start": 67,
+                "url": "https://t.co/ZVWJ4agqSL"
+              },
+              {
+                "display_url": "bit.ly/3vc3MyR",
+                "end": 118,
+                "expanded_url": "https://bit.ly/3vc3MyR",
+                "start": 95,
+                "url": "https://t.co/aMQHqy9pbM"
+              },
+              {
+                "display_url": "profu.link/u/vgalvez",
+                "end": 151,
+                "expanded_url": "https://profu.link/u/vgalvez",
+                "start": 128,
+                "url": "https://t.co/AZP2R8WK2b"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/member.php?id=…",
+                "end": 23,
+                "expanded_url": "http://www.pixiv.net/member.php?id=22897",
+                "start": 0,
+                "url": "https://t.co/FysUrKy2mH"
+              }
+            ]
+          }
+        },
+        "id": "21289864",
+        "is_identity_verified": false,
+        "location": "妖怪の山",
+        "most_recent_tweet_id": "2103720472521392198",
+        "name": "ガルベス",
+        "pinned_tweet_id": "2073456308095996286",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/21289864/1490973293",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1845808671378579456/UXcXqHVO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4370,
+          "following_count": 937,
+          "like_count": 95125,
+          "listed_count": 80,
+          "media_count": 3086,
+          "tweet_count": 89604
+        },
+        "url": "https://t.co/FysUrKy2mH",
+        "username": "v_galvez",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

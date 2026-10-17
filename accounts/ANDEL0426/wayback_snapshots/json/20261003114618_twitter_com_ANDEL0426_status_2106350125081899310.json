@@ -1,0 +1,468 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2106096862013091840",
+        "3_2106096894288224256",
+        "3_2106096966908461056",
+        "3_2106096979344547841"
+      ],
+      "media_source_tweet_id": [
+        "2106096996482506975",
+        "2106096996482506975",
+        "2106096996482506975",
+        "2106096996482506975"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2106350125081899310",
+    "created_at": "2026-10-03T11:46:18.000Z",
+    "display_text_range": [
+      0,
+      47
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-03T12:46:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106350125081899310"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1668228243651174411",
+          "start": 3,
+          "username": "masquerade_78"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/gcljk2lcGi",
+          "end": 47,
+          "expanded_url": "https://x.com/masquerade_78/status/2106096996482506975/photo/1",
+          "media_key": "3_2106096862013091840",
+          "start": 24,
+          "url": "https://t.co/gcljk2lcGi"
+        },
+        {
+          "display_url": "pic.x.com/gcljk2lcGi",
+          "end": 47,
+          "expanded_url": "https://x.com/masquerade_78/status/2106096996482506975/photo/1",
+          "media_key": "3_2106096894288224256",
+          "start": 24,
+          "url": "https://t.co/gcljk2lcGi"
+        },
+        {
+          "display_url": "pic.x.com/gcljk2lcGi",
+          "end": 47,
+          "expanded_url": "https://x.com/masquerade_78/status/2106096996482506975/photo/1",
+          "media_key": "3_2106096966908461056",
+          "start": 24,
+          "url": "https://t.co/gcljk2lcGi"
+        },
+        {
+          "display_url": "pic.x.com/gcljk2lcGi",
+          "end": 47,
+          "expanded_url": "https://x.com/masquerade_78/status/2106096996482506975/photo/1",
+          "media_key": "3_2106096979344547841",
+          "start": 24,
+          "url": "https://t.co/gcljk2lcGi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106350125081899310",
+    "lang": "ko",
+    "media_metadata": [
+      {
+        "media_key": "3_2106096862013091840"
+      },
+      {
+        "media_key": "3_2106096894288224256"
+      },
+      {
+        "media_key": "3_2106096966908461056"
+      },
+      {
+        "media_key": "3_2106096979344547841"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1204
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106096996482506975",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @masquerade_78: 이건가? https://t.co/gcljk2lcGi"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2106096862013091840",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTpb7_ra8AAl5Kq.jpg",
+        "width": 1860
+      },
+      {
+        "height": 828,
+        "media_key": "3_2106096894288224256",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTpb936aYAAd2m6.jpg",
+        "width": 1472
+      },
+      {
+        "height": 2653,
+        "media_key": "3_2106096966908461056",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTpcCGcbQAAXwpx.jpg",
+        "width": 3840
+      },
+      {
+        "height": 2653,
+        "media_key": "3_2106096979344547841",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTpcC0xa4AEwmlV.jpg",
+        "width": 3840
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106096862013091840",
+            "3_2106096894288224256",
+            "3_2106096966908461056",
+            "3_2106096979344547841"
+          ],
+          "media_source_tweet_id": [
+            "2106096996482506975",
+            "2106096996482506975",
+            "2106096996482506975",
+            "2106096996482506975"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2106350125081899310",
+        "created_at": "2026-10-03T11:46:18.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T12:46:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106350125081899310"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1668228243651174411",
+              "start": 3,
+              "username": "masquerade_78"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/gcljk2lcGi",
+              "end": 47,
+              "expanded_url": "https://x.com/masquerade_78/status/2106096996482506975/photo/1",
+              "media_key": "3_2106096862013091840",
+              "start": 24,
+              "url": "https://t.co/gcljk2lcGi"
+            },
+            {
+              "display_url": "pic.x.com/gcljk2lcGi",
+              "end": 47,
+              "expanded_url": "https://x.com/masquerade_78/status/2106096996482506975/photo/1",
+              "media_key": "3_2106096894288224256",
+              "start": 24,
+              "url": "https://t.co/gcljk2lcGi"
+            },
+            {
+              "display_url": "pic.x.com/gcljk2lcGi",
+              "end": 47,
+              "expanded_url": "https://x.com/masquerade_78/status/2106096996482506975/photo/1",
+              "media_key": "3_2106096966908461056",
+              "start": 24,
+              "url": "https://t.co/gcljk2lcGi"
+            },
+            {
+              "display_url": "pic.x.com/gcljk2lcGi",
+              "end": 47,
+              "expanded_url": "https://x.com/masquerade_78/status/2106096996482506975/photo/1",
+              "media_key": "3_2106096979344547841",
+              "start": 24,
+              "url": "https://t.co/gcljk2lcGi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106350125081899310",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "3_2106096862013091840"
+          },
+          {
+            "media_key": "3_2106096894288224256"
+          },
+          {
+            "media_key": "3_2106096966908461056"
+          },
+          {
+            "media_key": "3_2106096979344547841"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1204
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106096996482506975",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @masquerade_78: 이건가? https://t.co/gcljk2lcGi"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106096862013091840",
+            "3_2106096894288224256",
+            "3_2106096966908461056",
+            "3_2106096979344547841"
+          ]
+        },
+        "author_id": "1668228243651174411",
+        "conversation_id": "2106096996482506975",
+        "created_at": "2026-10-02T19:00:28.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T20:00:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106096996482506975"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/gcljk2lcGi",
+              "end": 28,
+              "expanded_url": "https://x.com/masquerade_78/status/2106096996482506975/photo/1",
+              "media_key": "3_2106096862013091840",
+              "start": 5,
+              "url": "https://t.co/gcljk2lcGi"
+            },
+            {
+              "display_url": "pic.x.com/gcljk2lcGi",
+              "end": 28,
+              "expanded_url": "https://x.com/masquerade_78/status/2106096996482506975/photo/1",
+              "media_key": "3_2106096894288224256",
+              "start": 5,
+              "url": "https://t.co/gcljk2lcGi"
+            },
+            {
+              "display_url": "pic.x.com/gcljk2lcGi",
+              "end": 28,
+              "expanded_url": "https://x.com/masquerade_78/status/2106096996482506975/photo/1",
+              "media_key": "3_2106096966908461056",
+              "start": 5,
+              "url": "https://t.co/gcljk2lcGi"
+            },
+            {
+              "display_url": "pic.x.com/gcljk2lcGi",
+              "end": 28,
+              "expanded_url": "https://x.com/masquerade_78/status/2106096996482506975/photo/1",
+              "media_key": "3_2106096979344547841",
+              "start": 5,
+              "url": "https://t.co/gcljk2lcGi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106096996482506975",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "3_2106096862013091840"
+          },
+          {
+            "media_key": "3_2106096894288224256"
+          },
+          {
+            "media_key": "3_2106096966908461056"
+          },
+          {
+            "media_key": "3_2106096979344547841"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6452,
+          "impression_count": 575954,
+          "like_count": 24279,
+          "quote_count": 39,
+          "reply_count": 4,
+          "retweet_count": 1204
+        },
+        "reply_settings": "everyone",
+        "text": "이건가? https://t.co/gcljk2lcGi"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 38,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 110,
+                "start": 100,
+                "username": "adCa00414"
+              },
+              {
+                "end": 125,
+                "start": 115,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2106350125081899310",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1541,
+          "following_count": 749,
+          "like_count": 4668,
+          "listed_count": 1,
+          "media_count": 227,
+          "tweet_count": 2307
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-12T12:06:41.000Z",
+        "description": "🔞🔞🔞🔞🔞🔞🔞🔞🔞🔞🔞🔞🔞🔞🔞🔞🔞\nhttps://t.co/70qlUELMCs\n🔞🔞🔞 R18 acount = @Masquerade_R18S",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 59,
+                "username": "Masquerade_R18S"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/110195677",
+                "end": 41,
+                "expanded_url": "https://www.pixiv.net/users/110195677",
+                "start": 18,
+                "url": "https://t.co/70qlUELMCs"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/110195677",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/110195677",
+                "start": 0,
+                "url": "https://t.co/70qlUELMCs"
+              }
+            ]
+          }
+        },
+        "id": "1668228243651174411",
+        "is_identity_verified": false,
+        "location": "kawasagi",
+        "most_recent_tweet_id": "2106096996482506975",
+        "name": "Masquerade 🔞",
+        "pinned_tweet_id": "2105624191114641651",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1668228243651174411/1758443603",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1982536432716541952/N3Ma3wIl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1533,
+          "following_count": 1370,
+          "like_count": 13767,
+          "listed_count": 5,
+          "media_count": 542,
+          "tweet_count": 956
+        },
+        "url": "https://t.co/70qlUELMCs",
+        "username": "masquerade_78",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

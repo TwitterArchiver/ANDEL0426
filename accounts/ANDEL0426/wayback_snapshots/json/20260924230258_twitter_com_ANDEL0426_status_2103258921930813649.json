@@ -1,0 +1,503 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2103092851043373056",
+        "3_2103092851043368960"
+      ],
+      "media_source_tweet_id": [
+        "2103092862309241153",
+        "2103092862309241153"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      }
+    ],
+    "conversation_id": "2103258921930813649",
+    "created_at": "2026-09-24T23:02:58.000Z",
+    "display_text_range": [
+      0,
+      95
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-25T00:02:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2103258921930813649"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1387964625799417862",
+          "start": 3,
+          "username": "minato_mzk"
+        },
+        {
+          "end": 69,
+          "id": "261149686",
+          "start": 60,
+          "username": "niko7116"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/cz4D9fxntk",
+          "end": 95,
+          "expanded_url": "https://x.com/minato_mzk/status/2103092862309241153/photo/1",
+          "media_key": "3_2103092851043373056",
+          "start": 72,
+          "url": "https://t.co/cz4D9fxntk"
+        },
+        {
+          "display_url": "pic.x.com/cz4D9fxntk",
+          "end": 95,
+          "expanded_url": "https://x.com/minato_mzk/status/2103092862309241153/photo/1",
+          "media_key": "3_2103092851043368960",
+          "start": 72,
+          "url": "https://t.co/cz4D9fxntk"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2103258921930813649",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2103092851043373056"
+      },
+      {
+        "media_key": "3_2103092851043368960"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 30
+    },
+    "referenced_tweets": [
+      {
+        "id": "2103092862309241153",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @minato_mzk: ※cosplay\n\n東方Project\n十六夜咲夜\n\n時間を止めて\n\n・\n\nphoto(@niko7116 ) https://t.co/cz4D9fxntk"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2103092851043373056",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HS-vziwakAAKz0s.jpg",
+        "width": 3072
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2103092851043368960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HS-vziwagAAnjRI.jpg",
+        "width": 2731
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2103092851043373056",
+            "3_2103092851043368960"
+          ],
+          "media_source_tweet_id": [
+            "2103092862309241153",
+            "2103092862309241153"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2103258921930813649",
+        "created_at": "2026-09-24T23:02:58.000Z",
+        "display_text_range": [
+          0,
+          95
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-25T00:02:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2103258921930813649"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1387964625799417862",
+              "start": 3,
+              "username": "minato_mzk"
+            },
+            {
+              "end": 69,
+              "id": "261149686",
+              "start": 60,
+              "username": "niko7116"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/cz4D9fxntk",
+              "end": 95,
+              "expanded_url": "https://x.com/minato_mzk/status/2103092862309241153/photo/1",
+              "media_key": "3_2103092851043373056",
+              "start": 72,
+              "url": "https://t.co/cz4D9fxntk"
+            },
+            {
+              "display_url": "pic.x.com/cz4D9fxntk",
+              "end": 95,
+              "expanded_url": "https://x.com/minato_mzk/status/2103092862309241153/photo/1",
+              "media_key": "3_2103092851043368960",
+              "start": 72,
+              "url": "https://t.co/cz4D9fxntk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103258921930813649",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2103092851043373056"
+          },
+          {
+            "media_key": "3_2103092851043368960"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 30
+        },
+        "referenced_tweets": [
+          {
+            "id": "2103092862309241153",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @minato_mzk: ※cosplay\n\n東方Project\n十六夜咲夜\n\n時間を止めて\n\n・\n\nphoto(@niko7116 ) https://t.co/cz4D9fxntk"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2103092851043373056",
+            "3_2103092851043368960"
+          ]
+        },
+        "author_id": "1387964625799417862",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2103092862309241153",
+        "created_at": "2026-09-24T12:03:06.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-24T13:03:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2103092862309241153"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 53,
+              "id": "261149686",
+              "start": 44,
+              "username": "niko7116"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/cz4D9fxntk",
+              "end": 79,
+              "expanded_url": "https://x.com/minato_mzk/status/2103092862309241153/photo/1",
+              "media_key": "3_2103092851043373056",
+              "start": 56,
+              "url": "https://t.co/cz4D9fxntk"
+            },
+            {
+              "display_url": "pic.x.com/cz4D9fxntk",
+              "end": 79,
+              "expanded_url": "https://x.com/minato_mzk/status/2103092862309241153/photo/1",
+              "media_key": "3_2103092851043368960",
+              "start": 56,
+              "url": "https://t.co/cz4D9fxntk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103092862309241153",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2103092851043373056"
+          },
+          {
+            "media_key": "3_2103092851043368960"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 10,
+          "impression_count": 2601,
+          "like_count": 137,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 30
+        },
+        "reply_settings": "everyone",
+        "text": "※cosplay\n\n東方Project\n十六夜咲夜\n\n時間を止めて\n\n・\n\nphoto(@niko7116 ) https://t.co/cz4D9fxntk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜无性别烟鬼喵｜互fo\n日本語下手desu 好兄弟@yoruheartpath\n非眼熟私信只回口令\n🚪30 纯绿墙外不加v 非得加的话150\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 46,
+                "start": 32,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 92,
+                "start": 82,
+                "username": "adCa00414"
+              },
+              {
+                "end": 107,
+                "start": 97,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "海女美术大学",
+        "most_recent_tweet_id": "2103258921930813649",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102977624972853248/F1ibTcqF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1432,
+          "following_count": 567,
+          "like_count": 3404,
+          "listed_count": 1,
+          "media_count": 167,
+          "tweet_count": 1650
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-04-30T02:58:57.000Z",
+        "description": "コスプレ♀︎￤重加工￤成人済￤新規個撮×￤不在がち￤170cm ￤ 男装女装￤ OP.DC他雑多",
+        "id": "1387964625799417862",
+        "is_identity_verified": false,
+        "location": "無加工掲載ダメ/ 関西",
+        "most_recent_tweet_id": "2103257532127203591",
+        "name": "みなと",
+        "pinned_tweet_id": "1998000544510779855",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1387964625799417862/1787490717",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082634894774349825/YHmGMizH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6492,
+          "following_count": 221,
+          "like_count": 39984,
+          "listed_count": 71,
+          "media_count": 519,
+          "tweet_count": 26134
+        },
+        "url": "",
+        "username": "minato_mzk",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-03-05T10:19:32.000Z",
+        "description": "Ex-コスプレ撮影🧚　エンドフィールド撮りたい",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "cos.guide/i/niko7116",
+                "end": 23,
+                "expanded_url": "http://cos.guide/i/niko7116",
+                "start": 0,
+                "url": "https://t.co/zKiXsAu2Xg"
+              }
+            ]
+          }
+        },
+        "id": "261149686",
+        "is_identity_verified": false,
+        "location": "関西📷作例&ご依頼→",
+        "most_recent_tweet_id": "2103123100514865534",
+        "name": "にこ@みのお(土)",
+        "pinned_tweet_id": "2039641356537352644",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/261149686/1687738127",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1498972008377634816/4s1SJNeA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8086,
+          "following_count": 1554,
+          "like_count": 55102,
+          "listed_count": 222,
+          "media_count": 3010,
+          "tweet_count": 38612
+        },
+        "url": "https://t.co/zKiXsAu2Xg",
+        "username": "niko7116",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

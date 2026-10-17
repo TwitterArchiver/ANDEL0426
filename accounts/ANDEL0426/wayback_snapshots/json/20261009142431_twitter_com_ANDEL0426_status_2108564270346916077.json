@@ -1,0 +1,318 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108209551849971713"
+      ],
+      "media_source_tweet_id": [
+        "2108209746125938995"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2108564270346916077",
+    "created_at": "2026-10-09T14:24:31.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-09T15:24:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108564270346916077"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1445972909688647684",
+          "start": 3,
+          "username": "X_Xmomo_25"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/5LjOCBGIIW",
+          "end": 44,
+          "expanded_url": "https://x.com/X_Xmomo_25/status/2108209746125938995/photo/1",
+          "media_key": "3_2108209551849971713",
+          "start": 21,
+          "url": "https://t.co/5LjOCBGIIW"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108564270346916077",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2108209551849971713"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1357
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108209746125938995",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @X_Xmomo_25: 炉心融解 https://t.co/5LjOCBGIIW"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3169,
+        "media_key": "3_2108209551849971713",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUHdauoaYAE5nGH.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108209551849971713"
+          ],
+          "media_source_tweet_id": [
+            "2108209746125938995"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2108564270346916077",
+        "created_at": "2026-10-09T14:24:31.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T15:24:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108564270346916077"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1445972909688647684",
+              "start": 3,
+              "username": "X_Xmomo_25"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/5LjOCBGIIW",
+              "end": 44,
+              "expanded_url": "https://x.com/X_Xmomo_25/status/2108209746125938995/photo/1",
+              "media_key": "3_2108209551849971713",
+              "start": 21,
+              "url": "https://t.co/5LjOCBGIIW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108564270346916077",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2108209551849971713"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1357
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108209746125938995",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @X_Xmomo_25: 炉心融解 https://t.co/5LjOCBGIIW"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108209551849971713"
+          ]
+        },
+        "author_id": "1445972909688647684",
+        "conversation_id": "2108209746125938995",
+        "created_at": "2026-10-08T14:55:46.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T15:55:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108209746125938995"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/5LjOCBGIIW",
+              "end": 28,
+              "expanded_url": "https://x.com/X_Xmomo_25/status/2108209746125938995/photo/1",
+              "media_key": "3_2108209551849971713",
+              "start": 5,
+              "url": "https://t.co/5LjOCBGIIW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108209746125938995",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2108209551849971713"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 467,
+          "impression_count": 61496,
+          "like_count": 7458,
+          "quote_count": 12,
+          "reply_count": 4,
+          "retweet_count": 1357
+        },
+        "reply_settings": "everyone",
+        "text": "炉心融解 https://t.co/5LjOCBGIIW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n亲人@PoisonN8964\n我老婆我宝宝@hanhanboy_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 38,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 82,
+                "start": 70,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 100,
+                "start": 89,
+                "username": "hanhanboy_"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2108564270346916077",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1657,
+          "following_count": 819,
+          "like_count": 4969,
+          "listed_count": 1,
+          "media_count": 241,
+          "tweet_count": 2557
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-10-07T04:43:10.000Z",
+        "description": "無言フォロー失礼します‖别垢→@momomomomo25_‖中国語○ 日本語△‖雜多‖✉➪https://t.co/Wmpa1GCbCW",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 15,
+                "username": "momomomomo25_"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "marshmallow-qa.com/o3svltnaa3bnehi",
+                "end": 68,
+                "expanded_url": "https://marshmallow-qa.com/o3svltnaa3bnehi",
+                "start": 45,
+                "url": "https://t.co/Wmpa1GCbCW"
+              }
+            ]
+          }
+        },
+        "id": "1445972909688647684",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108362715278569814",
+        "name": "リンシア",
+        "pinned_tweet_id": "2064665603496124575",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1445972909688647684/1776268406",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2044444140411535360/39zODNO4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 681,
+          "following_count": 145,
+          "like_count": 3571,
+          "listed_count": 5,
+          "media_count": 119,
+          "tweet_count": 808
+        },
+        "url": "",
+        "username": "X_Xmomo_25",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

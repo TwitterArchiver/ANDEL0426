@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2105913365449281977",
+    "created_at": "2026-10-02T07:08:10.000Z",
+    "display_text_range": [
+      8,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-02T08:08:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2105917743694590067"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2085457755243167744",
+          "start": 0,
+          "username": "HR3EOO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105917743694590067",
+    "in_reply_to_user_id": "2085457755243167744",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105913365449281977",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@HR3EOO 我一拳打死他全家"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1802,
+        "media_key": "3_2105913358717435904",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTm1CsoaQAATKMp.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2105913365449281977",
+        "created_at": "2026-10-02T07:08:10.000Z",
+        "display_text_range": [
+          8,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T08:08:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105917743694590067"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2085457755243167744",
+              "start": 0,
+              "username": "HR3EOO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105917743694590067",
+        "in_reply_to_user_id": "2085457755243167744",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105913365449281977",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HR3EOO 我一拳打死他全家"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105913358717435904"
+          ]
+        },
+        "author_id": "2085457755243167744",
+        "conversation_id": "2105913365449281977",
+        "created_at": "2026-10-02T06:50:46.000Z",
+        "display_text_range": [
+          0,
+          126
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T07:50:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105913365449281977"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/D9osSxnb4H",
+              "end": 150,
+              "expanded_url": "https://x.com/HR3EOO/status/2105913365449281977/photo/1",
+              "media_key": "3_2105913358717435904",
+              "start": 127,
+              "url": "https://t.co/D9osSxnb4H"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105913365449281977",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2105913358717435904"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "天哪…真是……被你说中了！ヽ( ຶ▮ ຶ)ﾉ!!!\n我缺爱哦，但我不刻薄…我很温柔的！无论现实还是网络，跟我接触过的人都说我闷骚。₍ᐢ ›̥̥̥ ༝ ‹̥̥̥ ᐢ₎\n我刷存在感…刷存在感，好吧喔……我确实在刷存在感，我就喜欢这样说话呀…₊⁺♡̶♡̶₊⁺ \n其实我说话挺正常的，把颜文字去掉你再看看呢？(*ˊ˘ˋ*)｡♪:*°顶多，算个温柔的人。\n这条消息看了其实有点伤心喔…不过我喜欢你，谢谢你的评价…"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 171,
+          "like_count": 13,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "天哪…真是……被你说中了！ヽ( ຶ▮ ຶ)ﾉ!!!\n我缺爱哦，但我不刻薄…我很温柔的！无论现实还是网络，跟我接触过的人都说我闷骚。₍ᐢ ›̥̥̥ ༝ ‹̥̥̥ ᐢ₎\n我刷存在感…刷存在感，好吧喔……我确实在刷存在感，我就喜欢这样说话呀…₊⁺♡̶♡̶₊⁺ https://t.co/D9osSxnb4H"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 38,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 110,
+                "start": 100,
+                "username": "adCa00414"
+              },
+              {
+                "end": 125,
+                "start": 115,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2105917743694590067",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1521,
+          "following_count": 740,
+          "like_count": 4487,
+          "listed_count": 1,
+          "media_count": 214,
+          "tweet_count": 2202
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-06T20:11:53.000Z",
+        "description": "=穆穆(2.0)\n2012｜女\n发碎碎念的，可能负面帖子较多\n来找我交朋友吧☆\"˚. ⑅ ☆",
+        "id": "2085457755243167744",
+        "is_identity_verified": false,
+        "location": "Your heart♡",
+        "most_recent_tweet_id": "2105917759683252277",
+        "name": "hr3eoo",
+        "pinned_tweet_id": "2105264256971395210",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2085457755243167744/1790492663",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104104851718422528/ooGu9HWn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 266,
+          "following_count": 180,
+          "like_count": 4426,
+          "listed_count": 1,
+          "media_count": 57,
+          "tweet_count": 843
+        },
+        "url": "",
+        "username": "HR3EOO",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

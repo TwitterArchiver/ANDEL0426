@@ -1,0 +1,627 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2105710300502626304",
+        "3_2105710307599323136",
+        "3_2105710314620661760",
+        "3_2105710322082308097"
+      ],
+      "media_source_tweet_id": [
+        "2105710328038211969",
+        "2105710328038211969",
+        "2105710328038211969",
+        "2105710328038211969"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "id": "1104125539877412864",
+          "name": "Miku Hatsune"
+        }
+      },
+      {
+        "domain": {
+          "description": "A person or other being in a narrative work of art, like Tom Sawyer or Jon Snow",
+          "id": "122",
+          "name": "Fictional Character"
+        },
+        "entity": {
+          "id": "1104125539877412864",
+          "name": "Miku Hatsune"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1104125539877412864",
+          "name": "Miku Hatsune"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1247236287485997056",
+          "name": "Vocaloid"
+        }
+      }
+    ],
+    "conversation_id": "2105905930844111286",
+    "created_at": "2026-10-02T06:21:14.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-02T07:21:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2105905930844111286"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 20,
+          "start": 15,
+          "tag": "初音ミク"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1954887123317739520",
+          "start": 3,
+          "username": "mefjik0_0"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Fl8g1NAIIi",
+          "end": 44,
+          "expanded_url": "https://x.com/mefjik0_0/status/2105710328038211969/photo/1",
+          "media_key": "3_2105710300502626304",
+          "start": 21,
+          "url": "https://t.co/Fl8g1NAIIi"
+        },
+        {
+          "display_url": "pic.x.com/Fl8g1NAIIi",
+          "end": 44,
+          "expanded_url": "https://x.com/mefjik0_0/status/2105710328038211969/photo/1",
+          "media_key": "3_2105710307599323136",
+          "start": 21,
+          "url": "https://t.co/Fl8g1NAIIi"
+        },
+        {
+          "display_url": "pic.x.com/Fl8g1NAIIi",
+          "end": 44,
+          "expanded_url": "https://x.com/mefjik0_0/status/2105710328038211969/photo/1",
+          "media_key": "3_2105710314620661760",
+          "start": 21,
+          "url": "https://t.co/Fl8g1NAIIi"
+        },
+        {
+          "display_url": "pic.x.com/Fl8g1NAIIi",
+          "end": 44,
+          "expanded_url": "https://x.com/mefjik0_0/status/2105710328038211969/photo/1",
+          "media_key": "3_2105710322082308097",
+          "start": 21,
+          "url": "https://t.co/Fl8g1NAIIi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105905930844111286",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2105710300502626304"
+      },
+      {
+        "media_key": "3_2105710307599323136"
+      },
+      {
+        "media_key": "3_2105710314620661760"
+      },
+      {
+        "media_key": "3_2105710322082308097"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 457
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105710328038211969",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @mefjik0_0: #初音ミク https://t.co/Fl8g1NAIIi"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2000,
+        "media_key": "3_2105710300502626304",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTj8XJ1XEAA_AqZ.jpg",
+        "width": 713
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2105710307599323136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTj8XkRWEAA4NNC.jpg",
+        "width": 786
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2105710314620661760",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTj8X-bXMAAVOzI.jpg",
+        "width": 784
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2105710322082308097",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTj8YaOW4AEycRr.jpg",
+        "width": 712
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105710300502626304",
+            "3_2105710307599323136",
+            "3_2105710314620661760",
+            "3_2105710322082308097"
+          ],
+          "media_source_tweet_id": [
+            "2105710328038211969",
+            "2105710328038211969",
+            "2105710328038211969",
+            "2105710328038211969"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1104125539877412864",
+              "name": "Miku Hatsune"
+            }
+          },
+          {
+            "domain": {
+              "description": "A person or other being in a narrative work of art, like Tom Sawyer or Jon Snow",
+              "id": "122",
+              "name": "Fictional Character"
+            },
+            "entity": {
+              "id": "1104125539877412864",
+              "name": "Miku Hatsune"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1104125539877412864",
+              "name": "Miku Hatsune"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1247236287485997056",
+              "name": "Vocaloid"
+            }
+          }
+        ],
+        "conversation_id": "2105905930844111286",
+        "created_at": "2026-10-02T06:21:14.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T07:21:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105905930844111286"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 20,
+              "start": 15,
+              "tag": "初音ミク"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1954887123317739520",
+              "start": 3,
+              "username": "mefjik0_0"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Fl8g1NAIIi",
+              "end": 44,
+              "expanded_url": "https://x.com/mefjik0_0/status/2105710328038211969/photo/1",
+              "media_key": "3_2105710300502626304",
+              "start": 21,
+              "url": "https://t.co/Fl8g1NAIIi"
+            },
+            {
+              "display_url": "pic.x.com/Fl8g1NAIIi",
+              "end": 44,
+              "expanded_url": "https://x.com/mefjik0_0/status/2105710328038211969/photo/1",
+              "media_key": "3_2105710307599323136",
+              "start": 21,
+              "url": "https://t.co/Fl8g1NAIIi"
+            },
+            {
+              "display_url": "pic.x.com/Fl8g1NAIIi",
+              "end": 44,
+              "expanded_url": "https://x.com/mefjik0_0/status/2105710328038211969/photo/1",
+              "media_key": "3_2105710314620661760",
+              "start": 21,
+              "url": "https://t.co/Fl8g1NAIIi"
+            },
+            {
+              "display_url": "pic.x.com/Fl8g1NAIIi",
+              "end": 44,
+              "expanded_url": "https://x.com/mefjik0_0/status/2105710328038211969/photo/1",
+              "media_key": "3_2105710322082308097",
+              "start": 21,
+              "url": "https://t.co/Fl8g1NAIIi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105905930844111286",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2105710300502626304"
+          },
+          {
+            "media_key": "3_2105710307599323136"
+          },
+          {
+            "media_key": "3_2105710314620661760"
+          },
+          {
+            "media_key": "3_2105710322082308097"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 457
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105710328038211969",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @mefjik0_0: #初音ミク https://t.co/Fl8g1NAIIi"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105710300502626304",
+            "3_2105710307599323136",
+            "3_2105710314620661760",
+            "3_2105710322082308097"
+          ]
+        },
+        "author_id": "1954887123317739520",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1104125539877412864",
+              "name": "Miku Hatsune"
+            }
+          },
+          {
+            "domain": {
+              "description": "A person or other being in a narrative work of art, like Tom Sawyer or Jon Snow",
+              "id": "122",
+              "name": "Fictional Character"
+            },
+            "entity": {
+              "id": "1104125539877412864",
+              "name": "Miku Hatsune"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1104125539877412864",
+              "name": "Miku Hatsune"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1247236287485997056",
+              "name": "Vocaloid"
+            }
+          }
+        ],
+        "conversation_id": "2105710328038211969",
+        "created_at": "2026-10-01T17:23:59.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T18:23:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105710328038211969"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 5,
+              "start": 0,
+              "tag": "初音ミク"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Fl8g1NAIIi",
+              "end": 29,
+              "expanded_url": "https://x.com/mefjik0_0/status/2105710328038211969/photo/1",
+              "media_key": "3_2105710300502626304",
+              "start": 6,
+              "url": "https://t.co/Fl8g1NAIIi"
+            },
+            {
+              "display_url": "pic.x.com/Fl8g1NAIIi",
+              "end": 29,
+              "expanded_url": "https://x.com/mefjik0_0/status/2105710328038211969/photo/1",
+              "media_key": "3_2105710307599323136",
+              "start": 6,
+              "url": "https://t.co/Fl8g1NAIIi"
+            },
+            {
+              "display_url": "pic.x.com/Fl8g1NAIIi",
+              "end": 29,
+              "expanded_url": "https://x.com/mefjik0_0/status/2105710328038211969/photo/1",
+              "media_key": "3_2105710314620661760",
+              "start": 6,
+              "url": "https://t.co/Fl8g1NAIIi"
+            },
+            {
+              "display_url": "pic.x.com/Fl8g1NAIIi",
+              "end": 29,
+              "expanded_url": "https://x.com/mefjik0_0/status/2105710328038211969/photo/1",
+              "media_key": "3_2105710322082308097",
+              "start": 6,
+              "url": "https://t.co/Fl8g1NAIIi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105710328038211969",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2105710300502626304"
+          },
+          {
+            "media_key": "3_2105710307599323136"
+          },
+          {
+            "media_key": "3_2105710314620661760"
+          },
+          {
+            "media_key": "3_2105710322082308097"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 240,
+          "impression_count": 22768,
+          "like_count": 3576,
+          "quote_count": 3,
+          "reply_count": 1,
+          "retweet_count": 457
+        },
+        "reply_settings": "everyone",
+        "text": "#初音ミク https://t.co/Fl8g1NAIIi"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 38,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 110,
+                "start": 100,
+                "username": "adCa00414"
+              },
+              {
+                "end": 125,
+                "start": 115,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2105905930844111286",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1521,
+          "following_count": 740,
+          "like_count": 4485,
+          "listed_count": 1,
+          "media_count": 214,
+          "tweet_count": 2199
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-11T12:47:21.000Z",
+        "description": "𐔌՞. .՞𐦯₊˚⊹\n❖ 1/3 cm slots available | COMMS OPEN | NO AI ✖ ⊹\n❖ comms info - https://t.co/MvaMMqOdru ⊹\n❖ VGen - https://t.co/8RpDgAlEp8 ⊹",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "mefjik.carrd.co",
+                "end": 99,
+                "expanded_url": "https://mefjik.carrd.co/",
+                "start": 76,
+                "url": "https://t.co/MvaMMqOdru"
+              },
+              {
+                "display_url": "vgen.co/mefjik0_0",
+                "end": 134,
+                "expanded_url": "https://vgen.co/mefjik0_0",
+                "start": 111,
+                "url": "https://t.co/8RpDgAlEp8"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ko-fi.com/mefjik",
+                "end": 23,
+                "expanded_url": "https://ko-fi.com/mefjik",
+                "start": 0,
+                "url": "https://t.co/9BfqUtkVtr"
+              }
+            ]
+          }
+        },
+        "id": "1954887123317739520",
+        "is_identity_verified": false,
+        "location": "❖ eng/ukr/rus ⊹ 💉",
+        "most_recent_tweet_id": "2105710328038211969",
+        "name": "❖ mefjik ❖",
+        "pinned_tweet_id": "2104981951350263939",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1954887123317739520/1777703040",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2050461786810232832/tkzWeFsT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1846,
+          "following_count": 476,
+          "like_count": 25406,
+          "listed_count": 4,
+          "media_count": 125,
+          "tweet_count": 350
+        },
+        "url": "https://t.co/9BfqUtkVtr",
+        "username": "mefjik0_0",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

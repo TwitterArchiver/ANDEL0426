@@ -1,0 +1,330 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2106778437650395136"
+      ],
+      "media_source_tweet_id": [
+        "2106778447158911075"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2107314809507303877",
+    "created_at": "2026-10-06T03:39:37.000Z",
+    "display_text_range": [
+      0,
+      71
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T04:39:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107314809507303877"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 26,
+          "start": 15,
+          "tag": "10月4日は天子の日"
+        },
+        {
+          "end": 39,
+          "start": 27,
+          "tag": "10月5日はてんこの日"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1635555194305155073",
+          "start": 3,
+          "username": "CHUQI1030"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/YyPRJ8C8g0",
+          "end": 71,
+          "expanded_url": "https://x.com/CHUQI1030/status/2106778447158911075/photo/1",
+          "media_key": "3_2106778437650395136",
+          "start": 48,
+          "url": "https://t.co/YyPRJ8C8g0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107314809507303877",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2106778437650395136"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 387
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106778447158911075",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @CHUQI1030: #10月4日は天子の日\n#10月5日はてんこの日 \n收集了一些🍑 https://t.co/YyPRJ8C8g0"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2106778437650395136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTzH06yasAA_UaX.jpg",
+        "width": 769
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106778437650395136"
+          ],
+          "media_source_tweet_id": [
+            "2106778447158911075"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2107314809507303877",
+        "created_at": "2026-10-06T03:39:37.000Z",
+        "display_text_range": [
+          0,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T04:39:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107314809507303877"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 26,
+              "start": 15,
+              "tag": "10月4日は天子の日"
+            },
+            {
+              "end": 39,
+              "start": 27,
+              "tag": "10月5日はてんこの日"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1635555194305155073",
+              "start": 3,
+              "username": "CHUQI1030"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/YyPRJ8C8g0",
+              "end": 71,
+              "expanded_url": "https://x.com/CHUQI1030/status/2106778447158911075/photo/1",
+              "media_key": "3_2106778437650395136",
+              "start": 48,
+              "url": "https://t.co/YyPRJ8C8g0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107314809507303877",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2106778437650395136"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 387
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106778447158911075",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @CHUQI1030: #10月4日は天子の日\n#10月5日はてんこの日 \n收集了一些🍑 https://t.co/YyPRJ8C8g0"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106778437650395136"
+          ]
+        },
+        "author_id": "1635555194305155073",
+        "conversation_id": "2106778447158911075",
+        "created_at": "2026-10-04T16:08:18.000Z",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T17:08:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106778447158911075"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 11,
+              "start": 0,
+              "tag": "10月4日は天子の日"
+            },
+            {
+              "end": 24,
+              "start": 12,
+              "tag": "10月5日はてんこの日"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/YyPRJ8C8g0",
+              "end": 56,
+              "expanded_url": "https://x.com/CHUQI1030/status/2106778447158911075/photo/1",
+              "media_key": "3_2106778437650395136",
+              "start": 33,
+              "url": "https://t.co/YyPRJ8C8g0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106778447158911075",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2106778437650395136"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 388,
+          "impression_count": 52921,
+          "like_count": 3753,
+          "quote_count": 20,
+          "reply_count": 33,
+          "retweet_count": 387
+        },
+        "reply_settings": "everyone",
+        "text": "#10月4日は天子の日\n#10月5日はてんこの日 \n收集了一些🍑 https://t.co/YyPRJ8C8g0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n亲人@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 38,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 110,
+                "start": 98,
+                "username": "PoisonN8964"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2107314809507303877",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1573,
+          "following_count": 766,
+          "like_count": 4757,
+          "listed_count": 1,
+          "media_count": 237,
+          "tweet_count": 2400
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-03-14T08:15:33.000Z",
+        "description": "OC/同人 和些普通的日常 不會一直畫同一種東西              \n💙",
+        "id": "1635555194305155073",
+        "is_identity_verified": false,
+        "location": "死前看海",
+        "most_recent_tweet_id": "2107306343589904803",
+        "name": "初柒",
+        "pinned_tweet_id": "1771522112962121924",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1635555194305155073/1731472746",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106984859067670528/BtXpT-61_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 397,
+          "following_count": 181,
+          "like_count": 4291,
+          "listed_count": 1,
+          "media_count": 31,
+          "tweet_count": 1948
+        },
+        "url": "",
+        "username": "CHUQI1030",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

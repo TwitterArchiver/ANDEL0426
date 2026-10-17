@@ -1,0 +1,320 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2102689648233615360"
+      ],
+      "media_source_tweet_id": [
+        "2102689655770820622"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2103256267510964630",
+    "created_at": "2026-09-24T22:52:25.000Z",
+    "display_text_range": [
+      0,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-24T23:52:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2103256267510964630"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1785565333195288576",
+          "start": 3,
+          "username": "Ramu_rice16"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/gykKQC9ycV",
+          "end": 52,
+          "expanded_url": "https://x.com/Ramu_rice16/status/2102689655770820622/photo/1",
+          "media_key": "3_2102689648233615360",
+          "start": 29,
+          "url": "https://t.co/gykKQC9ycV"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2103256267510964630",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2102689648233615360"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 181
+    },
+    "referenced_tweets": [
+      {
+        "id": "2102689655770820622",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Ramu_rice16: 銃剣メイド 十六夜咲夜 https://t.co/gykKQC9ycV"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2102689648233615360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HS5BGDPbEAApJLi.jpg",
+        "width": 1318
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2102689648233615360"
+          ],
+          "media_source_tweet_id": [
+            "2102689655770820622"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2103256267510964630",
+        "created_at": "2026-09-24T22:52:25.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-24T23:52:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2103256267510964630"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1785565333195288576",
+              "start": 3,
+              "username": "Ramu_rice16"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/gykKQC9ycV",
+              "end": 52,
+              "expanded_url": "https://x.com/Ramu_rice16/status/2102689655770820622/photo/1",
+              "media_key": "3_2102689648233615360",
+              "start": 29,
+              "url": "https://t.co/gykKQC9ycV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103256267510964630",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2102689648233615360"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 181
+        },
+        "referenced_tweets": [
+          {
+            "id": "2102689655770820622",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Ramu_rice16: 銃剣メイド 十六夜咲夜 https://t.co/gykKQC9ycV"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2102689648233615360"
+          ]
+        },
+        "author_id": "1785565333195288576",
+        "conversation_id": "2102689655770820622",
+        "created_at": "2026-09-23T09:20:54.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-23T10:20:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2102689655770820622"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/gykKQC9ycV",
+              "end": 35,
+              "expanded_url": "https://x.com/Ramu_rice16/status/2102689655770820622/photo/1",
+              "media_key": "3_2102689648233615360",
+              "start": 12,
+              "url": "https://t.co/gykKQC9ycV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2102689655770820622",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2102689648233615360"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 315,
+          "impression_count": 19993,
+          "like_count": 2314,
+          "quote_count": 2,
+          "reply_count": 10,
+          "retweet_count": 181
+        },
+        "reply_settings": "everyone",
+        "text": "銃剣メイド 十六夜咲夜 https://t.co/gykKQC9ycV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜无性别烟鬼喵｜互fo\n日本語下手desu 好兄弟@yoruheartpath\n非眼熟私信只回口令\n🚪30 纯绿墙外不加v 非得加的话150\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 46,
+                "start": 32,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 92,
+                "start": 82,
+                "username": "adCa00414"
+              },
+              {
+                "end": 107,
+                "start": 97,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "海女美术大学",
+        "most_recent_tweet_id": "2103256267510964630",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102977624972853248/F1ibTcqF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1432,
+          "following_count": 561,
+          "like_count": 3381,
+          "listed_count": 1,
+          "media_count": 167,
+          "tweet_count": 1641
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-01T07:02:17.000Z",
+        "description": "18関西/衣装製作🪡\nHelsing 東方Project KH♡\nｵﾀｸ垢@Ramugohan",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 47,
+                "start": 37,
+                "username": "Ramugohan"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/Ramurice16",
+                "end": 23,
+                "expanded_url": "https://lit.link/Ramurice16",
+                "start": 0,
+                "url": "https://t.co/vVJZHc03Yk"
+              }
+            ]
+          }
+        },
+        "id": "1785565333195288576",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2102689655770820622",
+        "name": "らむねごはん",
+        "pinned_tweet_id": "1984531777210499467",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1785565333195288576/1775403645",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1984617781623734279/UXH2iLq0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 16697,
+          "following_count": 492,
+          "like_count": 17309,
+          "listed_count": 73,
+          "media_count": 472,
+          "tweet_count": 7529
+        },
+        "url": "https://t.co/vVJZHc03Yk",
+        "username": "Ramu_rice16",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

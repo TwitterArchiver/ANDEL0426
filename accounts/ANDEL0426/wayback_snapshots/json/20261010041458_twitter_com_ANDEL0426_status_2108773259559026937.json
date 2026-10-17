@@ -1,0 +1,339 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2108503598749589506"
+      ],
+      "media_source_tweet_id": [
+        "2108503639899942957"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2108773259559026937",
+    "created_at": "2026-10-10T04:14:58.000Z",
+    "display_text_range": [
+      0,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T05:14:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108773259559026937"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1785565333195288576",
+          "start": 3,
+          "username": "Ramu_rice16"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/imzjis1imt",
+          "end": 51,
+          "expanded_url": "https://x.com/Ramu_rice16/status/2108503639899942957/video/1",
+          "media_key": "13_2108503598749589506",
+          "start": 28,
+          "url": "https://t.co/imzjis1imt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108773259559026937",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2108503598749589506"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 52
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108503639899942957",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Ramu_rice16: いぬさくや🐕 ͗ ͗ https://t.co/imzjis1imt"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 10000,
+        "height": 1280,
+        "media_key": "13_2108503598749589506",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2108503598749589506/img/lBFyDJn9z6-7zJ6D.jpg",
+        "public_metrics": {
+          "view_count": 1495
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108503598749589506/vid/avc1/320x568/VoeNr2VcZNeyj01e.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108503598749589506/vid/avc1/480x852/W0JH6WMr-Ee-DZHy.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108503598749589506/vid/avc1/720x1280/EVE5Ll6bebPSCXrI.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2108503598749589506/pl/3ejvJ26FvgQjf3SC.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2108503598749589506"
+          ],
+          "media_source_tweet_id": [
+            "2108503639899942957"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2108773259559026937",
+        "created_at": "2026-10-10T04:14:58.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T05:14:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108773259559026937"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1785565333195288576",
+              "start": 3,
+              "username": "Ramu_rice16"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/imzjis1imt",
+              "end": 51,
+              "expanded_url": "https://x.com/Ramu_rice16/status/2108503639899942957/video/1",
+              "media_key": "13_2108503598749589506",
+              "start": 28,
+              "url": "https://t.co/imzjis1imt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108773259559026937",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2108503598749589506"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 52
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108503639899942957",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Ramu_rice16: いぬさくや🐕 ͗ ͗ https://t.co/imzjis1imt"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2108503598749589506"
+          ]
+        },
+        "author_id": "1785565333195288576",
+        "conversation_id": "2108503639899942957",
+        "created_at": "2026-10-09T10:23:36.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T11:23:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108503639899942957"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/imzjis1imt",
+              "end": 34,
+              "expanded_url": "https://x.com/Ramu_rice16/status/2108503639899942957/video/1",
+              "media_key": "13_2108503598749589506",
+              "start": 11,
+              "url": "https://t.co/imzjis1imt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108503639899942957",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2108503598749589506"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 66,
+          "impression_count": 5204,
+          "like_count": 802,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 52
+        },
+        "reply_settings": "everyone",
+        "text": "いぬさくや🐕 ͗ ͗ https://t.co/imzjis1imt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n自拍都是高p和本人线下无联系\n亲人@PoisonN8964\n@yaniko3301",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 42,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 66,
+                "start": 55,
+                "username": "yaniko3301"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2108773259559026937",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1659,
+          "following_count": 839,
+          "like_count": 5037,
+          "listed_count": 1,
+          "media_count": 244,
+          "tweet_count": 2600
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-01T07:02:17.000Z",
+        "description": "18関西/衣装製作🪡\nHelsing 東方Project \nｵﾀｸ垢@Ramugohan",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 34,
+                "username": "Ramugohan"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/Ramurice16",
+                "end": 23,
+                "expanded_url": "https://lit.link/Ramurice16",
+                "start": 0,
+                "url": "https://t.co/vVJZHc0BNS"
+              }
+            ]
+          }
+        },
+        "id": "1785565333195288576",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108568157405462620",
+        "name": "らむねごはん☾紅楼夢",
+        "pinned_tweet_id": "1984531777210499467",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1785565333195288576/1775403645",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1984617781623734279/UXH2iLq0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 16788,
+          "following_count": 503,
+          "like_count": 17372,
+          "listed_count": 73,
+          "media_count": 478,
+          "tweet_count": 7555
+        },
+        "url": "https://t.co/vVJZHc0BNS",
+        "username": "Ramu_rice16",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

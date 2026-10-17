@@ -1,0 +1,492 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2104922882250002432",
+        "3_2104922897609527296",
+        "3_2104922913724088320",
+        "3_2104922928370601984"
+      ],
+      "media_source_tweet_id": [
+        "2104923017268859044",
+        "2104923017268859044",
+        "2104923017268859044",
+        "2104923017268859044"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2104976787386331448",
+    "created_at": "2026-09-29T16:49:09.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-29T17:49:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2104976787386331448"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "864346067650830338",
+          "start": 3,
+          "username": "Redd__009"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ix3MeCDYCO",
+          "end": 41,
+          "expanded_url": "https://x.com/Redd__009/status/2104923017268859044/photo/1",
+          "media_key": "3_2104922882250002432",
+          "start": 18,
+          "url": "https://t.co/ix3MeCDYCO"
+        },
+        {
+          "display_url": "pic.x.com/ix3MeCDYCO",
+          "end": 41,
+          "expanded_url": "https://x.com/Redd__009/status/2104923017268859044/photo/1",
+          "media_key": "3_2104922897609527296",
+          "start": 18,
+          "url": "https://t.co/ix3MeCDYCO"
+        },
+        {
+          "display_url": "pic.x.com/ix3MeCDYCO",
+          "end": 41,
+          "expanded_url": "https://x.com/Redd__009/status/2104923017268859044/photo/1",
+          "media_key": "3_2104922913724088320",
+          "start": 18,
+          "url": "https://t.co/ix3MeCDYCO"
+        },
+        {
+          "display_url": "pic.x.com/ix3MeCDYCO",
+          "end": 41,
+          "expanded_url": "https://x.com/Redd__009/status/2104923017268859044/photo/1",
+          "media_key": "3_2104922928370601984",
+          "start": 18,
+          "url": "https://t.co/ix3MeCDYCO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2104976787386331448",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2104922882250002432"
+      },
+      {
+        "media_key": "3_2104922897609527296"
+      },
+      {
+        "media_key": "3_2104922913724088320"
+      },
+      {
+        "media_key": "3_2104922928370601984"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 98
+    },
+    "referenced_tweets": [
+      {
+        "id": "2104923017268859044",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Redd__009: 🩸🦇 https://t.co/ix3MeCDYCO"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1200,
+        "media_key": "3_2104922882250002432",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTYwNYQaUAABB1N.jpg",
+        "width": 400
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2104922897609527296",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTYwOReaEAAKIBi.jpg",
+        "width": 400
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2104922913724088320",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTYwPNgawAArOfW.jpg",
+        "width": 400
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2104922928370601984",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTYwQEEa0AA-r-3.jpg",
+        "width": 400
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2104922882250002432",
+            "3_2104922897609527296",
+            "3_2104922913724088320",
+            "3_2104922928370601984"
+          ],
+          "media_source_tweet_id": [
+            "2104923017268859044",
+            "2104923017268859044",
+            "2104923017268859044",
+            "2104923017268859044"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2104976787386331448",
+        "created_at": "2026-09-29T16:49:09.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-29T17:49:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2104976787386331448"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "864346067650830338",
+              "start": 3,
+              "username": "Redd__009"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ix3MeCDYCO",
+              "end": 41,
+              "expanded_url": "https://x.com/Redd__009/status/2104923017268859044/photo/1",
+              "media_key": "3_2104922882250002432",
+              "start": 18,
+              "url": "https://t.co/ix3MeCDYCO"
+            },
+            {
+              "display_url": "pic.x.com/ix3MeCDYCO",
+              "end": 41,
+              "expanded_url": "https://x.com/Redd__009/status/2104923017268859044/photo/1",
+              "media_key": "3_2104922897609527296",
+              "start": 18,
+              "url": "https://t.co/ix3MeCDYCO"
+            },
+            {
+              "display_url": "pic.x.com/ix3MeCDYCO",
+              "end": 41,
+              "expanded_url": "https://x.com/Redd__009/status/2104923017268859044/photo/1",
+              "media_key": "3_2104922913724088320",
+              "start": 18,
+              "url": "https://t.co/ix3MeCDYCO"
+            },
+            {
+              "display_url": "pic.x.com/ix3MeCDYCO",
+              "end": 41,
+              "expanded_url": "https://x.com/Redd__009/status/2104923017268859044/photo/1",
+              "media_key": "3_2104922928370601984",
+              "start": 18,
+              "url": "https://t.co/ix3MeCDYCO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104976787386331448",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2104922882250002432"
+          },
+          {
+            "media_key": "3_2104922897609527296"
+          },
+          {
+            "media_key": "3_2104922913724088320"
+          },
+          {
+            "media_key": "3_2104922928370601984"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 98
+        },
+        "referenced_tweets": [
+          {
+            "id": "2104923017268859044",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Redd__009: 🩸🦇 https://t.co/ix3MeCDYCO"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2104922882250002432",
+            "3_2104922897609527296",
+            "3_2104922913724088320",
+            "3_2104922928370601984"
+          ]
+        },
+        "author_id": "864346067650830338",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2104923017268859044",
+        "created_at": "2026-09-29T13:15:29.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-29T14:15:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2104923017268859044"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ix3MeCDYCO",
+              "end": 26,
+              "expanded_url": "https://x.com/Redd__009/status/2104923017268859044/photo/1",
+              "media_key": "3_2104922882250002432",
+              "start": 3,
+              "url": "https://t.co/ix3MeCDYCO"
+            },
+            {
+              "display_url": "pic.x.com/ix3MeCDYCO",
+              "end": 26,
+              "expanded_url": "https://x.com/Redd__009/status/2104923017268859044/photo/1",
+              "media_key": "3_2104922897609527296",
+              "start": 3,
+              "url": "https://t.co/ix3MeCDYCO"
+            },
+            {
+              "display_url": "pic.x.com/ix3MeCDYCO",
+              "end": 26,
+              "expanded_url": "https://x.com/Redd__009/status/2104923017268859044/photo/1",
+              "media_key": "3_2104922913724088320",
+              "start": 3,
+              "url": "https://t.co/ix3MeCDYCO"
+            },
+            {
+              "display_url": "pic.x.com/ix3MeCDYCO",
+              "end": 26,
+              "expanded_url": "https://x.com/Redd__009/status/2104923017268859044/photo/1",
+              "media_key": "3_2104922928370601984",
+              "start": 3,
+              "url": "https://t.co/ix3MeCDYCO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104923017268859044",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2104922882250002432"
+          },
+          {
+            "media_key": "3_2104922897609527296"
+          },
+          {
+            "media_key": "3_2104922913724088320"
+          },
+          {
+            "media_key": "3_2104922928370601984"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 72,
+          "impression_count": 5886,
+          "like_count": 795,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 98
+        },
+        "reply_settings": "everyone",
+        "text": "🩸🦇 https://t.co/ix3MeCDYCO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜无性别认同\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 48,
+                "start": 34,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 106,
+                "start": 96,
+                "username": "adCa00414"
+              },
+              {
+                "end": 121,
+                "start": 111,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2104976787386331448",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102977624972853248/F1ibTcqF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1481,
+          "following_count": 663,
+          "like_count": 4039,
+          "listed_count": 1,
+          "media_count": 195,
+          "tweet_count": 1959
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-05-16T05:05:36.000Z",
+        "description": "Illustrator Re:co \n読みはれこ(Reco)と申します。 \n◆主なお仕事：Vtuberイラスト、グッズイラスト、ゲーム系キャラデザ等 🚫無断転載、AI学習禁止\n◆お仕事の御依頼はこちらから reko.redesign09@gmail.com",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "xfolio.jp/portfolio/Re_09",
+                "end": 23,
+                "expanded_url": "https://xfolio.jp/portfolio/Re_09",
+                "start": 0,
+                "url": "https://t.co/GAc8X4Dgx3"
+              }
+            ]
+          }
+        },
+        "id": "864346067650830338",
+        "is_identity_verified": false,
+        "location": "◆2026/10月以降のお仕事募集中 Skeb募集中",
+        "most_recent_tweet_id": "2104923017268859044",
+        "name": "れこ/Re:co",
+        "pinned_tweet_id": "2095435669493715246",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/864346067650830338/1738597435",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1886435015069949952/xBG0Cp1l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26896,
+          "following_count": 1779,
+          "like_count": 37898,
+          "listed_count": 284,
+          "media_count": 1062,
+          "tweet_count": 9607
+        },
+        "url": "https://t.co/GAc8X4Dgx3",
+        "username": "Redd__009",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

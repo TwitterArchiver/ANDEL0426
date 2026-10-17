@@ -1,0 +1,337 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2106344404290338816"
+      ],
+      "media_source_tweet_id": [
+        "2106350803040542780"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2106624412615373010",
+    "created_at": "2026-10-04T05:56:13.000Z",
+    "display_text_range": [
+      0,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-04T06:56:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106624412615373010"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2954383699",
+          "start": 3,
+          "username": "tsu_ne_tune"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/oAMKFNIzis",
+          "end": 51,
+          "expanded_url": "https://x.com/tsu_ne_tune/status/2106350803040542780/photo/1",
+          "media_key": "3_2106344404290338816",
+          "start": 28,
+          "url": "https://t.co/oAMKFNIzis"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106624412615373010",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2106344404290338816"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 206
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106350803040542780",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @tsu_ne_tune: かき上げレミリア色紙 https://t.co/oAMKFNIzis"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2452,
+        "media_key": "3_2106344404290338816",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTs9E2hbgAAsPFr.jpg",
+        "width": 2160
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106344404290338816"
+          ],
+          "media_source_tweet_id": [
+            "2106350803040542780"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2106624412615373010",
+        "created_at": "2026-10-04T05:56:13.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T06:56:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106624412615373010"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2954383699",
+              "start": 3,
+              "username": "tsu_ne_tune"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/oAMKFNIzis",
+              "end": 51,
+              "expanded_url": "https://x.com/tsu_ne_tune/status/2106350803040542780/photo/1",
+              "media_key": "3_2106344404290338816",
+              "start": 28,
+              "url": "https://t.co/oAMKFNIzis"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106624412615373010",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2106344404290338816"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 206
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106350803040542780",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @tsu_ne_tune: かき上げレミリア色紙 https://t.co/oAMKFNIzis"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106344404290338816"
+          ]
+        },
+        "author_id": "2954383699",
+        "conversation_id": "2106350803040542780",
+        "created_at": "2026-10-03T11:49:00.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T12:49:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106350803040542780"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/oAMKFNIzis",
+              "end": 34,
+              "expanded_url": "https://x.com/tsu_ne_tune/status/2106350803040542780/photo/1",
+              "media_key": "3_2106344404290338816",
+              "start": 11,
+              "url": "https://t.co/oAMKFNIzis"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106350803040542780",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2106344404290338816"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 147,
+          "impression_count": 20485,
+          "like_count": 2218,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 206
+        },
+        "reply_settings": "everyone",
+        "text": "かき上げレミリア色紙 https://t.co/oAMKFNIzis"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 38,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 110,
+                "start": 100,
+                "username": "adCa00414"
+              },
+              {
+                "end": 125,
+                "start": 115,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2106624420815196385",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1543,
+          "following_count": 752,
+          "like_count": 4697,
+          "listed_count": 1,
+          "media_count": 229,
+          "tweet_count": 2322
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-01-01T05:24:54.000Z",
+        "description": "毎週金曜更新！■創作女子 理宇・海瑠・燈花 #りうみるとーか\ncontact→tsune896@gmail.com（2027年2月以降着手可能）\nFANBOX→https://t.co/Avh7ZWZNsz\nYouTube→https://t.co/qYg9HAXu8K",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 30,
+                "start": 22,
+                "tag": "りうみるとーか"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "tsunetune.fanbox.cc",
+                "end": 103,
+                "expanded_url": "http://tsunetune.fanbox.cc",
+                "start": 80,
+                "url": "https://t.co/Avh7ZWZNsz"
+              },
+              {
+                "display_url": "youtube.com/@kararagetsune",
+                "end": 135,
+                "expanded_url": "https://www.youtube.com/@kararagetsune",
+                "start": 112,
+                "url": "https://t.co/qYg9HAXu8K"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "skeb.jp/@tsu_ne_tune",
+                "end": 23,
+                "expanded_url": "https://skeb.jp/@tsu_ne_tune",
+                "start": 0,
+                "url": "https://t.co/iy894dVKeA"
+              }
+            ]
+          }
+        },
+        "id": "2954383699",
+        "is_identity_verified": false,
+        "location": "AIへの利用禁止です",
+        "most_recent_tweet_id": "2106567186953441784",
+        "name": "かららげ つね@秋例お22ab/紅楼夢F14ab",
+        "pinned_tweet_id": "2102344657195643028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2954383699/1651725905",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2031305083917578240/3zsmGr5L_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 253566,
+          "following_count": 720,
+          "like_count": 4488,
+          "listed_count": 1347,
+          "media_count": 1458,
+          "tweet_count": 17694
+        },
+        "url": "https://t.co/iy894dVKeA",
+        "username": "tsu_ne_tune",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

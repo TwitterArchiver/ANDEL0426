@@ -1,0 +1,562 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2105273975647715328",
+        "3_2105273992538099712"
+      ],
+      "media_source_tweet_id": [
+        "2105273998024335393",
+        "2105273998024335393"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "description": "Drawing and sketching",
+          "id": "847869251595542528",
+          "name": "Drawing & illustration"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Drawing and sketching",
+          "id": "847869251595542528",
+          "name": "Drawing & illustration"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Visual Arts",
+          "id": "1046577790353428480",
+          "name": "Visual arts"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1265660441822281728",
+          "name": "Art"
+        }
+      }
+    ],
+    "conversation_id": "2105565552060293569",
+    "created_at": "2026-10-01T07:48:41.000Z",
+    "display_text_range": [
+      0,
+      61
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-01T08:48:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2105565552060293569"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 26,
+          "start": 15,
+          "tag": "今月描いた絵を晒そう"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2479182223",
+          "start": 3,
+          "username": "sassatu_r"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/aGBN9GESGe",
+          "end": 61,
+          "expanded_url": "https://x.com/sassatu_r/status/2105273998024335393/photo/1",
+          "media_key": "3_2105273975647715328",
+          "start": 38,
+          "url": "https://t.co/aGBN9GESGe"
+        },
+        {
+          "display_url": "pic.x.com/aGBN9GESGe",
+          "end": 61,
+          "expanded_url": "https://x.com/sassatu_r/status/2105273998024335393/photo/1",
+          "media_key": "3_2105273992538099712",
+          "start": 38,
+          "url": "https://t.co/aGBN9GESGe"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105565552060293569",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2105273975647715328"
+      },
+      {
+        "media_key": "3_2105273992538099712"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 20
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105273998024335393",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @sassatu_r: #今月描いた絵を晒そう \nカリスマお嬢様！！ https://t.co/aGBN9GESGe"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3541,
+        "media_key": "3_2105273975647715328",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTdvhtFbQAAJkOj.jpg",
+        "width": 2508
+      },
+      {
+        "height": 1451,
+        "media_key": "3_2105273992538099712",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTdvisAaEAAVbbG.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105273975647715328",
+            "3_2105273992538099712"
+          ],
+          "media_source_tweet_id": [
+            "2105273998024335393",
+            "2105273998024335393"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Visual Arts",
+              "id": "1046577790353428480",
+              "name": "Visual arts"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265660441822281728",
+              "name": "Art"
+            }
+          }
+        ],
+        "conversation_id": "2105565552060293569",
+        "created_at": "2026-10-01T07:48:41.000Z",
+        "display_text_range": [
+          0,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T08:48:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105565552060293569"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 26,
+              "start": 15,
+              "tag": "今月描いた絵を晒そう"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2479182223",
+              "start": 3,
+              "username": "sassatu_r"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/aGBN9GESGe",
+              "end": 61,
+              "expanded_url": "https://x.com/sassatu_r/status/2105273998024335393/photo/1",
+              "media_key": "3_2105273975647715328",
+              "start": 38,
+              "url": "https://t.co/aGBN9GESGe"
+            },
+            {
+              "display_url": "pic.x.com/aGBN9GESGe",
+              "end": 61,
+              "expanded_url": "https://x.com/sassatu_r/status/2105273998024335393/photo/1",
+              "media_key": "3_2105273992538099712",
+              "start": 38,
+              "url": "https://t.co/aGBN9GESGe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105565552060293569",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2105273975647715328"
+          },
+          {
+            "media_key": "3_2105273992538099712"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 20
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105273998024335393",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @sassatu_r: #今月描いた絵を晒そう \nカリスマお嬢様！！ https://t.co/aGBN9GESGe"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105273975647715328",
+            "3_2105273992538099712"
+          ]
+        },
+        "author_id": "2479182223",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Visual Arts",
+              "id": "1046577790353428480",
+              "name": "Visual arts"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265660441822281728",
+              "name": "Art"
+            }
+          }
+        ],
+        "conversation_id": "2105273998024335393",
+        "created_at": "2026-09-30T12:30:09.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-30T13:30:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105273998024335393"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 11,
+              "start": 0,
+              "tag": "今月描いた絵を晒そう"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/aGBN9GESGe",
+              "end": 46,
+              "expanded_url": "https://x.com/sassatu_r/status/2105273998024335393/photo/1",
+              "media_key": "3_2105273975647715328",
+              "start": 23,
+              "url": "https://t.co/aGBN9GESGe"
+            },
+            {
+              "display_url": "pic.x.com/aGBN9GESGe",
+              "end": 46,
+              "expanded_url": "https://x.com/sassatu_r/status/2105273998024335393/photo/1",
+              "media_key": "3_2105273992538099712",
+              "start": 23,
+              "url": "https://t.co/aGBN9GESGe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105273998024335393",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2105273975647715328"
+          },
+          {
+            "media_key": "3_2105273992538099712"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 10,
+          "impression_count": 1251,
+          "like_count": 132,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 20
+        },
+        "reply_settings": "everyone",
+        "text": "#今月描いた絵を晒そう \nカリスマお嬢様！！ https://t.co/aGBN9GESGe"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 38,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 110,
+                "start": 100,
+                "username": "adCa00414"
+              },
+              {
+                "end": 125,
+                "start": 115,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2105565565922447592",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102977624972853248/F1ibTcqF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1505,
+          "following_count": 713,
+          "like_count": 4301,
+          "listed_count": 1,
+          "media_count": 205,
+          "tweet_count": 2111
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-05-06T03:14:33.000Z",
+        "description": "東方Project中心・レミリアお嬢様メインでイラストを描いています。現在、一人称視点で描く二次創作シリーズ『レミリアとの日々』を制作中。\nサークル:風風してね",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "skeb.jp/@sassatu_r",
+                "end": 23,
+                "expanded_url": "https://skeb.jp/@sassatu_r",
+                "start": 0,
+                "url": "https://t.co/SjFFwgXHCx"
+              }
+            ]
+          }
+        },
+        "id": "2479182223",
+        "is_identity_verified": false,
+        "location": "紅魔館",
+        "most_recent_tweet_id": "2105273998024335393",
+        "name": "颯颯(さっさつ)/秋例大祭 え44a",
+        "pinned_tweet_id": "2102352548128813156",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2479182223/1752918706",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1946301565444472832/HhedVIbg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2245,
+          "following_count": 219,
+          "like_count": 13531,
+          "listed_count": 19,
+          "media_count": 514,
+          "tweet_count": 4556
+        },
+        "url": "https://t.co/SjFFwgXHCx",
+        "username": "sassatu_r",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

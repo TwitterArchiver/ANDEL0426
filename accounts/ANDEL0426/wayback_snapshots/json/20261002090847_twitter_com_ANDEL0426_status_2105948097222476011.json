@@ -1,0 +1,328 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2105791156479270912"
+      ],
+      "media_source_tweet_id": [
+        "2105791507446075703"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2105948097222476011",
+    "created_at": "2026-10-02T09:08:47.000Z",
+    "display_text_range": [
+      0,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-02T10:08:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2105948097222476011"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1743592579680423936",
+          "start": 3,
+          "username": "usamiverse"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/JDqGVkHxH8",
+          "end": 39,
+          "expanded_url": "https://x.com/usamiverse/status/2105791507446075703/photo/1",
+          "media_key": "3_2105791156479270912",
+          "start": 16,
+          "url": "https://t.co/JDqGVkHxH8"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105948097222476011",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2105791156479270912"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 86
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105791507446075703",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @usamiverse: https://t.co/JDqGVkHxH8"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1216,
+        "media_key": "3_2105791156479270912",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTlF5l0bIAAYwlx.jpg",
+        "width": 832
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105791156479270912"
+          ],
+          "media_source_tweet_id": [
+            "2105791507446075703"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2105948097222476011",
+        "created_at": "2026-10-02T09:08:47.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T10:08:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105948097222476011"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1743592579680423936",
+              "start": 3,
+              "username": "usamiverse"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/JDqGVkHxH8",
+              "end": 39,
+              "expanded_url": "https://x.com/usamiverse/status/2105791507446075703/photo/1",
+              "media_key": "3_2105791156479270912",
+              "start": 16,
+              "url": "https://t.co/JDqGVkHxH8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105948097222476011",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2105791156479270912"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 86
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105791507446075703",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @usamiverse: https://t.co/JDqGVkHxH8"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105791156479270912"
+          ]
+        },
+        "author_id": "1743592579680423936",
+        "conversation_id": "2105791507446075703",
+        "created_at": "2026-10-01T22:46:33.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T23:46:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105791507446075703"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/JDqGVkHxH8",
+              "end": 23,
+              "expanded_url": "https://x.com/usamiverse/status/2105791507446075703/photo/1",
+              "media_key": "3_2105791156479270912",
+              "start": 0,
+              "url": "https://t.co/JDqGVkHxH8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105791507446075703",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2105791156479270912"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 196,
+          "impression_count": 9982,
+          "like_count": 1263,
+          "quote_count": 1,
+          "reply_count": 6,
+          "retweet_count": 86
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/JDqGVkHxH8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 38,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 110,
+                "start": 100,
+                "username": "adCa00414"
+              },
+              {
+                "end": 125,
+                "start": 115,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2105948097222476011",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1521,
+          "following_count": 741,
+          "like_count": 4523,
+          "listed_count": 1,
+          "media_count": 220,
+          "tweet_count": 2224
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-06T11:17:42.000Z",
+        "description": "AI  🔞pixiv: https://t.co/9tnPKemvDL 🔞Patreon: https://t.co/TIecmQJZhR",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "x.gd/AjXhC",
+                "end": 35,
+                "expanded_url": "https://x.gd/AjXhC",
+                "start": 12,
+                "url": "https://t.co/9tnPKemvDL"
+              },
+              {
+                "display_url": "x.gd/XmEMA",
+                "end": 69,
+                "expanded_url": "https://x.gd/XmEMA",
+                "start": 46,
+                "url": "https://t.co/TIecmQJZhR"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/usamiverse",
+                "end": 23,
+                "expanded_url": "https://lit.link/usamiverse",
+                "start": 0,
+                "url": "https://t.co/Gos38aaYbC"
+              }
+            ]
+          }
+        },
+        "id": "1743592579680423936",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2105791507446075703",
+        "name": "うさみ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1743592579680423936/1733012543",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1914321196034007040/MZ90qou1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 22726,
+          "following_count": 110,
+          "like_count": 2129,
+          "listed_count": 136,
+          "media_count": 427,
+          "tweet_count": 1958
+        },
+        "url": "https://t.co/Gos38aaYbC",
+        "username": "usamiverse",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

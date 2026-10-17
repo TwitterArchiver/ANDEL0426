@@ -1,0 +1,333 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107541040953503745"
+      ],
+      "media_source_tweet_id": [
+        "2107541050822996318"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2107658731144307128",
+    "created_at": "2026-10-07T02:26:14.000Z",
+    "display_text_range": [
+      0,
+      60
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T03:26:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107658731144307128"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1496182649400008707",
+          "start": 3,
+          "username": "nyaicore"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/alh8FKFHjr",
+          "end": 60,
+          "expanded_url": "https://x.com/nyaicore/status/2107541050822996318/photo/1",
+          "media_key": "3_2107541040953503745",
+          "start": 37,
+          "url": "https://t.co/alh8FKFHjr"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107658731144307128",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2107541040953503745"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 69
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107541050822996318",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @nyaicore: always watching you... https://t.co/alh8FKFHjr"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2107541040953503745",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT99aReXMAEbjGn.jpg",
+        "width": 3666
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107541040953503745"
+          ],
+          "media_source_tweet_id": [
+            "2107541050822996318"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2107658731144307128",
+        "created_at": "2026-10-07T02:26:14.000Z",
+        "display_text_range": [
+          0,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T03:26:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107658731144307128"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1496182649400008707",
+              "start": 3,
+              "username": "nyaicore"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/alh8FKFHjr",
+              "end": 60,
+              "expanded_url": "https://x.com/nyaicore/status/2107541050822996318/photo/1",
+              "media_key": "3_2107541040953503745",
+              "start": 37,
+              "url": "https://t.co/alh8FKFHjr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107658731144307128",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2107541040953503745"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 69
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107541050822996318",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @nyaicore: always watching you... https://t.co/alh8FKFHjr"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107541040953503745"
+          ]
+        },
+        "author_id": "1496182649400008707",
+        "conversation_id": "2107541050822996318",
+        "created_at": "2026-10-06T18:38:37.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T19:38:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107541050822996318"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/alh8FKFHjr",
+              "end": 46,
+              "expanded_url": "https://x.com/nyaicore/status/2107541050822996318/photo/1",
+              "media_key": "3_2107541040953503745",
+              "start": 23,
+              "url": "https://t.co/alh8FKFHjr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107541050822996318",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2107541040953503745"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 80,
+          "impression_count": 6299,
+          "like_count": 1040,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 69
+        },
+        "reply_settings": "everyone",
+        "text": "always watching you... https://t.co/alh8FKFHjr"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n亲人@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 38,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 110,
+                "start": 98,
+                "username": "PoisonN8964"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2107658731144307128",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1607,
+          "following_count": 781,
+          "like_count": 4874,
+          "listed_count": 1,
+          "media_count": 238,
+          "tweet_count": 2477
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-02-22T17:58:47.000Z",
+        "description": ":¨·.·¨: shapeshifting eldritch catgirl • artist ꒰ ☠️🔪 ꒱\n ☠︎︎ ┆ designs: @cherricries ♱ @littlecorpsee\n`· . 𖤐 ₊ ꒰ #nyaicore ꒱ ₊ 𖤐 alt: @nyaxore",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 122,
+                "start": 113,
+                "tag": "nyaicore"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 84,
+                "start": 72,
+                "username": "cherricries"
+              },
+              {
+                "end": 101,
+                "start": 87,
+                "username": "littlecorpsee"
+              },
+              {
+                "end": 142,
+                "start": 134,
+                "username": "nyaxore"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "nyami.uwu.ai",
+                "end": 23,
+                "expanded_url": "https://nyami.uwu.ai",
+                "start": 0,
+                "url": "https://t.co/kkmND1jR8j"
+              }
+            ]
+          }
+        },
+        "id": "1496182649400008707",
+        "is_identity_verified": false,
+        "location": "i & b: BansheeIso",
+        "most_recent_tweet_id": "2107645099706372109",
+        "name": "nyami ♡",
+        "pinned_tweet_id": "2004945528854052990",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1496182649400008707/1791187467",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106470341535010817/5BNLWPdR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 44275,
+          "following_count": 981,
+          "like_count": 19592,
+          "listed_count": 106,
+          "media_count": 803,
+          "tweet_count": 11976
+        },
+        "url": "https://t.co/kkmND1jR8j",
+        "username": "nyaicore",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,518 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2105438291575160832",
+        "3_2105438293961625600",
+        "3_2105438296692211712",
+        "3_2105438299317846016"
+      ],
+      "media_source_tweet_id": [
+        "2105438301813449078",
+        "2105438301813449078",
+        "2105438301813449078",
+        "2105438301813449078"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2105511058647781865",
+    "created_at": "2026-10-01T04:12:09.000Z",
+    "display_text_range": [
+      0,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-01T05:12:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2105511058647781865"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1496182649400008707",
+          "start": 3,
+          "username": "nyaicore"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/tubJB7kLtC",
+          "end": 37,
+          "expanded_url": "https://x.com/nyaicore/status/2105438301813449078/photo/1",
+          "media_key": "3_2105438291575160832",
+          "start": 14,
+          "url": "https://t.co/tubJB7kLtC"
+        },
+        {
+          "display_url": "pic.x.com/tubJB7kLtC",
+          "end": 37,
+          "expanded_url": "https://x.com/nyaicore/status/2105438301813449078/photo/1",
+          "media_key": "3_2105438293961625600",
+          "start": 14,
+          "url": "https://t.co/tubJB7kLtC"
+        },
+        {
+          "display_url": "pic.x.com/tubJB7kLtC",
+          "end": 37,
+          "expanded_url": "https://x.com/nyaicore/status/2105438301813449078/photo/1",
+          "media_key": "3_2105438296692211712",
+          "start": 14,
+          "url": "https://t.co/tubJB7kLtC"
+        },
+        {
+          "display_url": "pic.x.com/tubJB7kLtC",
+          "end": 37,
+          "expanded_url": "https://x.com/nyaicore/status/2105438301813449078/photo/1",
+          "media_key": "3_2105438299317846016",
+          "start": 14,
+          "url": "https://t.co/tubJB7kLtC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105511058647781865",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2105438291575160832"
+      },
+      {
+        "media_key": "3_2105438293961625600"
+      },
+      {
+        "media_key": "3_2105438296692211712"
+      },
+      {
+        "media_key": "3_2105438299317846016"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 91
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105438301813449078",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @nyaicore: https://t.co/tubJB7kLtC"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 948,
+        "media_key": "3_2105438291575160832",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTgE-JnXwAA5UbA.jpg",
+        "width": 405
+      },
+      {
+        "height": 948,
+        "media_key": "3_2105438293961625600",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTgE-SgWUAAlkVy.jpg",
+        "width": 406
+      },
+      {
+        "height": 948,
+        "media_key": "3_2105438296692211712",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTgE-crXwAAD_6C.jpg",
+        "width": 405
+      },
+      {
+        "height": 948,
+        "media_key": "3_2105438299317846016",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTgE-mdXwAAhx1L.jpg",
+        "width": 405
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105438291575160832",
+            "3_2105438293961625600",
+            "3_2105438296692211712",
+            "3_2105438299317846016"
+          ],
+          "media_source_tweet_id": [
+            "2105438301813449078",
+            "2105438301813449078",
+            "2105438301813449078",
+            "2105438301813449078"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2105511058647781865",
+        "created_at": "2026-10-01T04:12:09.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T05:12:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105511058647781865"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1496182649400008707",
+              "start": 3,
+              "username": "nyaicore"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/tubJB7kLtC",
+              "end": 37,
+              "expanded_url": "https://x.com/nyaicore/status/2105438301813449078/photo/1",
+              "media_key": "3_2105438291575160832",
+              "start": 14,
+              "url": "https://t.co/tubJB7kLtC"
+            },
+            {
+              "display_url": "pic.x.com/tubJB7kLtC",
+              "end": 37,
+              "expanded_url": "https://x.com/nyaicore/status/2105438301813449078/photo/1",
+              "media_key": "3_2105438293961625600",
+              "start": 14,
+              "url": "https://t.co/tubJB7kLtC"
+            },
+            {
+              "display_url": "pic.x.com/tubJB7kLtC",
+              "end": 37,
+              "expanded_url": "https://x.com/nyaicore/status/2105438301813449078/photo/1",
+              "media_key": "3_2105438296692211712",
+              "start": 14,
+              "url": "https://t.co/tubJB7kLtC"
+            },
+            {
+              "display_url": "pic.x.com/tubJB7kLtC",
+              "end": 37,
+              "expanded_url": "https://x.com/nyaicore/status/2105438301813449078/photo/1",
+              "media_key": "3_2105438299317846016",
+              "start": 14,
+              "url": "https://t.co/tubJB7kLtC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105511058647781865",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2105438291575160832"
+          },
+          {
+            "media_key": "3_2105438293961625600"
+          },
+          {
+            "media_key": "3_2105438296692211712"
+          },
+          {
+            "media_key": "3_2105438299317846016"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 91
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105438301813449078",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @nyaicore: https://t.co/tubJB7kLtC"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105438291575160832",
+            "3_2105438293961625600",
+            "3_2105438296692211712",
+            "3_2105438299317846016"
+          ]
+        },
+        "author_id": "1496182649400008707",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2105438301813449078",
+        "created_at": "2026-09-30T23:23:02.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T00:23:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105438301813449078"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/tubJB7kLtC",
+              "end": 23,
+              "expanded_url": "https://x.com/nyaicore/status/2105438301813449078/photo/1",
+              "media_key": "3_2105438291575160832",
+              "start": 0,
+              "url": "https://t.co/tubJB7kLtC"
+            },
+            {
+              "display_url": "pic.x.com/tubJB7kLtC",
+              "end": 23,
+              "expanded_url": "https://x.com/nyaicore/status/2105438301813449078/photo/1",
+              "media_key": "3_2105438293961625600",
+              "start": 0,
+              "url": "https://t.co/tubJB7kLtC"
+            },
+            {
+              "display_url": "pic.x.com/tubJB7kLtC",
+              "end": 23,
+              "expanded_url": "https://x.com/nyaicore/status/2105438301813449078/photo/1",
+              "media_key": "3_2105438296692211712",
+              "start": 0,
+              "url": "https://t.co/tubJB7kLtC"
+            },
+            {
+              "display_url": "pic.x.com/tubJB7kLtC",
+              "end": 23,
+              "expanded_url": "https://x.com/nyaicore/status/2105438301813449078/photo/1",
+              "media_key": "3_2105438299317846016",
+              "start": 0,
+              "url": "https://t.co/tubJB7kLtC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105438301813449078",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2105438291575160832"
+          },
+          {
+            "media_key": "3_2105438293961625600"
+          },
+          {
+            "media_key": "3_2105438296692211712"
+          },
+          {
+            "media_key": "3_2105438299317846016"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 156,
+          "impression_count": 10901,
+          "like_count": 1613,
+          "quote_count": 1,
+          "reply_count": 6,
+          "retweet_count": 91
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/tubJB7kLtC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜无性别认同｜ftx？？？\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 55,
+                "start": 41,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 113,
+                "start": 103,
+                "username": "adCa00414"
+              },
+              {
+                "end": 128,
+                "start": 118,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2105511058647781865",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102977624972853248/F1ibTcqF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1498,
+          "following_count": 711,
+          "like_count": 4258,
+          "listed_count": 1,
+          "media_count": 202,
+          "tweet_count": 2085
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-02-22T17:58:47.000Z",
+        "description": ":¨·.·¨: shapeshifting eldritch catgirl • artist ꒰ ☠️🔪 ꒱\n ☠︎︎ ┆ designs: @cherricries ♱ @littlecorpsee\n`· . 𖤐 ₊ ꒰ #nyaicore ꒱ ₊ 𖤐 alt: @nyaxore",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 122,
+                "start": 113,
+                "tag": "nyaicore"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 84,
+                "start": 72,
+                "username": "cherricries"
+              },
+              {
+                "end": 101,
+                "start": 87,
+                "username": "littlecorpsee"
+              },
+              {
+                "end": 142,
+                "start": 134,
+                "username": "nyaxore"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "nyami.uwu.ai",
+                "end": 23,
+                "expanded_url": "https://nyami.uwu.ai",
+                "start": 0,
+                "url": "https://t.co/kkmND1jR8j"
+              }
+            ]
+          }
+        },
+        "id": "1496182649400008707",
+        "is_identity_verified": false,
+        "location": "i: Dievartx",
+        "most_recent_tweet_id": "2105446199603945881",
+        "name": "nyami ♡",
+        "pinned_tweet_id": "2004945528854052990",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1496182649400008707/1781308248",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088659325833162752/rX2AgJGh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 43914,
+          "following_count": 988,
+          "like_count": 19483,
+          "listed_count": 105,
+          "media_count": 798,
+          "tweet_count": 11944
+        },
+        "url": "https://t.co/kkmND1jR8j",
+        "username": "nyaicore",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

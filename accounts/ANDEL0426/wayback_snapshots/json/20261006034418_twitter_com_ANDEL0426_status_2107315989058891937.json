@@ -1,0 +1,381 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2107182095093157888"
+      ],
+      "media_source_tweet_id": [
+        "2107182150818656762"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2107315989058891937",
+    "created_at": "2026-10-06T03:44:18.000Z",
+    "display_text_range": [
+      0,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T04:44:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107315989058891937"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1951716295524646912",
+          "start": 3,
+          "username": "mimiestranhaa"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/7ZENkEvhRJ",
+          "end": 42,
+          "expanded_url": "https://x.com/mimiestranhaa/status/2107182150818656762/video/1",
+          "media_key": "13_2107182095093157888",
+          "start": 19,
+          "url": "https://t.co/7ZENkEvhRJ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107315989058891937",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2107182095093157888"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 667
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107182150818656762",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @mimiestranhaa: https://t.co/7ZENkEvhRJ"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 59566,
+        "height": 480,
+        "media_key": "13_2107182095093157888",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2107182095093157888/img/E_ue_jECEEIYlqqX.jpg",
+        "public_metrics": {
+          "view_count": 31797
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107182095093157888/vid/avc1/370x270/OH5VYWsNeCwIbxbh.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107182095093157888/vid/avc1/494x360/V-NDpW_OlNmITG7s.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107182095093157888/vid/avc1/660x480/nxsTk9p8ESWkyAZt.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2107182095093157888/pl/CfHc_cFkg0sMexX1.m3u8?v=cfc"
+          }
+        ],
+        "width": 660
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2107182095093157888"
+          ],
+          "media_source_tweet_id": [
+            "2107182150818656762"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2107315989058891937",
+        "created_at": "2026-10-06T03:44:18.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T04:44:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107315989058891937"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1951716295524646912",
+              "start": 3,
+              "username": "mimiestranhaa"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/7ZENkEvhRJ",
+              "end": 42,
+              "expanded_url": "https://x.com/mimiestranhaa/status/2107182150818656762/video/1",
+              "media_key": "13_2107182095093157888",
+              "start": 19,
+              "url": "https://t.co/7ZENkEvhRJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107315989058891937",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2107182095093157888"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 667
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107182150818656762",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @mimiestranhaa: https://t.co/7ZENkEvhRJ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2107182095093157888"
+          ]
+        },
+        "author_id": "1951716295524646912",
+        "conversation_id": "2107182150818656762",
+        "created_at": "2026-10-05T18:52:28.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T19:52:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107182150818656762"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/7ZENkEvhRJ",
+              "end": 23,
+              "expanded_url": "https://x.com/mimiestranhaa/status/2107182150818656762/video/1",
+              "media_key": "13_2107182095093157888",
+              "start": 0,
+              "url": "https://t.co/7ZENkEvhRJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107182150818656762",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2107182095093157888"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 952,
+          "impression_count": 61064,
+          "like_count": 5462,
+          "quote_count": 14,
+          "reply_count": 11,
+          "retweet_count": 667
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/7ZENkEvhRJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n亲人@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 38,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 110,
+                "start": 98,
+                "username": "PoisonN8964"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2107315989058891937",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1573,
+          "following_count": 766,
+          "like_count": 4765,
+          "listed_count": 1,
+          "media_count": 237,
+          "tweet_count": 2408
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-02T18:47:14.000Z",
+        "description": "ᶜᵃᵗᵍⁱʳˡ 🐾\n休日の猫耳少女\n\npriv: @mimiis2w",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 25,
+                "username": "mimiis2w"
+              }
+            ]
+          }
+        },
+        "id": "1951716295524646912",
+        "is_identity_verified": false,
+        "location": " ૮꒰⸝⸝´ ˘ `⸝⸝꒱ა",
+        "most_recent_tweet_id": "2107274355709211053",
+        "name": "⋆˚ 𝑚𝑖𝑚𝑖 ♡︎ ˚⋆",
+        "pinned_tweet_id": "2106358248899047654",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1951716295524646912/1790735944",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105125246407733248/LhVYu-B-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1478,
+          "following_count": 911,
+          "like_count": 11005,
+          "listed_count": 1,
+          "media_count": 1416,
+          "tweet_count": 8440
+        },
+        "url": "",
+        "username": "mimiestranhaa",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

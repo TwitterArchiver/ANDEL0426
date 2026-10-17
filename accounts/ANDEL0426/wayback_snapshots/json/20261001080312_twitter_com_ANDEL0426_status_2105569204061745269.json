@@ -1,0 +1,636 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2105286555942490112",
+        "3_2105286563601227776",
+        "3_2105286570068852736",
+        "3_2105286575550873600"
+      ],
+      "media_source_tweet_id": [
+        "2105286579577356346",
+        "2105286579577356346",
+        "2105286579577356346",
+        "2105286579577356346"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "description": "Drawing and sketching",
+          "id": "847869251595542528",
+          "name": "Drawing & illustration"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Drawing and sketching",
+          "id": "847869251595542528",
+          "name": "Drawing & illustration"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Visual Arts",
+          "id": "1046577790353428480",
+          "name": "Visual arts"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1265660441822281728",
+          "name": "Art"
+        }
+      }
+    ],
+    "conversation_id": "2105569204061745269",
+    "created_at": "2026-10-01T08:03:12.000Z",
+    "display_text_range": [
+      0,
+      95
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-01T09:03:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2105569204061745269"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 28,
+          "start": 17,
+          "tag": "今月描いた絵を晒そう"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1495987382499549184",
+          "start": 3,
+          "username": "uki__bukuro"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/67wrrvovYD",
+          "end": 95,
+          "expanded_url": "https://x.com/uki__bukuro/status/2105286579577356346/photo/1",
+          "media_key": "3_2105286555942490112",
+          "start": 72,
+          "url": "https://t.co/67wrrvovYD"
+        },
+        {
+          "display_url": "pic.x.com/67wrrvovYD",
+          "end": 95,
+          "expanded_url": "https://x.com/uki__bukuro/status/2105286579577356346/photo/1",
+          "media_key": "3_2105286563601227776",
+          "start": 72,
+          "url": "https://t.co/67wrrvovYD"
+        },
+        {
+          "display_url": "pic.x.com/67wrrvovYD",
+          "end": 95,
+          "expanded_url": "https://x.com/uki__bukuro/status/2105286579577356346/photo/1",
+          "media_key": "3_2105286570068852736",
+          "start": 72,
+          "url": "https://t.co/67wrrvovYD"
+        },
+        {
+          "display_url": "pic.x.com/67wrrvovYD",
+          "end": 95,
+          "expanded_url": "https://x.com/uki__bukuro/status/2105286579577356346/photo/1",
+          "media_key": "3_2105286575550873600",
+          "start": 72,
+          "url": "https://t.co/67wrrvovYD"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105569204061745269",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2105286555942490112"
+      },
+      {
+        "media_key": "3_2105286563601227776"
+      },
+      {
+        "media_key": "3_2105286570068852736"
+      },
+      {
+        "media_key": "3_2105286575550873600"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 128
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105286579577356346",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @uki__bukuro: #今月描いた絵を晒そう\n\n二次創作3枚と一次創作1枚でした！\n今月カラフル！\n今月もありがとうございました💐 https://t.co/67wrrvovYD"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4094,
+        "media_key": "3_2105286555942490112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTd69-VbkAAz43g.jpg",
+        "width": 2562
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2105286563601227776",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTd6-a3aoAAg_vF.jpg",
+        "width": 2562
+      },
+      {
+        "height": 1608,
+        "media_key": "3_2105286570068852736",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTd6-y9awAAP3dY.jpg",
+        "width": 1017
+      },
+      {
+        "height": 1199,
+        "media_key": "3_2105286575550873600",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTd6_HYbwAAhu6y.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105286555942490112",
+            "3_2105286563601227776",
+            "3_2105286570068852736",
+            "3_2105286575550873600"
+          ],
+          "media_source_tweet_id": [
+            "2105286579577356346",
+            "2105286579577356346",
+            "2105286579577356346",
+            "2105286579577356346"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Visual Arts",
+              "id": "1046577790353428480",
+              "name": "Visual arts"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265660441822281728",
+              "name": "Art"
+            }
+          }
+        ],
+        "conversation_id": "2105569204061745269",
+        "created_at": "2026-10-01T08:03:12.000Z",
+        "display_text_range": [
+          0,
+          95
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T09:03:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105569204061745269"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 28,
+              "start": 17,
+              "tag": "今月描いた絵を晒そう"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1495987382499549184",
+              "start": 3,
+              "username": "uki__bukuro"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/67wrrvovYD",
+              "end": 95,
+              "expanded_url": "https://x.com/uki__bukuro/status/2105286579577356346/photo/1",
+              "media_key": "3_2105286555942490112",
+              "start": 72,
+              "url": "https://t.co/67wrrvovYD"
+            },
+            {
+              "display_url": "pic.x.com/67wrrvovYD",
+              "end": 95,
+              "expanded_url": "https://x.com/uki__bukuro/status/2105286579577356346/photo/1",
+              "media_key": "3_2105286563601227776",
+              "start": 72,
+              "url": "https://t.co/67wrrvovYD"
+            },
+            {
+              "display_url": "pic.x.com/67wrrvovYD",
+              "end": 95,
+              "expanded_url": "https://x.com/uki__bukuro/status/2105286579577356346/photo/1",
+              "media_key": "3_2105286570068852736",
+              "start": 72,
+              "url": "https://t.co/67wrrvovYD"
+            },
+            {
+              "display_url": "pic.x.com/67wrrvovYD",
+              "end": 95,
+              "expanded_url": "https://x.com/uki__bukuro/status/2105286579577356346/photo/1",
+              "media_key": "3_2105286575550873600",
+              "start": 72,
+              "url": "https://t.co/67wrrvovYD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105569204061745269",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2105286555942490112"
+          },
+          {
+            "media_key": "3_2105286563601227776"
+          },
+          {
+            "media_key": "3_2105286570068852736"
+          },
+          {
+            "media_key": "3_2105286575550873600"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 128
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105286579577356346",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @uki__bukuro: #今月描いた絵を晒そう\n\n二次創作3枚と一次創作1枚でした！\n今月カラフル！\n今月もありがとうございました💐 https://t.co/67wrrvovYD"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105286555942490112",
+            "3_2105286563601227776",
+            "3_2105286570068852736",
+            "3_2105286575550873600"
+          ]
+        },
+        "author_id": "1495987382499549184",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Visual Arts",
+              "id": "1046577790353428480",
+              "name": "Visual arts"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265660441822281728",
+              "name": "Art"
+            }
+          }
+        ],
+        "conversation_id": "2105286579577356346",
+        "created_at": "2026-09-30T13:20:09.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-30T14:20:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105286579577356346"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 11,
+              "start": 0,
+              "tag": "今月描いた絵を晒そう"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/67wrrvovYD",
+              "end": 78,
+              "expanded_url": "https://x.com/uki__bukuro/status/2105286579577356346/photo/1",
+              "media_key": "3_2105286555942490112",
+              "start": 55,
+              "url": "https://t.co/67wrrvovYD"
+            },
+            {
+              "display_url": "pic.x.com/67wrrvovYD",
+              "end": 78,
+              "expanded_url": "https://x.com/uki__bukuro/status/2105286579577356346/photo/1",
+              "media_key": "3_2105286563601227776",
+              "start": 55,
+              "url": "https://t.co/67wrrvovYD"
+            },
+            {
+              "display_url": "pic.x.com/67wrrvovYD",
+              "end": 78,
+              "expanded_url": "https://x.com/uki__bukuro/status/2105286579577356346/photo/1",
+              "media_key": "3_2105286570068852736",
+              "start": 55,
+              "url": "https://t.co/67wrrvovYD"
+            },
+            {
+              "display_url": "pic.x.com/67wrrvovYD",
+              "end": 78,
+              "expanded_url": "https://x.com/uki__bukuro/status/2105286579577356346/photo/1",
+              "media_key": "3_2105286575550873600",
+              "start": 55,
+              "url": "https://t.co/67wrrvovYD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105286579577356346",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2105286555942490112"
+          },
+          {
+            "media_key": "3_2105286563601227776"
+          },
+          {
+            "media_key": "3_2105286570068852736"
+          },
+          {
+            "media_key": "3_2105286575550873600"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 102,
+          "impression_count": 7133,
+          "like_count": 1075,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 128
+        },
+        "reply_settings": "everyone",
+        "text": "#今月描いた絵を晒そう\n\n二次創作3枚と一次創作1枚でした！\n今月カラフル！\n今月もありがとうございました💐 https://t.co/67wrrvovYD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 38,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 110,
+                "start": 100,
+                "username": "adCa00414"
+              },
+              {
+                "end": 125,
+                "start": 115,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2105569217844236404",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102977624972853248/F1ibTcqF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1506,
+          "following_count": 717,
+          "like_count": 4346,
+          "listed_count": 1,
+          "media_count": 205,
+          "tweet_count": 2131
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-02-22T05:05:51.000Z",
+        "description": "illustrator│厚塗り│skeb▶ https://t.co/ry7mo45ndW│お仕事10月下旬以降納期のもの受付中│ご連絡はDMまたはメールから│✉️▶ uki.zono04★https://t.co/v6J736DZUg │返信が3日以上無い場合お手数ですかもう一度お問い合わせください",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "skeb.jp/@uki__bukuro",
+                "end": 45,
+                "expanded_url": "https://skeb.jp/@uki__bukuro",
+                "start": 22,
+                "url": "https://t.co/ry7mo45ndW"
+              },
+              {
+                "display_url": "gmail.com",
+                "end": 118,
+                "expanded_url": "http://gmail.com",
+                "start": 95,
+                "url": "https://t.co/v6J736DZUg"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/55966185",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/55966185",
+                "start": 0,
+                "url": "https://t.co/U7f29t0urr"
+              }
+            ]
+          }
+        },
+        "id": "1495987382499549184",
+        "is_identity_verified": false,
+        "location": "暗黒堕天使の集い",
+        "most_recent_tweet_id": "2105316132542615601",
+        "name": "雨季園/ukizono",
+        "pinned_tweet_id": "2061406806946271473",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1495987382499549184/1775738710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039358969073020928/47e8UtlU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17296,
+          "following_count": 525,
+          "like_count": 23799,
+          "listed_count": 128,
+          "media_count": 448,
+          "tweet_count": 14241
+        },
+        "url": "https://t.co/U7f29t0urr",
+        "username": "uki__bukuro",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

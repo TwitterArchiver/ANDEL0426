@@ -1,0 +1,352 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107466250716954624"
+      ],
+      "media_source_tweet_id": [
+        "2107468181799575921"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2107498281421181320",
+    "created_at": "2026-10-06T15:48:40.000Z",
+    "display_text_range": [
+      0,
+      56
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T16:48:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107498281421181320"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 32,
+          "start": 26,
+          "tag": "十六夜咲夜"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 16,
+          "id": "870254347371728896",
+          "start": 3,
+          "username": "nengu_housak"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/0cnAQHbuB8",
+          "end": 56,
+          "expanded_url": "https://x.com/nengu_housak/status/2107468181799575921/photo/1",
+          "media_key": "3_2107466250716954624",
+          "start": 33,
+          "url": "https://t.co/0cnAQHbuB8"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107498281421181320",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2107466250716954624"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 89
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107468181799575921",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @nengu_housak: ルナ・ダイアル\n#十六夜咲夜 https://t.co/0cnAQHbuB8"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2182,
+        "media_key": "3_2107466250716954624",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT85Y6IbwAA_4WE.jpg",
+        "width": 1246
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107466250716954624"
+          ],
+          "media_source_tweet_id": [
+            "2107468181799575921"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2107498281421181320",
+        "created_at": "2026-10-06T15:48:40.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T16:48:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107498281421181320"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 32,
+              "start": 26,
+              "tag": "十六夜咲夜"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 16,
+              "id": "870254347371728896",
+              "start": 3,
+              "username": "nengu_housak"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/0cnAQHbuB8",
+              "end": 56,
+              "expanded_url": "https://x.com/nengu_housak/status/2107468181799575921/photo/1",
+              "media_key": "3_2107466250716954624",
+              "start": 33,
+              "url": "https://t.co/0cnAQHbuB8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107498281421181320",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2107466250716954624"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 89
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107468181799575921",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @nengu_housak: ルナ・ダイアル\n#十六夜咲夜 https://t.co/0cnAQHbuB8"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107466250716954624"
+          ]
+        },
+        "author_id": "870254347371728896",
+        "conversation_id": "2107468181799575921",
+        "created_at": "2026-10-06T13:49:04.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T14:42:10.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107466448465780809",
+          "2107468181799575921"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 14,
+              "start": 8,
+              "tag": "十六夜咲夜"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/0cnAQHbuB8",
+              "end": 38,
+              "expanded_url": "https://x.com/nengu_housak/status/2107468181799575921/photo/1",
+              "media_key": "3_2107466250716954624",
+              "start": 15,
+              "url": "https://t.co/0cnAQHbuB8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107468181799575921",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2107466250716954624"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 59,
+          "impression_count": 3521,
+          "like_count": 557,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 89
+        },
+        "reply_settings": "everyone",
+        "text": "ルナ・ダイアル\n#十六夜咲夜 https://t.co/0cnAQHbuB8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n亲人@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 38,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 110,
+                "start": 98,
+                "username": "PoisonN8964"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2107498281421181320",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1584,
+          "following_count": 772,
+          "like_count": 4841,
+          "listed_count": 1,
+          "media_count": 237,
+          "tweet_count": 2460
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-06-01T12:22:59.000Z",
+        "description": "モナギコ系やブーン系のAA、あと東方のひと。\n◆AA（JP Ascii Art）＆ Touhou Project \n■Skeb：https://t.co/4d8FHorwgZ \n■twpf：https://t.co/SPJN5gO2w8 \n■別荘：@nengu_onkei",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 124,
+                "username": "nengu_onkei"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "skeb.jp/@nengu_housak",
+                "end": 87,
+                "expanded_url": "http://skeb.jp/@nengu_housak",
+                "start": 64,
+                "url": "https://t.co/4d8FHorwgZ"
+              },
+              {
+                "display_url": "twpf.jp/nengu_housak",
+                "end": 118,
+                "expanded_url": "http://twpf.jp/nengu_housak",
+                "start": 95,
+                "url": "https://t.co/SPJN5gO2w8"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.me/siberian_people",
+                "end": 23,
+                "expanded_url": "https://pixiv.me/siberian_people",
+                "start": 0,
+                "url": "https://t.co/tye7Ra3hzp"
+              }
+            ]
+          }
+        },
+        "id": "870254347371728896",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107470054220833038",
+        "name": "民（tami）",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/870254347371728896/1678512024",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1682976192151060480/h6Uvg9oH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9178,
+          "following_count": 408,
+          "like_count": 35158,
+          "listed_count": 85,
+          "media_count": 1006,
+          "tweet_count": 30963
+        },
+        "url": "https://t.co/tye7Ra3hzp",
+        "username": "nengu_housak",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

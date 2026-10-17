@@ -1,0 +1,331 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2105817351367352579",
+    "created_at": "2026-10-02T06:15:59.000Z",
+    "display_text_range": [
+      10,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-02T07:15:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2105904610003341377"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2060338627302072321",
+          "start": 0,
+          "username": "yugencjb"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105904610003341377",
+    "in_reply_to_user_id": "2060338627302072321",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105817351367352579",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yugencjb 那我呢🥺"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3168,
+        "media_key": "3_2105817303984271361",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTldrk3acAEsqYg.jpg",
+        "width": 1440
+      },
+      {
+        "height": 3168,
+        "media_key": "3_2105817315426336768",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTldsPfagAA20YL.jpg",
+        "width": 1440
+      },
+      {
+        "height": 3168,
+        "media_key": "3_2105817327908593664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTlds9_aoAAT7n3.jpg",
+        "width": 1440
+      },
+      {
+        "height": 3168,
+        "media_key": "3_2105817340382498816",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTldtsdbUAAVWTH.jpg",
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2105817351367352579",
+        "created_at": "2026-10-02T06:15:59.000Z",
+        "display_text_range": [
+          10,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T07:15:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105904610003341377"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2060338627302072321",
+              "start": 0,
+              "username": "yugencjb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105904610003341377",
+        "in_reply_to_user_id": "2060338627302072321",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105817351367352579",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yugencjb 那我呢🥺"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105817303984271361",
+            "3_2105817315426336768",
+            "3_2105817327908593664",
+            "3_2105817340382498816"
+          ]
+        },
+        "author_id": "2060338627302072321",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2105817351367352579",
+        "created_at": "2026-10-02T00:29:15.000Z",
+        "display_text_range": [
+          0,
+          96
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T01:29:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105817351367352579"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/JQyG21EMsS",
+              "end": 120,
+              "expanded_url": "https://x.com/yugencjb/status/2105817351367352579/photo/1",
+              "media_key": "3_2105817303984271361",
+              "start": 97,
+              "url": "https://t.co/JQyG21EMsS"
+            },
+            {
+              "display_url": "pic.x.com/JQyG21EMsS",
+              "end": 120,
+              "expanded_url": "https://x.com/yugencjb/status/2105817351367352579/photo/1",
+              "media_key": "3_2105817315426336768",
+              "start": 97,
+              "url": "https://t.co/JQyG21EMsS"
+            },
+            {
+              "display_url": "pic.x.com/JQyG21EMsS",
+              "end": 120,
+              "expanded_url": "https://x.com/yugencjb/status/2105817351367352579/photo/1",
+              "media_key": "3_2105817327908593664",
+              "start": 97,
+              "url": "https://t.co/JQyG21EMsS"
+            },
+            {
+              "display_url": "pic.x.com/JQyG21EMsS",
+              "end": 120,
+              "expanded_url": "https://x.com/yugencjb/status/2105817351367352579/photo/1",
+              "media_key": "3_2105817340382498816",
+              "start": 97,
+              "url": "https://t.co/JQyG21EMsS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105817351367352579",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2105817303984271361"
+          },
+          {
+            "media_key": "3_2105817315426336768"
+          },
+          {
+            "media_key": "3_2105817327908593664"
+          },
+          {
+            "media_key": "3_2105817340382498816"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1445,
+          "like_count": 31,
+          "quote_count": 2,
+          "reply_count": 24,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "百fo了📷\n耶✌🏻\n今天给大家给大家做对所有粉丝的印象\n（蓝色的字就是喜欢你，红色是觉得你有点不太好相处，白色应该是不知道能和你说什么😖）\n羽根正还在做，没找到请见评论区\n疯狂消耗脑细胞ing https://t.co/JQyG21EMsS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 38,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 110,
+                "start": 100,
+                "username": "adCa00414"
+              },
+              {
+                "end": 125,
+                "start": 115,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2105904610003341377",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1521,
+          "following_count": 740,
+          "like_count": 4467,
+          "listed_count": 1,
+          "media_count": 214,
+          "tweet_count": 2190
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-29T12:36:17.000Z",
+        "description": "这个简历是让我填什么。",
+        "id": "2060338627302072321",
+        "is_identity_verified": false,
+        "location": "羽根的家",
+        "most_recent_tweet_id": "2105901146292506910",
+        "name": "我比坏人好一点",
+        "pinned_tweet_id": "2092222039432069469",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2060338627302072321/1785071923",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2081368323485552640/JpFIQkhj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 120,
+          "following_count": 128,
+          "like_count": 7042,
+          "listed_count": 0,
+          "media_count": 83,
+          "tweet_count": 1383
+        },
+        "url": "",
+        "username": "yugencjb",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

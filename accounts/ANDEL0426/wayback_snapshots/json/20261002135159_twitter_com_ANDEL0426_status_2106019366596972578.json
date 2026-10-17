@@ -1,0 +1,318 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2105957715998896128"
+      ],
+      "media_source_tweet_id": [
+        "2105957724001611795"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2106019366596972578",
+    "created_at": "2026-10-02T13:51:59.000Z",
+    "display_text_range": [
+      0,
+      45
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-02T14:51:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106019366596972578"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1911220262751899648",
+          "start": 3,
+          "username": "genshi_neki"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/HRTlaUYDgU",
+          "end": 45,
+          "expanded_url": "https://x.com/genshi_neki/status/2105957724001611795/photo/1",
+          "media_key": "3_2105957715998896128",
+          "start": 22,
+          "url": "https://t.co/HRTlaUYDgU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106019366596972578",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2105957715998896128"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 269
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105957724001611795",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @genshi_neki: レミさく https://t.co/HRTlaUYDgU"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2042,
+        "media_key": "3_2105957715998896128",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTndYoYbcAAc3-9.jpg",
+        "width": 1409
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105957715998896128"
+          ],
+          "media_source_tweet_id": [
+            "2105957724001611795"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2106019366596972578",
+        "created_at": "2026-10-02T13:51:59.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T14:51:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106019366596972578"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1911220262751899648",
+              "start": 3,
+              "username": "genshi_neki"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/HRTlaUYDgU",
+              "end": 45,
+              "expanded_url": "https://x.com/genshi_neki/status/2105957724001611795/photo/1",
+              "media_key": "3_2105957715998896128",
+              "start": 22,
+              "url": "https://t.co/HRTlaUYDgU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106019366596972578",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2105957715998896128"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 269
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105957724001611795",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @genshi_neki: レミさく https://t.co/HRTlaUYDgU"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105957715998896128"
+          ]
+        },
+        "author_id": "1911220262751899648",
+        "conversation_id": "2105957724001611795",
+        "created_at": "2026-10-02T09:47:02.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T10:47:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105957724001611795"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/HRTlaUYDgU",
+              "end": 28,
+              "expanded_url": "https://x.com/genshi_neki/status/2105957724001611795/photo/1",
+              "media_key": "3_2105957715998896128",
+              "start": 5,
+              "url": "https://t.co/HRTlaUYDgU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105957724001611795",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2105957715998896128"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 195,
+          "impression_count": 15926,
+          "like_count": 2143,
+          "quote_count": 2,
+          "reply_count": 1,
+          "retweet_count": 269
+        },
+        "reply_settings": "everyone",
+        "text": "レミさく https://t.co/HRTlaUYDgU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 38,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 110,
+                "start": 100,
+                "username": "adCa00414"
+              },
+              {
+                "end": 125,
+                "start": 115,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2106019366596972578",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1529,
+          "following_count": 740,
+          "like_count": 4564,
+          "listed_count": 1,
+          "media_count": 222,
+          "tweet_count": 2252
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-13T00:50:03.000Z",
+        "description": "サークル『ねこからす、』\nskeb ▷▶ https://t.co/nEiBDUlBB6\nさぶ (@ragi_konata)",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 49,
+                "username": "ragi_konata"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "skeb.jp/@genshi_neki",
+                "end": 44,
+                "expanded_url": "https://skeb.jp/@genshi_neki",
+                "start": 21,
+                "url": "https://t.co/nEiBDUlBB6"
+              }
+            ]
+          }
+        },
+        "id": "1911220262751899648",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2105957767546892322",
+        "name": "ぎゃんちゅ💸秋例け13a",
+        "pinned_tweet_id": "2102621982261129325",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1911220262751899648/1787479555",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099786101435305984/jYCF5-ln_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9229,
+          "following_count": 537,
+          "like_count": 7365,
+          "listed_count": 27,
+          "media_count": 63,
+          "tweet_count": 1805
+        },
+        "url": "",
+        "username": "genshi_neki",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

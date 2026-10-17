@@ -1,0 +1,496 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2106760500394745856",
+        "3_2106760502907191297",
+        "3_2106760508049342464",
+        "3_2106760510377226240"
+      ],
+      "media_source_tweet_id": [
+        "2106760518073737295",
+        "2106760518073737295",
+        "2106760518073737295",
+        "2106760518073737295"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2106986522633494721",
+    "created_at": "2026-10-05T05:55:07.000Z",
+    "display_text_range": [
+      0,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T06:55:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106986522633494721"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 26,
+          "start": 15,
+          "tag": "10月4日は天子の日"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "19012471",
+          "start": 3,
+          "username": "uterus666"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/JiPZoJEJCM",
+          "end": 50,
+          "expanded_url": "https://x.com/uterus666/status/2106760518073737295/photo/1",
+          "media_key": "3_2106760500394745856",
+          "start": 27,
+          "url": "https://t.co/JiPZoJEJCM"
+        },
+        {
+          "display_url": "pic.x.com/JiPZoJEJCM",
+          "end": 50,
+          "expanded_url": "https://x.com/uterus666/status/2106760518073737295/photo/1",
+          "media_key": "3_2106760502907191297",
+          "start": 27,
+          "url": "https://t.co/JiPZoJEJCM"
+        },
+        {
+          "display_url": "pic.x.com/JiPZoJEJCM",
+          "end": 50,
+          "expanded_url": "https://x.com/uterus666/status/2106760518073737295/photo/1",
+          "media_key": "3_2106760508049342464",
+          "start": 27,
+          "url": "https://t.co/JiPZoJEJCM"
+        },
+        {
+          "display_url": "pic.x.com/JiPZoJEJCM",
+          "end": 50,
+          "expanded_url": "https://x.com/uterus666/status/2106760518073737295/photo/1",
+          "media_key": "3_2106760510377226240",
+          "start": 27,
+          "url": "https://t.co/JiPZoJEJCM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106986522633494721",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2106760500394745856"
+      },
+      {
+        "media_key": "3_2106760502907191297"
+      },
+      {
+        "media_key": "3_2106760508049342464"
+      },
+      {
+        "media_key": "3_2106760510377226240"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 167
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106760518073737295",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @uterus666: #10月4日は天子の日 https://t.co/JiPZoJEJCM"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 656,
+        "media_key": "3_2106760500394745856",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTy3g1TaYAAzhIc.jpg",
+        "width": 669
+      },
+      {
+        "height": 655,
+        "media_key": "3_2106760502907191297",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTy3g-qbQAEQd5s.jpg",
+        "width": 673
+      },
+      {
+        "height": 900,
+        "media_key": "3_2106760508049342464",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTy3hR0aQAA2MVA.jpg",
+        "width": 914
+      },
+      {
+        "height": 900,
+        "media_key": "3_2106760510377226240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTy3hafa8AAtfDW.jpg",
+        "width": 643
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106760500394745856",
+            "3_2106760502907191297",
+            "3_2106760508049342464",
+            "3_2106760510377226240"
+          ],
+          "media_source_tweet_id": [
+            "2106760518073737295",
+            "2106760518073737295",
+            "2106760518073737295",
+            "2106760518073737295"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2106986522633494721",
+        "created_at": "2026-10-05T05:55:07.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T06:55:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106986522633494721"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 26,
+              "start": 15,
+              "tag": "10月4日は天子の日"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "19012471",
+              "start": 3,
+              "username": "uterus666"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/JiPZoJEJCM",
+              "end": 50,
+              "expanded_url": "https://x.com/uterus666/status/2106760518073737295/photo/1",
+              "media_key": "3_2106760500394745856",
+              "start": 27,
+              "url": "https://t.co/JiPZoJEJCM"
+            },
+            {
+              "display_url": "pic.x.com/JiPZoJEJCM",
+              "end": 50,
+              "expanded_url": "https://x.com/uterus666/status/2106760518073737295/photo/1",
+              "media_key": "3_2106760502907191297",
+              "start": 27,
+              "url": "https://t.co/JiPZoJEJCM"
+            },
+            {
+              "display_url": "pic.x.com/JiPZoJEJCM",
+              "end": 50,
+              "expanded_url": "https://x.com/uterus666/status/2106760518073737295/photo/1",
+              "media_key": "3_2106760508049342464",
+              "start": 27,
+              "url": "https://t.co/JiPZoJEJCM"
+            },
+            {
+              "display_url": "pic.x.com/JiPZoJEJCM",
+              "end": 50,
+              "expanded_url": "https://x.com/uterus666/status/2106760518073737295/photo/1",
+              "media_key": "3_2106760510377226240",
+              "start": 27,
+              "url": "https://t.co/JiPZoJEJCM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106986522633494721",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2106760500394745856"
+          },
+          {
+            "media_key": "3_2106760502907191297"
+          },
+          {
+            "media_key": "3_2106760508049342464"
+          },
+          {
+            "media_key": "3_2106760510377226240"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 167
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106760518073737295",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @uterus666: #10月4日は天子の日 https://t.co/JiPZoJEJCM"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106760500394745856",
+            "3_2106760502907191297",
+            "3_2106760508049342464",
+            "3_2106760510377226240"
+          ]
+        },
+        "author_id": "19012471",
+        "conversation_id": "2106760518073737295",
+        "created_at": "2026-10-04T14:57:03.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T15:57:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106760518073737295"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 11,
+              "start": 0,
+              "tag": "10月4日は天子の日"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/JiPZoJEJCM",
+              "end": 35,
+              "expanded_url": "https://x.com/uterus666/status/2106760518073737295/photo/1",
+              "media_key": "3_2106760500394745856",
+              "start": 12,
+              "url": "https://t.co/JiPZoJEJCM"
+            },
+            {
+              "display_url": "pic.x.com/JiPZoJEJCM",
+              "end": 35,
+              "expanded_url": "https://x.com/uterus666/status/2106760518073737295/photo/1",
+              "media_key": "3_2106760502907191297",
+              "start": 12,
+              "url": "https://t.co/JiPZoJEJCM"
+            },
+            {
+              "display_url": "pic.x.com/JiPZoJEJCM",
+              "end": 35,
+              "expanded_url": "https://x.com/uterus666/status/2106760518073737295/photo/1",
+              "media_key": "3_2106760508049342464",
+              "start": 12,
+              "url": "https://t.co/JiPZoJEJCM"
+            },
+            {
+              "display_url": "pic.x.com/JiPZoJEJCM",
+              "end": 35,
+              "expanded_url": "https://x.com/uterus666/status/2106760518073737295/photo/1",
+              "media_key": "3_2106760510377226240",
+              "start": 12,
+              "url": "https://t.co/JiPZoJEJCM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106760518073737295",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2106760500394745856"
+          },
+          {
+            "media_key": "3_2106760502907191297"
+          },
+          {
+            "media_key": "3_2106760508049342464"
+          },
+          {
+            "media_key": "3_2106760510377226240"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 463,
+          "impression_count": 16007,
+          "like_count": 1761,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 167
+        },
+        "reply_settings": "everyone",
+        "text": "#10月4日は天子の日 https://t.co/JiPZoJEJCM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 38,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 110,
+                "start": 100,
+                "username": "adCa00414"
+              },
+              {
+                "end": 125,
+                "start": 115,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2106986522633494721",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1547,
+          "following_count": 761,
+          "like_count": 4747,
+          "listed_count": 1,
+          "media_count": 232,
+          "tweet_count": 2364
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-01-15T05:39:12.000Z",
+        "description": "特に言いたいことがないときはRT並べてスクラップブックにしてます(含･NSFW)。それでは今日も一日お元気で、ごきげんよう。 \n■同人誌既刊  https://t.co/lAHX2A8bsa \n■skeb御依頼 https://t.co/PAJi6EcRho\n◼️ほしい物リスト https://t.co/9QCxDVqwG2",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "x.gd/A7Ba1",
+                "end": 95,
+                "expanded_url": "https://x.gd/A7Ba1",
+                "start": 72,
+                "url": "https://t.co/lAHX2A8bsa"
+              },
+              {
+                "display_url": "skeb.jp/@uterus666",
+                "end": 129,
+                "expanded_url": "https://skeb.jp/@uterus666",
+                "start": 106,
+                "url": "https://t.co/PAJi6EcRho"
+              },
+              {
+                "display_url": "x.gd/8reZ1",
+                "end": 163,
+                "expanded_url": "https://x.gd/8reZ1",
+                "start": 140,
+                "url": "https://t.co/9QCxDVqwG2"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/5322",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/5322",
+                "start": 0,
+                "url": "https://t.co/cOjUOTYikS"
+              }
+            ]
+          }
+        },
+        "id": "19012471",
+        "is_identity_verified": false,
+        "location": "Lake Kawaguchiko, Japan",
+        "most_recent_tweet_id": "2106977585863483564",
+        "name": "エンジェルダスト/浅間 夜行",
+        "pinned_tweet_id": "2074632862301901298",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/19012471/1475057455",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/780138393791377408/usQ0NtnY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6185,
+          "following_count": 2592,
+          "like_count": 256606,
+          "listed_count": 151,
+          "media_count": 12257,
+          "tweet_count": 767672
+        },
+        "url": "https://t.co/cOjUOTYikS",
+        "username": "uterus666",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

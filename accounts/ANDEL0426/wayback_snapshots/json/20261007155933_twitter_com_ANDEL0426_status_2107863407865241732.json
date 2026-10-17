@@ -1,0 +1,452 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107768308204457984"
+      ],
+      "media_source_tweet_id": [
+        "2107768336704848279"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1390782787301494785",
+          "name": "Touhou Project"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1390782787301494785",
+          "name": "Touhou Project"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1403427158953922560",
+          "name": "Shooting games"
+        }
+      }
+    ],
+    "conversation_id": "2107863407865241732",
+    "created_at": "2026-10-07T15:59:33.000Z",
+    "display_text_range": [
+      0,
+      55
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T16:59:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107863407865241732"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 23,
+          "start": 13,
+          "tag": "東方Project"
+        },
+        {
+          "end": 31,
+          "start": 24,
+          "tag": "touhou"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1606216711958843392",
+          "start": 3,
+          "username": "kei6605"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/OO0Qh2AWiE",
+          "end": 55,
+          "expanded_url": "https://x.com/kei6605/status/2107768336704848279/photo/1",
+          "media_key": "3_2107768308204457984",
+          "start": 32,
+          "url": "https://t.co/OO0Qh2AWiE"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107863407865241732",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2107768308204457984"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 64
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107768336704848279",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kei6605: #東方Project #touhou https://t.co/OO0Qh2AWiE"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2107768308204457984",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUBMG99aUAAwOzT.jpg",
+        "width": 1833
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107768308204457984"
+          ],
+          "media_source_tweet_id": [
+            "2107768336704848279"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1390782787301494785",
+              "name": "Touhou Project"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1390782787301494785",
+              "name": "Touhou Project"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1403427158953922560",
+              "name": "Shooting games"
+            }
+          }
+        ],
+        "conversation_id": "2107863407865241732",
+        "created_at": "2026-10-07T15:59:33.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T16:59:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107863407865241732"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 23,
+              "start": 13,
+              "tag": "東方Project"
+            },
+            {
+              "end": 31,
+              "start": 24,
+              "tag": "touhou"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1606216711958843392",
+              "start": 3,
+              "username": "kei6605"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/OO0Qh2AWiE",
+              "end": 55,
+              "expanded_url": "https://x.com/kei6605/status/2107768336704848279/photo/1",
+              "media_key": "3_2107768308204457984",
+              "start": 32,
+              "url": "https://t.co/OO0Qh2AWiE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107863407865241732",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2107768308204457984"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 64
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107768336704848279",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kei6605: #東方Project #touhou https://t.co/OO0Qh2AWiE"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107768308204457984"
+          ]
+        },
+        "author_id": "1606216711958843392",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1390782787301494785",
+              "name": "Touhou Project"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1390782787301494785",
+              "name": "Touhou Project"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1403427158953922560",
+              "name": "Shooting games"
+            }
+          }
+        ],
+        "conversation_id": "2107768336704848279",
+        "created_at": "2026-10-07T09:41:46.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T10:41:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107768336704848279"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 10,
+              "start": 0,
+              "tag": "東方Project"
+            },
+            {
+              "end": 18,
+              "start": 11,
+              "tag": "touhou"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/OO0Qh2AWiE",
+              "end": 42,
+              "expanded_url": "https://x.com/kei6605/status/2107768336704848279/photo/1",
+              "media_key": "3_2107768308204457984",
+              "start": 19,
+              "url": "https://t.co/OO0Qh2AWiE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107768336704848279",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2107768308204457984"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 77,
+          "impression_count": 5466,
+          "like_count": 712,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 64
+        },
+        "reply_settings": "everyone",
+        "text": "#東方Project #touhou https://t.co/OO0Qh2AWiE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n亲人@PoisonN8964\n我老婆我宝宝@hanhanboy_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 38,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 82,
+                "start": 70,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 100,
+                "start": 89,
+                "username": "hanhanboy_"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2107863407865241732",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1633,
+          "following_count": 800,
+          "like_count": 4909,
+          "listed_count": 1,
+          "media_count": 239,
+          "tweet_count": 2503
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-12-23T09:14:50.000Z",
+        "description": "AI🚫\n中文/English/日本語(翻訳)",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/71620435",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/71620435",
+                "start": 0,
+                "url": "https://t.co/qGnJNDDnYL"
+              }
+            ]
+          }
+        },
+        "id": "1606216711958843392",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107770128343633983",
+        "name": "kei665",
+        "pinned_tweet_id": "2107197636705189921",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1606216711958843392/1791230813",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107198881239097344/wcxXi1LL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 341,
+          "following_count": 421,
+          "like_count": 440,
+          "listed_count": 2,
+          "media_count": 7,
+          "tweet_count": 36
+        },
+        "url": "https://t.co/qGnJNDDnYL",
+        "username": "kei6605",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

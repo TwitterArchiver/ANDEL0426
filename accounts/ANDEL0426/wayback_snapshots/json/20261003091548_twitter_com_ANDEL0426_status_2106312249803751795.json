@@ -1,0 +1,433 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2106037906049789953",
+        "3_2106037906058162176",
+        "3_2106037907266191360"
+      ],
+      "media_source_tweet_id": [
+        "2106037923288355008",
+        "2106037923288355008",
+        "2106037923288355008"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2106312249803751795",
+    "created_at": "2026-10-03T09:15:48.000Z",
+    "display_text_range": [
+      0,
+      66
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-03T10:15:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106312249803751795"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1513115097765650432",
+          "start": 3,
+          "username": "Cult_of_yuri"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/NHpBeT3T0V",
+          "end": 66,
+          "expanded_url": "https://x.com/Cult_of_yuri/status/2106037923288355008/photo/1",
+          "media_key": "3_2106037906049789953",
+          "start": 43,
+          "url": "https://t.co/NHpBeT3T0V"
+        },
+        {
+          "display_url": "pic.x.com/NHpBeT3T0V",
+          "end": 66,
+          "expanded_url": "https://x.com/Cult_of_yuri/status/2106037923288355008/photo/1",
+          "media_key": "3_2106037906058162176",
+          "start": 43,
+          "url": "https://t.co/NHpBeT3T0V"
+        },
+        {
+          "display_url": "pic.x.com/NHpBeT3T0V",
+          "end": 66,
+          "expanded_url": "https://x.com/Cult_of_yuri/status/2106037923288355008/photo/1",
+          "media_key": "3_2106037907266191360",
+          "start": 43,
+          "url": "https://t.co/NHpBeT3T0V"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106312249803751795",
+    "lang": "vi",
+    "media_metadata": [
+      {
+        "media_key": "3_2106037906049789953"
+      },
+      {
+        "media_key": "3_2106037906058162176"
+      },
+      {
+        "media_key": "3_2106037907266191360"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3200
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106037923288355008",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Cult_of_yuri: Chó ngoan là chó cắn chủ https://t.co/NHpBeT3T0V"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1085,
+        "media_key": "3_2106037906049789953",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTomUTma8AEe7QR.jpg",
+        "width": 1894
+      },
+      {
+        "height": 1309,
+        "media_key": "3_2106037906058162176",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTomUToasAAy2is.jpg",
+        "width": 1807
+      },
+      {
+        "height": 1231,
+        "media_key": "3_2106037907266191360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTomUYIbwAA8FFw.jpg",
+        "width": 1777
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106037906049789953",
+            "3_2106037906058162176",
+            "3_2106037907266191360"
+          ],
+          "media_source_tweet_id": [
+            "2106037923288355008",
+            "2106037923288355008",
+            "2106037923288355008"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2106312249803751795",
+        "created_at": "2026-10-03T09:15:48.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T10:15:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106312249803751795"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1513115097765650432",
+              "start": 3,
+              "username": "Cult_of_yuri"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/NHpBeT3T0V",
+              "end": 66,
+              "expanded_url": "https://x.com/Cult_of_yuri/status/2106037923288355008/photo/1",
+              "media_key": "3_2106037906049789953",
+              "start": 43,
+              "url": "https://t.co/NHpBeT3T0V"
+            },
+            {
+              "display_url": "pic.x.com/NHpBeT3T0V",
+              "end": 66,
+              "expanded_url": "https://x.com/Cult_of_yuri/status/2106037923288355008/photo/1",
+              "media_key": "3_2106037906058162176",
+              "start": 43,
+              "url": "https://t.co/NHpBeT3T0V"
+            },
+            {
+              "display_url": "pic.x.com/NHpBeT3T0V",
+              "end": 66,
+              "expanded_url": "https://x.com/Cult_of_yuri/status/2106037923288355008/photo/1",
+              "media_key": "3_2106037907266191360",
+              "start": 43,
+              "url": "https://t.co/NHpBeT3T0V"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106312249803751795",
+        "lang": "vi",
+        "media_metadata": [
+          {
+            "media_key": "3_2106037906049789953"
+          },
+          {
+            "media_key": "3_2106037906058162176"
+          },
+          {
+            "media_key": "3_2106037907266191360"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3200
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106037923288355008",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Cult_of_yuri: Chó ngoan là chó cắn chủ https://t.co/NHpBeT3T0V"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106037906049789953",
+            "3_2106037906058162176",
+            "3_2106037907266191360"
+          ]
+        },
+        "author_id": "1513115097765650432",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2106037923288355008",
+        "created_at": "2026-10-02T15:05:43.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T16:05:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106037923288355008"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/NHpBeT3T0V",
+              "end": 48,
+              "expanded_url": "https://x.com/Cult_of_yuri/status/2106037923288355008/photo/1",
+              "media_key": "3_2106037906049789953",
+              "start": 25,
+              "url": "https://t.co/NHpBeT3T0V"
+            },
+            {
+              "display_url": "pic.x.com/NHpBeT3T0V",
+              "end": 48,
+              "expanded_url": "https://x.com/Cult_of_yuri/status/2106037923288355008/photo/1",
+              "media_key": "3_2106037906058162176",
+              "start": 25,
+              "url": "https://t.co/NHpBeT3T0V"
+            },
+            {
+              "display_url": "pic.x.com/NHpBeT3T0V",
+              "end": 48,
+              "expanded_url": "https://x.com/Cult_of_yuri/status/2106037923288355008/photo/1",
+              "media_key": "3_2106037907266191360",
+              "start": 25,
+              "url": "https://t.co/NHpBeT3T0V"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106037923288355008",
+        "lang": "vi",
+        "media_metadata": [
+          {
+            "media_key": "3_2106037906049789953"
+          },
+          {
+            "media_key": "3_2106037906058162176"
+          },
+          {
+            "media_key": "3_2106037907266191360"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6481,
+          "impression_count": 197654,
+          "like_count": 26982,
+          "quote_count": 78,
+          "reply_count": 32,
+          "retweet_count": 3200
+        },
+        "reply_settings": "everyone",
+        "text": "Chó ngoan là chó cắn chủ https://t.co/NHpBeT3T0V"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 38,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 110,
+                "start": 100,
+                "username": "adCa00414"
+              },
+              {
+                "end": 125,
+                "start": 115,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2106312264504742277",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1541,
+          "following_count": 748,
+          "like_count": 4642,
+          "listed_count": 1,
+          "media_count": 226,
+          "tweet_count": 2295
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-10T11:22:20.000Z",
+        "description": "mdhm gay vl ||🔕|| ♡HomuMadoHomu, OzenLyza♡ || 🚫genAI || Repost with credit🙏",
+        "id": "1513115097765650432",
+        "is_identity_verified": false,
+        "location": "🎀⏳🔄🆗||🎀⏳🐟🔄❌",
+        "most_recent_tweet_id": "2106301169773797756",
+        "name": "Avanes_D",
+        "pinned_tweet_id": "1987031292685513033",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1513115097765650432/1740639229",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072219420567777280/MkBq3NKf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 21087,
+          "following_count": 910,
+          "like_count": 147344,
+          "listed_count": 54,
+          "media_count": 4169,
+          "tweet_count": 48339
+        },
+        "url": "",
+        "username": "Cult_of_yuri",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,339 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2107121416600793088"
+      ],
+      "media_source_tweet_id": [
+        "2107121536297783656"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2107315580625924130",
+    "created_at": "2026-10-06T03:42:41.000Z",
+    "display_text_range": [
+      0,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T04:42:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107315580625924130"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1098993728868343808",
+          "start": 3,
+          "username": "sinononome_"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/4j59mJIhS2",
+          "end": 50,
+          "expanded_url": "https://x.com/sinononome_/status/2107121536297783656/photo/1",
+          "media_key": "16_2107121416600793088",
+          "start": 27,
+          "url": "https://t.co/4j59mJIhS2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107315580625924130",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "16_2107121416600793088"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 406
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107121536297783656",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @sinononome_: アニメーション練習 https://t.co/4j59mJIhS2"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 372,
+        "media_key": "16_2107121416600793088",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HT3_w68bsAACoR8.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HT3_w68bsAACoR8.mp4"
+          }
+        ],
+        "width": 560
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2107121416600793088"
+          ],
+          "media_source_tweet_id": [
+            "2107121536297783656"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2107315580625924130",
+        "created_at": "2026-10-06T03:42:41.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T04:42:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107315580625924130"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1098993728868343808",
+              "start": 3,
+              "username": "sinononome_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/4j59mJIhS2",
+              "end": 50,
+              "expanded_url": "https://x.com/sinononome_/status/2107121536297783656/photo/1",
+              "media_key": "16_2107121416600793088",
+              "start": 27,
+              "url": "https://t.co/4j59mJIhS2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107315580625924130",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "16_2107121416600793088"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 406
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107121536297783656",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @sinononome_: アニメーション練習 https://t.co/4j59mJIhS2"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2107121416600793088"
+          ]
+        },
+        "author_id": "1098993728868343808",
+        "conversation_id": "2107121536297783656",
+        "created_at": "2026-10-05T14:51:37.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T15:51:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107121536297783656"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/4j59mJIhS2",
+              "end": 33,
+              "expanded_url": "https://x.com/sinononome_/status/2107121536297783656/photo/1",
+              "media_key": "16_2107121416600793088",
+              "start": 10,
+              "url": "https://t.co/4j59mJIhS2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107121536297783656",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "16_2107121416600793088"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 368,
+          "impression_count": 49496,
+          "like_count": 3608,
+          "quote_count": 3,
+          "reply_count": 4,
+          "retweet_count": 406
+        },
+        "reply_settings": "everyone",
+        "text": "アニメーション練習 https://t.co/4j59mJIhS2"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n亲人@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 38,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 110,
+                "start": 98,
+                "username": "PoisonN8964"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2107315580625924130",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1573,
+          "following_count": 766,
+          "like_count": 4763,
+          "listed_count": 1,
+          "media_count": 237,
+          "tweet_count": 2406
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-02-22T17:11:38.000Z",
+        "description": "霧雨魔理沙が好きです。 ツイフィ▷https://t.co/4RErTR0oyp skeb▷https://t.co/SeT7zV1BXh｜pixiv ▷https://t.co/8FIb4dkZgq",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "twpf.jp/sinononome_",
+                "end": 40,
+                "expanded_url": "https://twpf.jp/sinononome_",
+                "start": 17,
+                "url": "https://t.co/4RErTR0oyp"
+              },
+              {
+                "display_url": "skeb.jp/@sinononome_",
+                "end": 69,
+                "expanded_url": "https://skeb.jp/@sinononome_",
+                "start": 46,
+                "url": "https://t.co/SeT7zV1BXh"
+              },
+              {
+                "display_url": "pixiv.net/users/36946565",
+                "end": 100,
+                "expanded_url": "https://www.pixiv.net/users/36946565",
+                "start": 77,
+                "url": "https://t.co/8FIb4dkZgq"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "odaibako.net/u/sinononome_",
+                "end": 23,
+                "expanded_url": "https://odaibako.net/u/sinononome_",
+                "start": 0,
+                "url": "https://t.co/pLUJUwZfcq"
+              }
+            ]
+          }
+        },
+        "id": "1098993728868343808",
+        "is_identity_verified": false,
+        "location": "絵の使用→ツイフィ必読",
+        "most_recent_tweet_id": "2107122945403613511",
+        "name": "東雲しき☁️",
+        "pinned_tweet_id": "2052371868779430086",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1098993728868343808/1736176999",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1787007538325811200/7IZKH8o5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12810,
+          "following_count": 963,
+          "like_count": 39746,
+          "listed_count": 134,
+          "media_count": 425,
+          "tweet_count": 29228
+        },
+        "url": "https://t.co/pLUJUwZfcq",
+        "username": "sinononome_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

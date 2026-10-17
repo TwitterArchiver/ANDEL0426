@@ -1,0 +1,378 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108485800153563136"
+      ],
+      "media_source_tweet_id": [
+        "2108485912913215598"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2108563752006398167",
+    "created_at": "2026-10-09T14:22:28.000Z",
+    "display_text_range": [
+      0,
+      45
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-09T15:22:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108563752006398167"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1344914400885411840",
+          "start": 3,
+          "username": "kyusoukyu"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/gGhS0iMFH5",
+          "end": 45,
+          "expanded_url": "https://x.com/kyusoukyu/status/2108485912913215598/photo/1",
+          "media_key": "3_2108485800153563136",
+          "start": 22,
+          "url": "https://t.co/gGhS0iMFH5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108563752006398167",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2108485800153563136"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1268
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108485912913215598",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kyusoukyu: 閉じた恋の瞳 https://t.co/gGhS0iMFH5"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2000,
+        "media_key": "3_2108485800153563136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HULYqfwbwAAe6WG.jpg",
+        "width": 2000
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108485800153563136"
+          ],
+          "media_source_tweet_id": [
+            "2108485912913215598"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2108563752006398167",
+        "created_at": "2026-10-09T14:22:28.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T15:22:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108563752006398167"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1344914400885411840",
+              "start": 3,
+              "username": "kyusoukyu"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/gGhS0iMFH5",
+              "end": 45,
+              "expanded_url": "https://x.com/kyusoukyu/status/2108485912913215598/photo/1",
+              "media_key": "3_2108485800153563136",
+              "start": 22,
+              "url": "https://t.co/gGhS0iMFH5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108563752006398167",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2108485800153563136"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1268
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108485912913215598",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kyusoukyu: 閉じた恋の瞳 https://t.co/gGhS0iMFH5"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108485800153563136"
+          ]
+        },
+        "author_id": "1344914400885411840",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2108485912913215598",
+        "created_at": "2026-10-09T09:13:10.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T10:13:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108485912913215598"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/gGhS0iMFH5",
+              "end": 30,
+              "expanded_url": "https://x.com/kyusoukyu/status/2108485912913215598/photo/1",
+              "media_key": "3_2108485800153563136",
+              "start": 7,
+              "url": "https://t.co/gGhS0iMFH5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108485912913215598",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2108485800153563136"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1158,
+          "impression_count": 93148,
+          "like_count": 12257,
+          "quote_count": 10,
+          "reply_count": 8,
+          "retweet_count": 1268
+        },
+        "reply_settings": "everyone",
+        "text": "閉じた恋の瞳 https://t.co/gGhS0iMFH5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n亲人@PoisonN8964\n我老婆我宝宝@hanhanboy_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 38,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 82,
+                "start": 70,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 100,
+                "start": 89,
+                "username": "hanhanboy_"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2108563752006398167",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1657,
+          "following_count": 818,
+          "like_count": 4965,
+          "listed_count": 1,
+          "media_count": 241,
+          "tweet_count": 2551
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-01-01T07:53:06.000Z",
+        "description": "Illustrator　EnglishOK\nContact→ kyu.sou.kyu@gmail.com\nFANBOX→https://t.co/jDbslGIGLK\nBOOTH→https://t.co/Nd2X3Yv385\nSkeb→ https://t.co/DRBdNXgpzV",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "kyusoukyu.fanbox.cc",
+                "end": 83,
+                "expanded_url": "http://kyusoukyu.fanbox.cc",
+                "start": 60,
+                "url": "https://t.co/jDbslGIGLK"
+              },
+              {
+                "display_url": "kyusoukyu.booth.pm",
+                "end": 113,
+                "expanded_url": "http://kyusoukyu.booth.pm",
+                "start": 90,
+                "url": "https://t.co/Nd2X3Yv385"
+              },
+              {
+                "display_url": "skeb.jp/@kyusoukyu",
+                "end": 143,
+                "expanded_url": "http://skeb.jp/@kyusoukyu",
+                "start": 120,
+                "url": "https://t.co/DRBdNXgpzV"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/66038798",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/66038798",
+                "start": 0,
+                "url": "https://t.co/gdPX8IVi1f"
+              }
+            ]
+          }
+        },
+        "id": "1344914400885411840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108486341478735991",
+        "name": "久蒼穹",
+        "pinned_tweet_id": "2103424275730563387",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1344914400885411840/1669975412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1611288095756005376/igRpkjJo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 126639,
+          "following_count": 114,
+          "like_count": 2117,
+          "listed_count": 889,
+          "media_count": 396,
+          "tweet_count": 1079
+        },
+        "url": "https://t.co/gdPX8IVi1f",
+        "username": "kyusoukyu",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,324 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107430928645775360"
+      ],
+      "media_source_tweet_id": [
+        "2107431136683237377"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2107669950408356184",
+    "created_at": "2026-10-07T03:10:49.000Z",
+    "display_text_range": [
+      0,
+      63
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T04:10:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107669950408356184"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "376865848",
+          "start": 3,
+          "username": "zounose"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/vsZIyHQRP8",
+          "end": 63,
+          "expanded_url": "https://x.com/zounose/status/2107431136683237377/photo/1",
+          "media_key": "3_2107430928645775360",
+          "start": 40,
+          "url": "https://t.co/vsZIyHQRP8"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107669950408356184",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2107430928645775360"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 195
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107431136683237377",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @zounose: 新刊の表紙の魔理沙、実はしっかり全身描いているのだ。 https://t.co/vsZIyHQRP8"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1400,
+        "media_key": "3_2107430928645775360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT8ZQ5KaYAAaYln.jpg",
+        "width": 965
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107430928645775360"
+          ],
+          "media_source_tweet_id": [
+            "2107431136683237377"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2107669950408356184",
+        "created_at": "2026-10-07T03:10:49.000Z",
+        "display_text_range": [
+          0,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T04:10:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107669950408356184"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "376865848",
+              "start": 3,
+              "username": "zounose"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/vsZIyHQRP8",
+              "end": 63,
+              "expanded_url": "https://x.com/zounose/status/2107431136683237377/photo/1",
+              "media_key": "3_2107430928645775360",
+              "start": 40,
+              "url": "https://t.co/vsZIyHQRP8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107669950408356184",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2107430928645775360"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 195
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107431136683237377",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @zounose: 新刊の表紙の魔理沙、実はしっかり全身描いているのだ。 https://t.co/vsZIyHQRP8"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107430928645775360"
+          ]
+        },
+        "author_id": "376865848",
+        "conversation_id": "2107431136683237377",
+        "created_at": "2026-10-06T11:21:51.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T12:21:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107431136683237377"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/vsZIyHQRP8",
+              "end": 50,
+              "expanded_url": "https://x.com/zounose/status/2107431136683237377/photo/1",
+              "media_key": "3_2107430928645775360",
+              "start": 27,
+              "url": "https://t.co/vsZIyHQRP8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107431136683237377",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2107430928645775360"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 123,
+          "impression_count": 11607,
+          "like_count": 1455,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 195
+        },
+        "reply_settings": "everyone",
+        "text": "新刊の表紙の魔理沙、実はしっかり全身描いているのだ。 https://t.co/vsZIyHQRP8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n亲人@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 38,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 110,
+                "start": 98,
+                "username": "PoisonN8964"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2107669950408356184",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1609,
+          "following_count": 782,
+          "like_count": 4889,
+          "listed_count": 1,
+          "media_count": 238,
+          "tweet_count": 2483
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-09-20T16:38:59.000Z",
+        "description": "キャラもモンスターも背景も描きます。https://t.co/oLra9Ez3Ox \nイラスト技法書も多数手がけています。https://t.co/hxwDjlqAP1\nサークル「薬味さらい」で同人活動中。\nお仕事のご依頼は下記にお願いします。\nzounose@gmail.com\n※当アカウントの投稿物の無断使用を禁じます。",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "pixiv.me/zounose",
+                "end": 41,
+                "expanded_url": "http://pixiv.me/zounose",
+                "start": 18,
+                "url": "https://t.co/oLra9Ez3Ox"
+              },
+              {
+                "display_url": "goo.gl/eGXL4e",
+                "end": 84,
+                "expanded_url": "http://goo.gl/eGXL4e",
+                "start": 61,
+                "url": "https://t.co/hxwDjlqAP1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "zounose.jugem.jp",
+                "end": 23,
+                "expanded_url": "http://zounose.jugem.jp/",
+                "start": 0,
+                "url": "https://t.co/pOfLhxjwFl"
+              }
+            ]
+          }
+        },
+        "id": "376865848",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107431136683237377",
+        "name": "ゾウノセ@秋例(う29ab)/紅楼夢(B-01ab)",
+        "pinned_tweet_id": "2103435147962183792",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/376865848/1462345265",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/378800000225320313/987482b3fe6861b63a7f4aaaf703cf50_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 54767,
+          "following_count": 905,
+          "like_count": 7401,
+          "listed_count": 684,
+          "media_count": 1759,
+          "tweet_count": 44859
+        },
+        "url": "https://t.co/pOfLhxjwFl",
+        "username": "zounose",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,345 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2106333688732745728",
+        "3_2106333688732729344"
+      ],
+      "media_source_tweet_id": [
+        "2106333701026238908",
+        "2106333701026238908"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2106349974061785225",
+    "created_at": "2026-10-03T11:45:42.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-03T12:45:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106349974061785225"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1513115097765650432",
+          "start": 3,
+          "username": "Cult_of_yuri"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/sl9ZULKHrP",
+          "end": 41,
+          "expanded_url": "https://x.com/Cult_of_yuri/status/2106333701026238908/photo/1",
+          "media_key": "3_2106333688732745728",
+          "start": 18,
+          "url": "https://t.co/sl9ZULKHrP"
+        },
+        {
+          "display_url": "pic.x.com/sl9ZULKHrP",
+          "end": 41,
+          "expanded_url": "https://x.com/Cult_of_yuri/status/2106333701026238908/photo/1",
+          "media_key": "3_2106333688732729344",
+          "start": 18,
+          "url": "https://t.co/sl9ZULKHrP"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106349974061785225",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2106333688732745728"
+      },
+      {
+        "media_key": "3_2106333688732729344"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 656
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106333701026238908",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Cult_of_yuri: https://t.co/sl9ZULKHrP"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1150,
+        "media_key": "3_2106333688732745728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTszVH9agAAn9R8.jpg",
+        "width": 1661
+      },
+      {
+        "height": 1016,
+        "media_key": "3_2106333688732729344",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTszVH9aQAAD8px.jpg",
+        "width": 1897
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106333688732745728",
+            "3_2106333688732729344"
+          ],
+          "media_source_tweet_id": [
+            "2106333701026238908",
+            "2106333701026238908"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2106349974061785225",
+        "created_at": "2026-10-03T11:45:42.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T12:45:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106349974061785225"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1513115097765650432",
+              "start": 3,
+              "username": "Cult_of_yuri"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/sl9ZULKHrP",
+              "end": 41,
+              "expanded_url": "https://x.com/Cult_of_yuri/status/2106333701026238908/photo/1",
+              "media_key": "3_2106333688732745728",
+              "start": 18,
+              "url": "https://t.co/sl9ZULKHrP"
+            },
+            {
+              "display_url": "pic.x.com/sl9ZULKHrP",
+              "end": 41,
+              "expanded_url": "https://x.com/Cult_of_yuri/status/2106333701026238908/photo/1",
+              "media_key": "3_2106333688732729344",
+              "start": 18,
+              "url": "https://t.co/sl9ZULKHrP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106349974061785225",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2106333688732745728"
+          },
+          {
+            "media_key": "3_2106333688732729344"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 656
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106333701026238908",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Cult_of_yuri: https://t.co/sl9ZULKHrP"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106333688732745728",
+            "3_2106333688732729344"
+          ]
+        },
+        "author_id": "1513115097765650432",
+        "conversation_id": "2106333701026238908",
+        "created_at": "2026-10-03T10:41:02.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T11:41:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106333701026238908"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/sl9ZULKHrP",
+              "end": 23,
+              "expanded_url": "https://x.com/Cult_of_yuri/status/2106333701026238908/photo/1",
+              "media_key": "3_2106333688732745728",
+              "start": 0,
+              "url": "https://t.co/sl9ZULKHrP"
+            },
+            {
+              "display_url": "pic.x.com/sl9ZULKHrP",
+              "end": 23,
+              "expanded_url": "https://x.com/Cult_of_yuri/status/2106333701026238908/photo/1",
+              "media_key": "3_2106333688732729344",
+              "start": 0,
+              "url": "https://t.co/sl9ZULKHrP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106333701026238908",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2106333688732745728"
+          },
+          {
+            "media_key": "3_2106333688732729344"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1451,
+          "impression_count": 49772,
+          "like_count": 6501,
+          "quote_count": 18,
+          "reply_count": 6,
+          "retweet_count": 656
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/sl9ZULKHrP"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 38,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 110,
+                "start": 100,
+                "username": "adCa00414"
+              },
+              {
+                "end": 125,
+                "start": 115,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2106349974061785225",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1541,
+          "following_count": 749,
+          "like_count": 4667,
+          "listed_count": 1,
+          "media_count": 227,
+          "tweet_count": 2306
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-10T11:22:20.000Z",
+        "description": "mdhm gay vl ||🔕|| ♡HomuMadoHomu, OzenLyza♡ || 🚫genAI || Repost with credit🙏",
+        "id": "1513115097765650432",
+        "is_identity_verified": false,
+        "location": "🎀⏳🔄🆗||🎀⏳🐟🔄❌",
+        "most_recent_tweet_id": "2106337749313933598",
+        "name": "Avanes_D",
+        "pinned_tweet_id": "1987031292685513033",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1513115097765650432/1740639229",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072219420567777280/MkBq3NKf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 21274,
+          "following_count": 910,
+          "like_count": 147344,
+          "listed_count": 56,
+          "media_count": 4171,
+          "tweet_count": 48343
+        },
+        "url": "",
+        "username": "Cult_of_yuri",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,337 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2105966472547987456"
+      ],
+      "media_source_tweet_id": [
+        "2105967241586237770"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2106001933358317791",
+    "created_at": "2026-10-02T12:42:43.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-02T13:42:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106001933358317791"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2569053924",
+          "start": 3,
+          "username": "tauminust"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/fNHzyhevSz",
+          "end": 44,
+          "expanded_url": "https://x.com/tauminust/status/2105967241586237770/photo/1",
+          "media_key": "3_2105966472547987456",
+          "start": 21,
+          "url": "https://t.co/fNHzyhevSz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106001933358317791",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2105966472547987456"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 212
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105967241586237770",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @tauminust: 紫バニー🐰 https://t.co/fNHzyhevSz"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2000,
+        "media_key": "3_2105966472547987456",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTnlWVEa8AAt9zM.jpg",
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105966472547987456"
+          ],
+          "media_source_tweet_id": [
+            "2105967241586237770"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2106001933358317791",
+        "created_at": "2026-10-02T12:42:43.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T13:42:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106001933358317791"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2569053924",
+              "start": 3,
+              "username": "tauminust"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/fNHzyhevSz",
+              "end": 44,
+              "expanded_url": "https://x.com/tauminust/status/2105967241586237770/photo/1",
+              "media_key": "3_2105966472547987456",
+              "start": 21,
+              "url": "https://t.co/fNHzyhevSz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106001933358317791",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2105966472547987456"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 212
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105967241586237770",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @tauminust: 紫バニー🐰 https://t.co/fNHzyhevSz"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105966472547987456"
+          ]
+        },
+        "author_id": "2569053924",
+        "conversation_id": "2105967241586237770",
+        "created_at": "2026-10-02T10:24:52.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T11:24:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105967241586237770"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/fNHzyhevSz",
+              "end": 29,
+              "expanded_url": "https://x.com/tauminust/status/2105967241586237770/photo/1",
+              "media_key": "3_2105966472547987456",
+              "start": 6,
+              "url": "https://t.co/fNHzyhevSz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105967241586237770",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2105966472547987456"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 261,
+          "impression_count": 10769,
+          "like_count": 1385,
+          "quote_count": 3,
+          "reply_count": 5,
+          "retweet_count": 212
+        },
+        "reply_settings": "everyone",
+        "text": "紫バニー🐰 https://t.co/fNHzyhevSz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 38,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 110,
+                "start": 100,
+                "username": "adCa00414"
+              },
+              {
+                "end": 125,
+                "start": 115,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2106001933358317791",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1527,
+          "following_count": 741,
+          "like_count": 4552,
+          "listed_count": 1,
+          "media_count": 222,
+          "tweet_count": 2244
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-06-15T13:56:19.000Z",
+        "description": "絵を描いたり動画を作っています。\nYoutube : https://t.co/sDpYv0yqNA\nColoso講座 : https://t.co/CbyuTBpHmn\nColoso(Eng) : https://t.co/m8KXYjzOlr\n한국어, 日本語, English",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@0minusT",
+                "end": 50,
+                "expanded_url": "http://youtube.com/@0minusT",
+                "start": 27,
+                "url": "https://t.co/sDpYv0yqNA"
+              },
+              {
+                "display_url": "bit.ly/minusTXColosoJP",
+                "end": 85,
+                "expanded_url": "https://bit.ly/minusTXColosoJP",
+                "start": 62,
+                "url": "https://t.co/CbyuTBpHmn"
+              },
+              {
+                "display_url": "bit.ly/ColosoxminustT4",
+                "end": 123,
+                "expanded_url": "https://bit.ly/ColosoxminustT4",
+                "start": 100,
+                "url": "https://t.co/m8KXYjzOlr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/15772166",
+                "end": 23,
+                "expanded_url": "http://pixiv.net/users/15772166",
+                "start": 0,
+                "url": "https://t.co/iq9biyICz8"
+              }
+            ]
+          }
+        },
+        "id": "2569053924",
+        "is_identity_verified": false,
+        "location": "Earth",
+        "most_recent_tweet_id": "2105967241586237770",
+        "name": "minusT",
+        "pinned_tweet_id": "1789944024926716128",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2569053924/1777166114",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1243091652085870593/Ni6z56Kd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 73170,
+          "following_count": 294,
+          "like_count": 9756,
+          "listed_count": 592,
+          "media_count": 751,
+          "tweet_count": 19203
+        },
+        "url": "https://t.co/iq9biyICz8",
+        "username": "tauminust",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

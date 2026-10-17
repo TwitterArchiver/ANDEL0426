@@ -1,0 +1,312 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2105613724736425984"
+      ],
+      "media_source_tweet_id": [
+        "2105613731241877648"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2105905948179243247",
+    "created_at": "2026-10-02T06:21:18.000Z",
+    "display_text_range": [
+      0,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-02T07:21:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2105905948179243247"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "883853634152275968",
+          "start": 3,
+          "username": "ZRe00"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/WXFdcoLXEl",
+          "end": 36,
+          "expanded_url": "https://x.com/ZRe00/status/2105613731241877648/photo/1",
+          "media_key": "3_2105613724736425984",
+          "start": 13,
+          "url": "https://t.co/WXFdcoLXEl"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105905948179243247",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2105613724736425984"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2325
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105613731241877648",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ZRe00: 👀 https://t.co/WXFdcoLXEl"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2105613724736425984",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTikhtEaEAA0VZl.jpg",
+        "width": 1820
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105613724736425984"
+          ],
+          "media_source_tweet_id": [
+            "2105613731241877648"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2105905948179243247",
+        "created_at": "2026-10-02T06:21:18.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T07:21:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105905948179243247"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "883853634152275968",
+              "start": 3,
+              "username": "ZRe00"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/WXFdcoLXEl",
+              "end": 36,
+              "expanded_url": "https://x.com/ZRe00/status/2105613731241877648/photo/1",
+              "media_key": "3_2105613724736425984",
+              "start": 13,
+              "url": "https://t.co/WXFdcoLXEl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105905948179243247",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2105613724736425984"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2325
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105613731241877648",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ZRe00: 👀 https://t.co/WXFdcoLXEl"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105613724736425984"
+          ]
+        },
+        "author_id": "883853634152275968",
+        "conversation_id": "2105613731241877648",
+        "created_at": "2026-10-01T11:00:08.000Z",
+        "display_text_range": [
+          0,
+          1
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T12:00:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105613731241877648"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/WXFdcoLXEl",
+              "end": 25,
+              "expanded_url": "https://x.com/ZRe00/status/2105613731241877648/photo/1",
+              "media_key": "3_2105613724736425984",
+              "start": 2,
+              "url": "https://t.co/WXFdcoLXEl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105613731241877648",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2105613724736425984"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2304,
+          "impression_count": 246711,
+          "like_count": 34308,
+          "quote_count": 13,
+          "reply_count": 7,
+          "retweet_count": 2325
+        },
+        "reply_settings": "everyone",
+        "text": "👀 https://t.co/WXFdcoLXEl"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 38,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 110,
+                "start": 100,
+                "username": "adCa00414"
+              },
+              {
+                "end": 125,
+                "start": 115,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2105905948179243247",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1521,
+          "following_count": 740,
+          "like_count": 4486,
+          "listed_count": 1,
+          "media_count": 214,
+          "tweet_count": 2200
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-07-09T01:01:42.000Z",
+        "description": "oreoreo＠gmail.com \n｜イラスト｜漫画\n｜色んな絵を描く｜毎日投稿中",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/83905d4f-6098-…",
+                "end": 23,
+                "expanded_url": "https://lit.link/83905d4f-6098-4697-bbf7-61ec109f02ca",
+                "start": 0,
+                "url": "https://t.co/GyxU0fN5x3"
+              }
+            ]
+          }
+        },
+        "id": "883853634152275968",
+        "is_identity_verified": false,
+        "location": "AI学習・転載・編集　×",
+        "most_recent_tweet_id": "2105614141725790534",
+        "name": "zero/ぜろ",
+        "pinned_tweet_id": "2091120079161471019",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/883853634152275968/1787208836",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1503817312826134528/bK-ntgvO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 84246,
+          "following_count": 322,
+          "like_count": 9307,
+          "listed_count": 652,
+          "media_count": 117,
+          "tweet_count": 259
+        },
+        "url": "https://t.co/GyxU0fN5x3",
+        "username": "ZRe00",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,395 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2105237509890514944"
+      ],
+      "media_source_tweet_id": [
+        "2105237515653574765"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2105512187217502650",
+    "created_at": "2026-10-01T04:16:38.000Z",
+    "display_text_range": [
+      0,
+      130
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-01T05:16:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2105512187217502650"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 94,
+          "start": 85,
+          "tag": "エンコス2026"
+        },
+        {
+          "end": 106,
+          "start": 95,
+          "tag": "ENCOSJAPAN"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1976072932163190787",
+          "start": 3,
+          "username": "Nor_0618"
+        },
+        {
+          "end": 83,
+          "id": "3147966739",
+          "start": 73,
+          "username": "soran8448"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/sN0dNh8TQB",
+          "end": 130,
+          "expanded_url": "https://x.com/Nor_0618/status/2105237515653574765/photo/1",
+          "media_key": "3_2105237509890514944",
+          "start": 107,
+          "url": "https://t.co/sN0dNh8TQB"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105512187217502650",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2105237509890514944"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 15
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105237515653574765",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Nor_0618: cos\n\n東方Project        レミリア&amp;咲夜\n\n—— 運命なんて、とっくに決まっているわ\n\n📸:@soran8448 \n#エンコス2026\n#ENCOSJAPAN https://t.co/sN0dNh8TQB"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2105237509890514944",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTdOXHjaIAAwhzi.jpg",
+        "width": 1334
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105237509890514944"
+          ],
+          "media_source_tweet_id": [
+            "2105237515653574765"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2105512187217502650",
+        "created_at": "2026-10-01T04:16:38.000Z",
+        "display_text_range": [
+          0,
+          130
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T05:16:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105512187217502650"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 94,
+              "start": 85,
+              "tag": "エンコス2026"
+            },
+            {
+              "end": 106,
+              "start": 95,
+              "tag": "ENCOSJAPAN"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1976072932163190787",
+              "start": 3,
+              "username": "Nor_0618"
+            },
+            {
+              "end": 83,
+              "id": "3147966739",
+              "start": 73,
+              "username": "soran8448"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/sN0dNh8TQB",
+              "end": 130,
+              "expanded_url": "https://x.com/Nor_0618/status/2105237515653574765/photo/1",
+              "media_key": "3_2105237509890514944",
+              "start": 107,
+              "url": "https://t.co/sN0dNh8TQB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105512187217502650",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2105237509890514944"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 15
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105237515653574765",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Nor_0618: cos\n\n東方Project        レミリア&amp;咲夜\n\n—— 運命なんて、とっくに決まっているわ\n\n📸:@soran8448 \n#エンコス2026\n#ENCOSJAPAN https://t.co/sN0dNh8TQB"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105237509890514944"
+          ]
+        },
+        "author_id": "1976072932163190787",
+        "conversation_id": "2105237515653574765",
+        "created_at": "2026-09-30T10:05:11.000Z",
+        "display_text_range": [
+          0,
+          92
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-30T11:05:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105237515653574765"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 80,
+              "start": 71,
+              "tag": "エンコス2026"
+            },
+            {
+              "end": 92,
+              "start": 81,
+              "tag": "ENCOSJAPAN"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 69,
+              "id": "3147966739",
+              "start": 59,
+              "username": "soran8448"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/sN0dNh8TQB",
+              "end": 116,
+              "expanded_url": "https://x.com/Nor_0618/status/2105237515653574765/photo/1",
+              "media_key": "3_2105237509890514944",
+              "start": 93,
+              "url": "https://t.co/sN0dNh8TQB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105237515653574765",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2105237509890514944"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 13,
+          "impression_count": 1567,
+          "like_count": 184,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 15
+        },
+        "reply_settings": "everyone",
+        "text": "cos\n\n東方Project        レミリア&amp;咲夜\n\n—— 運命なんて、とっくに決まっているわ\n\n📸:@soran8448 \n#エンコス2026\n#ENCOSJAPAN https://t.co/sN0dNh8TQB"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜无性别认同｜ftx？？？\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 55,
+                "start": 41,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 113,
+                "start": 103,
+                "username": "adCa00414"
+              },
+              {
+                "end": 128,
+                "start": 118,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2105512187217502650",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102977624972853248/F1ibTcqF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1499,
+          "following_count": 714,
+          "like_count": 4268,
+          "listed_count": 1,
+          "media_count": 202,
+          "tweet_count": 2091
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-08T23:51:28.000Z",
+        "description": "富山の重加工レイヤー\n日常垢▶︎@Norsub_02\n相方兼俺の作品▶︎@pompurin_cos",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 26,
+                "start": 16,
+                "username": "Norsub_02"
+              },
+              {
+                "end": 49,
+                "start": 36,
+                "username": "pompurin_cos"
+              }
+            ]
+          }
+        },
+        "id": "1976072932163190787",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2105328654570164228",
+        "name": "noR",
+        "pinned_tweet_id": "2099517643028148643",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1976072932163190787/1785159118",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104168341585993728/xl_w59hO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 695,
+          "following_count": 431,
+          "like_count": 12927,
+          "listed_count": 14,
+          "media_count": 270,
+          "tweet_count": 3889
+        },
+        "url": "",
+        "username": "Nor_0618",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-04-10T12:10:07.000Z",
+        "description": "体の不調には気をつけろ…。気をつけるんだ…。 福井県鯖江市の西山公園のレッサーパンダは可愛いぞ！無料で見れるぞ！  （アイコンとヘッダー）",
+        "id": "3147966739",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2105494179627626793",
+        "name": "ソラン",
+        "pinned_tweet_id": "2047631794380718425",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3147966739/1588764994",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101864263556227072/Hdakf7xw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2230,
+          "following_count": 663,
+          "like_count": 4936,
+          "listed_count": 28,
+          "media_count": 4538,
+          "tweet_count": 35313
+        },
+        "url": "",
+        "username": "soran8448",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

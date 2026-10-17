@@ -1,0 +1,340 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2106297933432029184"
+      ],
+      "media_source_tweet_id": [
+        "2106481917260447769"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2106760739012886571",
+    "created_at": "2026-10-04T14:57:56.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-04T15:57:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106760739012886571"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2022221096863645697",
+          "start": 3,
+          "username": "Real_Ravenx_"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/XTCne7EKCa",
+          "end": 41,
+          "expanded_url": "https://x.com/Real_Ravenx_/status/2106481917260447769/photo/1",
+          "media_key": "3_2106297933432029184",
+          "start": 18,
+          "url": "https://t.co/XTCne7EKCa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106760739012886571",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2106297933432029184"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 891
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106481917260447769",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Real_Ravenx_: https://t.co/XTCne7EKCa"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1115,
+        "media_key": "3_2106297933432029184",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTsSz5FbAAA9lnC.jpg",
+        "width": 736
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106297933432029184"
+          ],
+          "media_source_tweet_id": [
+            "2106481917260447769"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2106760739012886571",
+        "created_at": "2026-10-04T14:57:56.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T15:57:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106760739012886571"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2022221096863645697",
+              "start": 3,
+              "username": "Real_Ravenx_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/XTCne7EKCa",
+              "end": 41,
+              "expanded_url": "https://x.com/Real_Ravenx_/status/2106481917260447769/photo/1",
+              "media_key": "3_2106297933432029184",
+              "start": 18,
+              "url": "https://t.co/XTCne7EKCa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106760739012886571",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2106297933432029184"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 891
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106481917260447769",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Real_Ravenx_: https://t.co/XTCne7EKCa"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106297933432029184"
+          ]
+        },
+        "author_id": "2022221096863645697",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2106481917260447769",
+        "created_at": "2026-10-03T20:30:00.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T21:30:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106481917260447769"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/XTCne7EKCa",
+              "end": 23,
+              "expanded_url": "https://x.com/Real_Ravenx_/status/2106481917260447769/photo/1",
+              "media_key": "3_2106297933432029184",
+              "start": 0,
+              "url": "https://t.co/XTCne7EKCa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106481917260447769",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2106297933432029184"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1597,
+          "impression_count": 134637,
+          "like_count": 22038,
+          "quote_count": 1,
+          "reply_count": 6,
+          "retweet_count": 891
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/XTCne7EKCa"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 38,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 110,
+                "start": 100,
+                "username": "adCa00414"
+              },
+              {
+                "end": 125,
+                "start": 115,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2106760739012886571",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1546,
+          "following_count": 761,
+          "like_count": 4724,
+          "listed_count": 1,
+          "media_count": 230,
+          "tweet_count": 2339
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-13T08:07:47.000Z",
+        "description": "Posting",
+        "id": "2022221096863645697",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2106753710776865245",
+        "name": "Raven",
+        "pinned_tweet_id": "2087411257133375686",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2022221096863645697/1772530825",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028767429451739136/cSg8kJjx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 41904,
+          "following_count": 0,
+          "like_count": 2087,
+          "listed_count": 75,
+          "media_count": 467,
+          "tweet_count": 602
+        },
+        "url": "",
+        "username": "Real_Ravenx_",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

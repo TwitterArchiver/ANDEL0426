@@ -1,0 +1,254 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2103540111803863210",
+    "created_at": "2026-09-26T00:09:50.000Z",
+    "display_text_range": [
+      14,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-26T01:09:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2103638137776013651"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1999623043648491520",
+          "start": 0,
+          "username": "senyoku_saki"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2103638137776013651",
+    "in_reply_to_user_id": "1999623043648491520",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2103540111803863210",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@senyoku_saki 回避型吊起来打"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2103540111803863210",
+        "created_at": "2026-09-26T00:09:50.000Z",
+        "display_text_range": [
+          14,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-26T01:09:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2103638137776013651"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1999623043648491520",
+              "start": 0,
+              "username": "senyoku_saki"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103638137776013651",
+        "in_reply_to_user_id": "1999623043648491520",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2103540111803863210",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@senyoku_saki 回避型吊起来打"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1999623043648491520",
+        "conversation_id": "2103540111803863210",
+        "created_at": "2026-09-25T17:40:19.000Z",
+        "display_text_range": [
+          0,
+          84
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-25T18:40:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2103540111803863210"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2103540111803863210",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 2850,
+          "like_count": 62,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "妈的我以后谈恋爱绝对不会找回避型了。分手了都不给我一个真的确切的答复然后我就这样像个傻逼一样焦虑的哭了十多天等了十多天才大概确认自己真的被甩了，明明是你说我们不会分开的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜无性别烟鬼喵｜互fo\n日本語下手desu 好兄弟@yoruheartpath\n非眼熟私信只回口令\n🚪30 纯绿墙外不加v 非得加的话150\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 46,
+                "start": 32,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 92,
+                "start": 82,
+                "username": "adCa00414"
+              },
+              {
+                "end": 107,
+                "start": 97,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "海女美术大学",
+        "most_recent_tweet_id": "2103638137776013651",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102977624972853248/F1ibTcqF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1441,
+          "following_count": 606,
+          "like_count": 3612,
+          "listed_count": 1,
+          "media_count": 176,
+          "tweet_count": 1743
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-12T23:31:18.000Z",
+        "description": "等@Cynthiason56915回来的人\ninfp丨生理心理直男丨中文ok日本語ok丨舞萌丨明日方舟\n看眼缘回关，互取随意\n小号防炸@qymmx",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 1,
+                "username": "Cynthiason56915"
+              },
+              {
+                "end": 73,
+                "start": 67,
+                "username": "qymmx"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/usotsuki23381",
+                "end": 23,
+                "expanded_url": "https://ngl.link/usotsuki23381",
+                "start": 0,
+                "url": "https://t.co/YNlehPR8Iu"
+              }
+            ]
+          }
+        },
+        "id": "1999623043648491520",
+        "is_identity_verified": false,
+        "location": "広東、広州",
+        "most_recent_tweet_id": "2103540111803863210",
+        "name": "嘘月",
+        "pinned_tweet_id": "2077620189320138991",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1999623043648491520/1783935984",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091750194803265536/asE-toUW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 114,
+          "following_count": 195,
+          "like_count": 3119,
+          "listed_count": 0,
+          "media_count": 141,
+          "tweet_count": 1423
+        },
+        "url": "https://t.co/YNlehPR8Iu",
+        "username": "senyoku_saki",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

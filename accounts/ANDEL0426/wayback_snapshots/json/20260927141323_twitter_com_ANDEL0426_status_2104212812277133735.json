@@ -1,0 +1,491 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2104026974381584384"
+      ],
+      "media_source_tweet_id": [
+        "2104026981922971815"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      }
+    ],
+    "conversation_id": "2104212812277133735",
+    "created_at": "2026-09-27T14:13:23.000Z",
+    "display_text_range": [
+      0,
+      117
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-27T15:13:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2104212812277133735"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 81,
+          "start": 72,
+          "tag": "エンコス2026"
+        },
+        {
+          "end": 93,
+          "start": 82,
+          "tag": "ENCOSJAPAN"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2093313577784639488",
+          "start": 3,
+          "username": "pompurin_cos"
+        },
+        {
+          "end": 69,
+          "id": "2070765260861276160",
+          "start": 54,
+          "username": "y___t12_10_key"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/VO8d7hfNgL",
+          "end": 117,
+          "expanded_url": "https://x.com/pompurin_cos/status/2104026981922971815/photo/1",
+          "media_key": "3_2104026974381584384",
+          "start": 94,
+          "url": "https://t.co/VO8d7hfNgL"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2104212812277133735",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2104026974381584384"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 28
+    },
+    "referenced_tweets": [
+      {
+        "id": "2104026981922971815",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @pompurin_cos: Cosplay / 東方Project \n十六夜咲夜\n\n📸:けいちょさん＠y___t12_10_key \n\n#エンコス2026 #ENCOSJAPAN https://t.co/VO8d7hfNgL"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2104026974381584384",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTMBYrXasAAVxln.jpg",
+        "width": 2794
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2104026974381584384"
+          ],
+          "media_source_tweet_id": [
+            "2104026981922971815"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2104212812277133735",
+        "created_at": "2026-09-27T14:13:23.000Z",
+        "display_text_range": [
+          0,
+          117
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-27T15:13:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2104212812277133735"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 81,
+              "start": 72,
+              "tag": "エンコス2026"
+            },
+            {
+              "end": 93,
+              "start": 82,
+              "tag": "ENCOSJAPAN"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2093313577784639488",
+              "start": 3,
+              "username": "pompurin_cos"
+            },
+            {
+              "end": 69,
+              "id": "2070765260861276160",
+              "start": 54,
+              "username": "y___t12_10_key"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/VO8d7hfNgL",
+              "end": 117,
+              "expanded_url": "https://x.com/pompurin_cos/status/2104026981922971815/photo/1",
+              "media_key": "3_2104026974381584384",
+              "start": 94,
+              "url": "https://t.co/VO8d7hfNgL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104212812277133735",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2104026974381584384"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 28
+        },
+        "referenced_tweets": [
+          {
+            "id": "2104026981922971815",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @pompurin_cos: Cosplay / 東方Project \n十六夜咲夜\n\n📸:けいちょさん＠y___t12_10_key \n\n#エンコス2026 #ENCOSJAPAN https://t.co/VO8d7hfNgL"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2104026974381584384"
+          ]
+        },
+        "author_id": "2093313577784639488",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2104026981922971815",
+        "created_at": "2026-09-27T01:54:58.000Z",
+        "display_text_range": [
+          0,
+          75
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-27T02:54:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2104026981922971815"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 63,
+              "start": 54,
+              "tag": "エンコス2026"
+            },
+            {
+              "end": 75,
+              "start": 64,
+              "tag": "ENCOSJAPAN"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 51,
+              "id": "2070765260861276160",
+              "start": 36,
+              "username": "y___t12_10_key"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/VO8d7hfNgL",
+              "end": 99,
+              "expanded_url": "https://x.com/pompurin_cos/status/2104026981922971815/photo/1",
+              "media_key": "3_2104026974381584384",
+              "start": 76,
+              "url": "https://t.co/VO8d7hfNgL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104026981922971815",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2104026974381584384"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 16,
+          "impression_count": 2387,
+          "like_count": 210,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 28
+        },
+        "reply_settings": "everyone",
+        "text": "Cosplay / 東方Project \n十六夜咲夜\n\n📸:けいちょさん＠y___t12_10_key \n\n#エンコス2026 #ENCOSJAPAN https://t.co/VO8d7hfNgL"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜无性别烟鬼喵｜互fo\n日本語下手desu 好兄弟@yoruheartpath\n非眼熟私信只回口令\n🚪30 纯绿墙外不加v 非得加的话150\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 46,
+                "start": 32,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 92,
+                "start": 82,
+                "username": "adCa00414"
+              },
+              {
+                "end": 107,
+                "start": 97,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "海女美术大学",
+        "most_recent_tweet_id": "2104212812277133735",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102977624972853248/F1ibTcqF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1467,
+          "following_count": 617,
+          "like_count": 3808,
+          "listed_count": 1,
+          "media_count": 185,
+          "tweet_count": 1837
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-28T12:24:34.000Z",
+        "description": "東方好きなコスおぢ",
+        "id": "2093313577784639488",
+        "is_identity_verified": false,
+        "location": "マリハン幻想郷店",
+        "most_recent_tweet_id": "2104205761434054927",
+        "name": "のむぷりん@9/26エンコス",
+        "pinned_tweet_id": "2100480347909820652",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2093313577784639488/1789786641",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104077142816600064/2W2JdVOR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 136,
+          "following_count": 79,
+          "like_count": 394,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 41
+        },
+        "url": "",
+        "username": "pompurin_cos",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-27T07:08:12.000Z",
+        "description": "紫の120系マークX→通称ガラクタ/チーム二代目Free will dope style代表/地味っ子/隠キャ/コミュ障/二枚舌/メインがドレコンたまにゃあコスイベにひっそりと現れやす。とりまカメラマンではなくエセですww",
+        "id": "2070765260861276160",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2104210986660151760",
+        "name": "万年4位のけいちょ",
+        "pinned_tweet_id": "2094355041415278914",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2070765260861276160/1782544455",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102167748399001600/GE7dPepG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 245,
+          "following_count": 318,
+          "like_count": 2622,
+          "listed_count": 1,
+          "media_count": 525,
+          "tweet_count": 2250
+        },
+        "url": "",
+        "username": "y___t12_10_key",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

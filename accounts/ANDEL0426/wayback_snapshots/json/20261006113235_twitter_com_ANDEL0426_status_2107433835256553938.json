@@ -1,0 +1,466 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2107090141399625728"
+      ],
+      "media_source_tweet_id": [
+        "2107090424494174495"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1390782787301494785",
+          "name": "Touhou Project"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1390782787301494785",
+          "name": "Touhou Project"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1403427158953922560",
+          "name": "Shooting games"
+        }
+      }
+    ],
+    "conversation_id": "2107433835256553938",
+    "created_at": "2026-10-06T11:32:35.000Z",
+    "display_text_range": [
+      0,
+      61
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T12:32:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107433835256553938"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "3821540542",
+          "start": 3,
+          "username": "bdsqlsz"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/7aJXMcZsFG",
+          "end": 61,
+          "expanded_url": "https://x.com/bdsqlsz/status/2107090424494174495/video/1",
+          "media_key": "13_2107090141399625728",
+          "start": 38,
+          "url": "https://t.co/7aJXMcZsFG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107433835256553938",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2107090141399625728"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 772
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107090424494174495",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @bdsqlsz: Make TouHou Great Again! https://t.co/7aJXMcZsFG"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 143755,
+        "height": 1080,
+        "media_key": "13_2107090141399625728",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2107090141399625728/img/xzEzOTQ3Uxo1yX04.jpg",
+        "public_metrics": {
+          "view_count": 95497
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107090141399625728/vid/avc1/960x720/Pl_K7w7enOfBUGyX.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107090141399625728/vid/avc1/480x360/Yq1K3j5FYJvpiOGp.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107090141399625728/vid/avc1/360x270/L0Ln2BMZkypUlZuB.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2107090141399625728/pl/N5evbwOXbW5qmypW.m3u8"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107090141399625728/vid/avc1/1440x1080/4IqVGMEWqGwQGiqb.mp4"
+          }
+        ],
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2107090141399625728"
+          ],
+          "media_source_tweet_id": [
+            "2107090424494174495"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1390782787301494785",
+              "name": "Touhou Project"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1390782787301494785",
+              "name": "Touhou Project"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1403427158953922560",
+              "name": "Shooting games"
+            }
+          }
+        ],
+        "conversation_id": "2107433835256553938",
+        "created_at": "2026-10-06T11:32:35.000Z",
+        "display_text_range": [
+          0,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T12:32:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107433835256553938"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "3821540542",
+              "start": 3,
+              "username": "bdsqlsz"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/7aJXMcZsFG",
+              "end": 61,
+              "expanded_url": "https://x.com/bdsqlsz/status/2107090424494174495/video/1",
+              "media_key": "13_2107090141399625728",
+              "start": 38,
+              "url": "https://t.co/7aJXMcZsFG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107433835256553938",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2107090141399625728"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 772
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107090424494174495",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @bdsqlsz: Make TouHou Great Again! https://t.co/7aJXMcZsFG"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2107090141399625728"
+          ]
+        },
+        "author_id": "3821540542",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1390782787301494785",
+              "name": "Touhou Project"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1390782787301494785",
+              "name": "Touhou Project"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1403427158953922560",
+              "name": "Shooting games"
+            }
+          }
+        ],
+        "conversation_id": "2107090424494174495",
+        "created_at": "2026-10-05T12:47:59.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T13:47:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107090424494174495"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/7aJXMcZsFG",
+              "end": 48,
+              "expanded_url": "https://x.com/bdsqlsz/status/2107090424494174495/video/1",
+              "media_key": "13_2107090141399625728",
+              "start": 25,
+              "url": "https://t.co/7aJXMcZsFG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107090424494174495",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2107090141399625728"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1200,
+          "impression_count": 163424,
+          "like_count": 4808,
+          "quote_count": 57,
+          "reply_count": 50,
+          "retweet_count": 772
+        },
+        "reply_settings": "everyone",
+        "text": "Make TouHou Great Again! https://t.co/7aJXMcZsFG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n亲人@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 38,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 110,
+                "start": 98,
+                "username": "PoisonN8964"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2107433835256553938",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1576,
+          "following_count": 772,
+          "like_count": 4810,
+          "listed_count": 1,
+          "media_count": 237,
+          "tweet_count": 2445
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-09-30T05:47:29.000Z",
+        "description": "CPP:@pika_labs @SkyReels",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 4,
+                "username": "pika_labs"
+              },
+              {
+                "end": 24,
+                "start": 15,
+                "username": "SkyReels"
+              }
+            ]
+          }
+        },
+        "id": "3821540542",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2107373145321767120",
+        "name": "青龍聖者",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3821540542/1613053321",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/649098801119121408/5WTuzsXc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 16980,
+          "following_count": 954,
+          "like_count": 15506,
+          "listed_count": 256,
+          "media_count": 2152,
+          "tweet_count": 10237
+        },
+        "url": "",
+        "username": "bdsqlsz",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

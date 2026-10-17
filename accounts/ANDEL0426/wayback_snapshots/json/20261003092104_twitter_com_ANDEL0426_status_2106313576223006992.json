@@ -1,0 +1,330 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2106010508885401600"
+      ],
+      "media_source_tweet_id": [
+        "2106010516028285363"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2106313576223006992",
+    "created_at": "2026-10-03T09:21:04.000Z",
+    "display_text_range": [
+      0,
+      63
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-03T10:21:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106313576223006992"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "604186004",
+          "start": 3,
+          "username": "majamari17"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ZywMX898vr",
+          "end": 63,
+          "expanded_url": "https://x.com/majamari17/status/2106010516028285363/photo/1",
+          "media_key": "3_2106010508885401600",
+          "start": 40,
+          "url": "https://t.co/ZywMX898vr"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106313576223006992",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2106010508885401600"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 76
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106010516028285363",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @majamari17: 今回のポスターはラミネート加工ﾂﾔﾂﾔ❤️🖤✨ https://t.co/ZywMX898vr"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2106010508885401600",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HToNZlNaoAA4bO_.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106010508885401600"
+          ],
+          "media_source_tweet_id": [
+            "2106010516028285363"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2106313576223006992",
+        "created_at": "2026-10-03T09:21:04.000Z",
+        "display_text_range": [
+          0,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T10:21:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106313576223006992"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "604186004",
+              "start": 3,
+              "username": "majamari17"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ZywMX898vr",
+              "end": 63,
+              "expanded_url": "https://x.com/majamari17/status/2106010516028285363/photo/1",
+              "media_key": "3_2106010508885401600",
+              "start": 40,
+              "url": "https://t.co/ZywMX898vr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106313576223006992",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2106010508885401600"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 76
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106010516028285363",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @majamari17: 今回のポスターはラミネート加工ﾂﾔﾂﾔ❤️🖤✨ https://t.co/ZywMX898vr"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106010508885401600"
+          ]
+        },
+        "author_id": "604186004",
+        "conversation_id": "2106010516028285363",
+        "created_at": "2026-10-02T13:16:49.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T14:16:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106010516028285363"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ZywMX898vr",
+              "end": 47,
+              "expanded_url": "https://x.com/majamari17/status/2106010516028285363/photo/1",
+              "media_key": "3_2106010508885401600",
+              "start": 24,
+              "url": "https://t.co/ZywMX898vr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106010516028285363",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2106010508885401600"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 50,
+          "impression_count": 11055,
+          "like_count": 1011,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 76
+        },
+        "reply_settings": "everyone",
+        "text": "今回のポスターはラミネート加工ﾂﾔﾂﾔ❤️🖤✨ https://t.co/ZywMX898vr"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 38,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 110,
+                "start": 100,
+                "username": "adCa00414"
+              },
+              {
+                "end": 125,
+                "start": 115,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2106313576223006992",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1541,
+          "following_count": 749,
+          "like_count": 4649,
+          "listed_count": 1,
+          "media_count": 226,
+          "tweet_count": 2299
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-06-10T04:26:50.000Z",
+        "description": "まじゃまり。女の子中心に描きます。◆skeb；https://t.co/PGrUMI8sj7 ◇VISIONS 2024 掲載 skeb停止中 ご依頼はメール(popocha096⭐︎https://t.co/kYM2CCIveM)まで",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "skeb.jp/@majamari17",
+                "end": 46,
+                "expanded_url": "https://skeb.jp/@majamari17",
+                "start": 23,
+                "url": "https://t.co/PGrUMI8sj7"
+              },
+              {
+                "display_url": "gmail.com",
+                "end": 115,
+                "expanded_url": "http://gmail.com",
+                "start": 92,
+                "url": "https://t.co/kYM2CCIveM"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "touch.pixiv.net/member.php?id=…",
+                "end": 23,
+                "expanded_url": "https://touch.pixiv.net/member.php?id=3447787",
+                "start": 0,
+                "url": "https://t.co/XVS9lYbkZH"
+              }
+            ]
+          }
+        },
+        "id": "604186004",
+        "is_identity_verified": false,
+        "location": "絵の無断使用禁止",
+        "most_recent_tweet_id": "2106303302153667011",
+        "name": "majamari🦋秋例お07ab",
+        "pinned_tweet_id": "2102659640597389732",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/604186004/1732633892",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092989968495108097/couZvX_U_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 138635,
+          "following_count": 898,
+          "like_count": 20391,
+          "listed_count": 1261,
+          "media_count": 826,
+          "tweet_count": 21601
+        },
+        "url": "https://t.co/XVS9lYbkZH",
+        "username": "majamari17",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

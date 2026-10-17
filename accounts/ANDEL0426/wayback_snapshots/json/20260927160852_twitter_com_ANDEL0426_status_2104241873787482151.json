@@ -1,0 +1,312 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2103793662203510784"
+      ],
+      "media_source_tweet_id": [
+        "2103793671011516918"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2104241873787482151",
+    "created_at": "2026-09-27T16:08:52.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-27T17:08:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2104241873787482151"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1607385073015492608",
+          "start": 3,
+          "username": "Aputto_9"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/1dLznVxpX1",
+          "end": 41,
+          "expanded_url": "https://x.com/Aputto_9/status/2103793671011516918/photo/1",
+          "media_key": "3_2103793662203510784",
+          "start": 18,
+          "url": "https://t.co/1dLznVxpX1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2104241873787482151",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2103793662203510784"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 338
+    },
+    "referenced_tweets": [
+      {
+        "id": "2103793671011516918",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Aputto_9: 💎💎💎 https://t.co/1dLznVxpX1"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1637,
+        "media_key": "3_2103793662203510784",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTItMHxbwAAiXsk.jpg",
+        "width": 1215
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2103793662203510784"
+          ],
+          "media_source_tweet_id": [
+            "2103793671011516918"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2104241873787482151",
+        "created_at": "2026-09-27T16:08:52.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-27T17:08:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2104241873787482151"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1607385073015492608",
+              "start": 3,
+              "username": "Aputto_9"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/1dLznVxpX1",
+              "end": 41,
+              "expanded_url": "https://x.com/Aputto_9/status/2103793671011516918/photo/1",
+              "media_key": "3_2103793662203510784",
+              "start": 18,
+              "url": "https://t.co/1dLznVxpX1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104241873787482151",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2103793662203510784"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 338
+        },
+        "referenced_tweets": [
+          {
+            "id": "2103793671011516918",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Aputto_9: 💎💎💎 https://t.co/1dLznVxpX1"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2103793662203510784"
+          ]
+        },
+        "author_id": "1607385073015492608",
+        "conversation_id": "2103793671011516918",
+        "created_at": "2026-09-26T10:27:52.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-26T11:27:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2103793671011516918"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/1dLznVxpX1",
+              "end": 27,
+              "expanded_url": "https://x.com/Aputto_9/status/2103793671011516918/photo/1",
+              "media_key": "3_2103793662203510784",
+              "start": 4,
+              "url": "https://t.co/1dLznVxpX1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103793671011516918",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2103793662203510784"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 244,
+          "impression_count": 25584,
+          "like_count": 3934,
+          "quote_count": 2,
+          "reply_count": 5,
+          "retweet_count": 338
+        },
+        "reply_settings": "everyone",
+        "text": "💎💎💎 https://t.co/1dLznVxpX1"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜无性别烟鬼喵｜互fo\n日本語下手desu 好兄弟@yoruheartpath\n非眼熟私信只回口令\n🚪30 纯绿墙外不加v 非得加的话150\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 46,
+                "start": 32,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 92,
+                "start": 82,
+                "username": "adCa00414"
+              },
+              {
+                "end": 107,
+                "start": 97,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "海女美术大学",
+        "most_recent_tweet_id": "2104241873787482151",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102977624972853248/F1ibTcqF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1469,
+          "following_count": 633,
+          "like_count": 3850,
+          "listed_count": 1,
+          "media_count": 187,
+          "tweet_count": 1862
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-12-26T14:37:27.000Z",
+        "description": "✉️apu2.070201@gmail.com",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/aputto9",
+                "end": 23,
+                "expanded_url": "https://lit.link/aputto9",
+                "start": 0,
+                "url": "https://t.co/PMwbggWt4G"
+              }
+            ]
+          }
+        },
+        "id": "1607385073015492608",
+        "is_identity_verified": false,
+        "location": "依頼前必読▶︎",
+        "most_recent_tweet_id": "2104202922632609987",
+        "name": "Apu︎",
+        "pinned_tweet_id": "2100873830126510442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1607385073015492608/1729949511",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2020787792343875584/8Rr8tLH5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 44420,
+          "following_count": 360,
+          "like_count": 64347,
+          "listed_count": 221,
+          "media_count": 1155,
+          "tweet_count": 9795
+        },
+        "url": "https://t.co/PMwbggWt4G",
+        "username": "Aputto_9",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

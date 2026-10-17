@@ -1,0 +1,329 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2103818909942247424"
+      ],
+      "media_source_tweet_id": [
+        "2103818917978529951"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2103992055924142355",
+    "created_at": "2026-09-26T23:36:11.000Z",
+    "display_text_range": [
+      0,
+      45
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-27T00:36:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2103992055924142355"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1763790130110967808",
+          "start": 3,
+          "username": "amatukimahoro"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/H3d16rfwPs",
+          "end": 45,
+          "expanded_url": "https://x.com/amatukimahoro/status/2103818917978529951/photo/1",
+          "media_key": "3_2103818909942247424",
+          "start": 22,
+          "url": "https://t.co/H3d16rfwPs"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2103992055924142355",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2103818909942247424"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 233
+    },
+    "referenced_tweets": [
+      {
+        "id": "2103818917978529951",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @amatukimahoro: 咲夜 https://t.co/H3d16rfwPs"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2103818909942247424",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTJEJu7bcAAa5Un.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2103818909942247424"
+          ],
+          "media_source_tweet_id": [
+            "2103818917978529951"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2103992055924142355",
+        "created_at": "2026-09-26T23:36:11.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-27T00:36:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2103992055924142355"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1763790130110967808",
+              "start": 3,
+              "username": "amatukimahoro"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/H3d16rfwPs",
+              "end": 45,
+              "expanded_url": "https://x.com/amatukimahoro/status/2103818917978529951/photo/1",
+              "media_key": "3_2103818909942247424",
+              "start": 22,
+              "url": "https://t.co/H3d16rfwPs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103992055924142355",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2103818909942247424"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 233
+        },
+        "referenced_tweets": [
+          {
+            "id": "2103818917978529951",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @amatukimahoro: 咲夜 https://t.co/H3d16rfwPs"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2103818909942247424"
+          ]
+        },
+        "author_id": "1763790130110967808",
+        "conversation_id": "2103818917978529951",
+        "created_at": "2026-09-26T12:08:11.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-26T13:08:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2103818917978529951"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/H3d16rfwPs",
+              "end": 26,
+              "expanded_url": "https://x.com/amatukimahoro/status/2103818917978529951/photo/1",
+              "media_key": "3_2103818909942247424",
+              "start": 3,
+              "url": "https://t.co/H3d16rfwPs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103818917978529951",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2103818909942247424"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 187,
+          "impression_count": 13261,
+          "like_count": 2382,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 233
+        },
+        "reply_settings": "everyone",
+        "text": "咲夜 https://t.co/H3d16rfwPs"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜无性别烟鬼喵｜互fo\n日本語下手desu 好兄弟@yoruheartpath\n非眼熟私信只回口令\n🚪30 纯绿墙外不加v 非得加的话150\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 46,
+                "start": 32,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 92,
+                "start": 82,
+                "username": "adCa00414"
+              },
+              {
+                "end": 107,
+                "start": 97,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "海女美术大学",
+        "most_recent_tweet_id": "2103992055924142355",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102977624972853248/F1ibTcqF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1466,
+          "following_count": 620,
+          "like_count": 3772,
+          "listed_count": 1,
+          "media_count": 182,
+          "tweet_count": 1814
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-03-02T04:56:13.000Z",
+        "description": "18 主に東方描きます 雑多 skeb: https://t.co/dyyxs0DiDT BOOTH：https://t.co/ZKeEmOMU39",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "skeb.jp/@amatukimahoro",
+                "end": 44,
+                "expanded_url": "https://skeb.jp/@amatukimahoro",
+                "start": 21,
+                "url": "https://t.co/dyyxs0DiDT"
+              },
+              {
+                "display_url": "mochinabe.booth.pm",
+                "end": 74,
+                "expanded_url": "https://mochinabe.booth.pm/",
+                "start": 51,
+                "url": "https://t.co/ZKeEmOMU39"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/103958393",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/103958393",
+                "start": 0,
+                "url": "https://t.co/z59c7bv92U"
+              }
+            ]
+          }
+        },
+        "id": "1763790130110967808",
+        "is_identity_verified": false,
+        "location": "無断転載、AI学習禁止",
+        "most_recent_tweet_id": "2103818917978529951",
+        "name": "雨月まほろ@skeb募集中",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1763790130110967808/1785327758",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1933506577123999744/Bnl2EM8P_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 20398,
+          "following_count": 1999,
+          "like_count": 30760,
+          "listed_count": 106,
+          "media_count": 523,
+          "tweet_count": 2735
+        },
+        "url": "https://t.co/z59c7bv92U",
+        "username": "amatukimahoro",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

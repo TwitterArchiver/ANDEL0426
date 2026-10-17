@@ -1,0 +1,352 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107051308452904960"
+      ],
+      "media_source_tweet_id": [
+        "2107051377725939750"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2107314603617341568",
+    "created_at": "2026-10-06T03:38:48.000Z",
+    "display_text_range": [
+      0,
+      71
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T04:38:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107314603617341568"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 36,
+          "start": 22,
+          "tag": "東方Projectコスプレ"
+        },
+        {
+          "end": 47,
+          "start": 37,
+          "tag": "十六夜咲夜コスプレ"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1915030131590287360",
+          "start": 3,
+          "username": "__316mr"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/E4lpZSAnue",
+          "end": 71,
+          "expanded_url": "https://x.com/__316mr/status/2107051377725939750/photo/1",
+          "media_key": "3_2107051308452904960",
+          "start": 48,
+          "url": "https://t.co/E4lpZSAnue"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107314603617341568",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2107051308452904960"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 47
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107051377725939750",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @__316mr: 十六夜咲夜🗡️\n\n#東方Projectコスプレ\n#十六夜咲夜コスプレ https://t.co/E4lpZSAnue"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3718,
+        "media_key": "3_2107051308452904960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT3AAFvbgAAtmGg.jpg",
+        "width": 2479
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107051308452904960"
+          ],
+          "media_source_tweet_id": [
+            "2107051377725939750"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2107314603617341568",
+        "created_at": "2026-10-06T03:38:48.000Z",
+        "display_text_range": [
+          0,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T04:38:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107314603617341568"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 36,
+              "start": 22,
+              "tag": "東方Projectコスプレ"
+            },
+            {
+              "end": 47,
+              "start": 37,
+              "tag": "十六夜咲夜コスプレ"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1915030131590287360",
+              "start": 3,
+              "username": "__316mr"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/E4lpZSAnue",
+              "end": 71,
+              "expanded_url": "https://x.com/__316mr/status/2107051377725939750/photo/1",
+              "media_key": "3_2107051308452904960",
+              "start": 48,
+              "url": "https://t.co/E4lpZSAnue"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107314603617341568",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2107051308452904960"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 47
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107051377725939750",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @__316mr: 十六夜咲夜🗡️\n\n#東方Projectコスプレ\n#十六夜咲夜コスプレ https://t.co/E4lpZSAnue"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107051308452904960"
+          ]
+        },
+        "author_id": "1915030131590287360",
+        "conversation_id": "2107051377725939750",
+        "created_at": "2026-10-05T10:12:50.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T11:12:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107051377725939750"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 23,
+              "start": 9,
+              "tag": "東方Projectコスプレ"
+            },
+            {
+              "end": 34,
+              "start": 24,
+              "tag": "十六夜咲夜コスプレ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/E4lpZSAnue",
+              "end": 58,
+              "expanded_url": "https://x.com/__316mr/status/2107051377725939750/photo/1",
+              "media_key": "3_2107051308452904960",
+              "start": 35,
+              "url": "https://t.co/E4lpZSAnue"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107051377725939750",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2107051308452904960"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 23,
+          "impression_count": 3700,
+          "like_count": 350,
+          "quote_count": 2,
+          "reply_count": 0,
+          "retweet_count": 47
+        },
+        "reply_settings": "everyone",
+        "text": "十六夜咲夜🗡️\n\n#東方Projectコスプレ\n#十六夜咲夜コスプレ https://t.co/E4lpZSAnue"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n亲人@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 38,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 110,
+                "start": 98,
+                "username": "PoisonN8964"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2107314603617341568",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1573,
+          "following_count": 766,
+          "like_count": 4752,
+          "listed_count": 1,
+          "media_count": 237,
+          "tweet_count": 2397
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-23T13:09:58.000Z",
+        "description": "Cosplayer🔰｜F返不要🙏\nサブ垢→@m1ch1ko__316",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 21,
+                "username": "m1ch1ko__316"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/316mr",
+                "end": 23,
+                "expanded_url": "https://lit.link/316mr",
+                "start": 0,
+                "url": "https://t.co/Tt0cdaXhoc"
+              }
+            ]
+          }
+        },
+        "id": "1915030131590287360",
+        "is_identity_verified": false,
+        "location": "虚像ﾅﾉﾀﾞ",
+        "most_recent_tweet_id": "2107069239488401596",
+        "name": "充（みちる）",
+        "pinned_tweet_id": "2046885092996645289",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1915030131590287360/1779081617",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106833867953111040/XIeAMTQh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1213,
+          "following_count": 373,
+          "like_count": 69927,
+          "listed_count": 12,
+          "media_count": 120,
+          "tweet_count": 1835
+        },
+        "url": "https://t.co/Tt0cdaXhoc",
+        "username": "__316mr",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

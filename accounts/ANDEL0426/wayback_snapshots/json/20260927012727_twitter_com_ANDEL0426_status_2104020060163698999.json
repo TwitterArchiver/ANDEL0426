@@ -1,0 +1,478 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2103691317394145281"
+      ],
+      "media_source_tweet_id": [
+        "2103801768299679932"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1390782787301494785",
+          "name": "Touhou Project"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1390782787301494785",
+          "name": "Touhou Project"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1403427158953922560",
+          "name": "Shooting games"
+        }
+      }
+    ],
+    "conversation_id": "2104020060163698999",
+    "created_at": "2026-09-27T01:27:27.000Z",
+    "display_text_range": [
+      0,
+      63
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-27T02:27:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2104020060163698999"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 32,
+          "start": 22,
+          "tag": "東方Project"
+        },
+        {
+          "end": 39,
+          "start": 33,
+          "tag": "十六夜咲夜"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 15,
+          "id": "3011966756",
+          "start": 3,
+          "username": "hanasakichu"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/3FihrasSrb",
+          "end": 63,
+          "expanded_url": "https://x.com/hanasakichu/status/2103801768299679932/photo/1",
+          "media_key": "3_2103691317394145281",
+          "start": 40,
+          "url": "https://t.co/3FihrasSrb"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2104020060163698999",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2103691317394145281"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 129
+    },
+    "referenced_tweets": [
+      {
+        "id": "2103801768299679932",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @hanasakichu: 🕰️🗡️\n#東方Project #十六夜咲夜 https://t.co/3FihrasSrb"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2047,
+        "media_key": "3_2103691317394145281",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTHQG3paAAETAm1.jpg",
+        "width": 1447
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2103691317394145281"
+          ],
+          "media_source_tweet_id": [
+            "2103801768299679932"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1390782787301494785",
+              "name": "Touhou Project"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1390782787301494785",
+              "name": "Touhou Project"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1403427158953922560",
+              "name": "Shooting games"
+            }
+          }
+        ],
+        "conversation_id": "2104020060163698999",
+        "created_at": "2026-09-27T01:27:27.000Z",
+        "display_text_range": [
+          0,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-27T02:27:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2104020060163698999"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 32,
+              "start": 22,
+              "tag": "東方Project"
+            },
+            {
+              "end": 39,
+              "start": 33,
+              "tag": "十六夜咲夜"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 15,
+              "id": "3011966756",
+              "start": 3,
+              "username": "hanasakichu"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/3FihrasSrb",
+              "end": 63,
+              "expanded_url": "https://x.com/hanasakichu/status/2103801768299679932/photo/1",
+              "media_key": "3_2103691317394145281",
+              "start": 40,
+              "url": "https://t.co/3FihrasSrb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104020060163698999",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2103691317394145281"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 129
+        },
+        "referenced_tweets": [
+          {
+            "id": "2103801768299679932",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @hanasakichu: 🕰️🗡️\n#東方Project #十六夜咲夜 https://t.co/3FihrasSrb"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2103691317394145281"
+          ]
+        },
+        "author_id": "3011966756",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1390782787301494785",
+              "name": "Touhou Project"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1390782787301494785",
+              "name": "Touhou Project"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1403427158953922560",
+              "name": "Shooting games"
+            }
+          }
+        ],
+        "conversation_id": "2103801768299679932",
+        "created_at": "2026-09-26T11:00:02.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-26T12:00:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2103801768299679932"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 15,
+              "start": 5,
+              "tag": "東方Project"
+            },
+            {
+              "end": 22,
+              "start": 16,
+              "tag": "十六夜咲夜"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/3FihrasSrb",
+              "end": 46,
+              "expanded_url": "https://x.com/hanasakichu/status/2103801768299679932/photo/1",
+              "media_key": "3_2103691317394145281",
+              "start": 23,
+              "url": "https://t.co/3FihrasSrb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103801768299679932",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2103691317394145281"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 64,
+          "impression_count": 6163,
+          "like_count": 716,
+          "quote_count": 1,
+          "reply_count": 8,
+          "retweet_count": 129
+        },
+        "reply_settings": "everyone",
+        "text": "🕰️🗡️\n#東方Project #十六夜咲夜 https://t.co/3FihrasSrb"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜无性别烟鬼喵｜互fo\n日本語下手desu 好兄弟@yoruheartpath\n非眼熟私信只回口令\n🚪30 纯绿墙外不加v 非得加的话150\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 46,
+                "start": 32,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 92,
+                "start": 82,
+                "username": "adCa00414"
+              },
+              {
+                "end": 107,
+                "start": 97,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "海女美术大学",
+        "most_recent_tweet_id": "2104020060163698999",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102977624972853248/F1ibTcqF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1468,
+          "following_count": 620,
+          "like_count": 3774,
+          "listed_count": 1,
+          "media_count": 182,
+          "tweet_count": 1815
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-02-07T05:23:37.000Z",
+        "description": "イラストレーター＆Vtuber✨\n「幼め可愛い」特化の絵描きです🐇🎨\nイラスト希望の方は\nSkebリクエストからどうぞ💌\nお仕事のご依頼はHPへ🙇‍\nSkeb➡https://t.co/LPoXQyeNLx\nHP➡https://t.co/GocxdIP6XC\nFANBOX➡https://t.co/1J4ma4sTXS",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "skeb.jp/@hanasakichu",
+                "end": 103,
+                "expanded_url": "http://skeb.jp/@hanasakichu",
+                "start": 80,
+                "url": "https://t.co/LPoXQyeNLx"
+              },
+              {
+                "display_url": "x.gd/aMwT7",
+                "end": 130,
+                "expanded_url": "https://x.gd/aMwT7",
+                "start": 107,
+                "url": "https://t.co/GocxdIP6XC"
+              },
+              {
+                "display_url": "x.gd/z2gsm",
+                "end": 161,
+                "expanded_url": "https://x.gd/z2gsm",
+                "start": 138,
+                "url": "https://t.co/1J4ma4sTXS"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/c/hanasakichu",
+                "end": 23,
+                "expanded_url": "http://youtube.com/c/hanasakichu",
+                "start": 0,
+                "url": "https://t.co/XW0oPxr7Wj"
+              }
+            ]
+          }
+        },
+        "id": "3011966756",
+        "is_identity_verified": false,
+        "location": "Vtuberとしても毎週配信中【YouTubeチャンネル】⇓",
+        "most_recent_tweet_id": "2103868442730537202",
+        "name": "花咲ちゆ🌸(VTuberさきちゅ🐇🎨)",
+        "pinned_tweet_id": "2103515196413407530",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3011966756/1780495023",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1987480133691953152/NNwCeBCx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 32219,
+          "following_count": 384,
+          "like_count": 74426,
+          "listed_count": 300,
+          "media_count": 2693,
+          "tweet_count": 55456
+        },
+        "url": "https://t.co/XW0oPxr7Wj",
+        "username": "hanasakichu",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

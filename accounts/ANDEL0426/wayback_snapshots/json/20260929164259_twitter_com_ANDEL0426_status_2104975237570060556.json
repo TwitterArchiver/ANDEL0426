@@ -1,0 +1,297 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2104795293162393600"
+      ],
+      "media_source_tweet_id": [
+        "2104795299776757879"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2104975237570060556",
+    "created_at": "2026-09-29T16:42:59.000Z",
+    "display_text_range": [
+      0,
+      47
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-29T17:42:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2104975237570060556"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1529830780008267776",
+          "start": 3,
+          "username": "iruan0102"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/qsVBknwvYn",
+          "end": 47,
+          "expanded_url": "https://x.com/iruan0102/status/2104795299776757879/photo/1",
+          "media_key": "3_2104795293162393600",
+          "start": 24,
+          "url": "https://t.co/qsVBknwvYn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2104975237570060556",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2104795293162393600"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 87
+    },
+    "referenced_tweets": [
+      {
+        "id": "2104795299776757879",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @iruan0102: レミリアは紫髪派 https://t.co/qsVBknwvYn"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1602,
+        "media_key": "3_2104795293162393600",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTW8Kt3b0AAOpu7.jpg",
+        "width": 1807
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2104795293162393600"
+          ],
+          "media_source_tweet_id": [
+            "2104795299776757879"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2104975237570060556",
+        "created_at": "2026-09-29T16:42:59.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-29T17:42:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2104975237570060556"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1529830780008267776",
+              "start": 3,
+              "username": "iruan0102"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/qsVBknwvYn",
+              "end": 47,
+              "expanded_url": "https://x.com/iruan0102/status/2104795299776757879/photo/1",
+              "media_key": "3_2104795293162393600",
+              "start": 24,
+              "url": "https://t.co/qsVBknwvYn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104975237570060556",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2104795293162393600"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 87
+        },
+        "referenced_tweets": [
+          {
+            "id": "2104795299776757879",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @iruan0102: レミリアは紫髪派 https://t.co/qsVBknwvYn"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2104795293162393600"
+          ]
+        },
+        "author_id": "1529830780008267776",
+        "conversation_id": "2104795299776757879",
+        "created_at": "2026-09-29T04:47:59.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-29T05:47:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2104795299776757879"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/qsVBknwvYn",
+              "end": 32,
+              "expanded_url": "https://x.com/iruan0102/status/2104795299776757879/photo/1",
+              "media_key": "3_2104795293162393600",
+              "start": 9,
+              "url": "https://t.co/qsVBknwvYn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104795299776757879",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2104795293162393600"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 85,
+          "impression_count": 4615,
+          "like_count": 721,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 87
+        },
+        "reply_settings": "everyone",
+        "text": "レミリアは紫髪派 https://t.co/qsVBknwvYn"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜无性别认同\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 48,
+                "start": 34,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 106,
+                "start": 96,
+                "username": "adCa00414"
+              },
+              {
+                "end": 121,
+                "start": 111,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2104975237570060556",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102977624972853248/F1ibTcqF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1481,
+          "following_count": 661,
+          "like_count": 4018,
+          "listed_count": 1,
+          "media_count": 195,
+          "tweet_count": 1948
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-05-26T14:24:27.000Z",
+        "description": "イラストを投稿していきます！",
+        "id": "1529830780008267776",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2104795299776757879",
+        "name": "iruan",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039482822751387648/qnRs6Qqm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 323,
+          "following_count": 11,
+          "like_count": 35,
+          "listed_count": 2,
+          "media_count": 10,
+          "tweet_count": 13
+        },
+        "url": "",
+        "username": "iruan0102",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

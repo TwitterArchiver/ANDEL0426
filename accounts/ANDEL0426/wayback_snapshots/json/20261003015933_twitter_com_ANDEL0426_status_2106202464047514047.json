@@ -1,0 +1,371 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2105649004638048256"
+      ],
+      "media_source_tweet_id": [
+        "2105649068362113086"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2106202464047514047",
+    "created_at": "2026-10-03T01:59:33.000Z",
+    "display_text_range": [
+      0,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-03T02:59:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106202464047514047"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1859795842376552448",
+          "start": 3,
+          "username": "neccoii"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/LeLbBNx0zC",
+          "end": 42,
+          "expanded_url": "https://x.com/neccoii/status/2105649068362113086/video/1",
+          "media_key": "13_2105649004638048256",
+          "start": 19,
+          "url": "https://t.co/LeLbBNx0zC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106202464047514047",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2105649004638048256"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 651
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105649068362113086",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @neccoii: 咲夜さん😍 https://t.co/LeLbBNx0zC"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 7766,
+        "height": 1500,
+        "media_key": "13_2105649004638048256",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2105649004638048256/img/ncgCM940HC5Syx1f.jpg",
+        "public_metrics": {
+          "view_count": 101317
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2105649004638048256/vid/avc1/320x320/a0Rv5pW-2GDm2EOv.mp4"
+          },
+          {
+            "bit_rate": 8768000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2105649004638048256/vid/avc1/1080x1080/xt3GjVyslM8BaEco.mp4"
+          },
+          {
+            "bit_rate": 1280000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2105649004638048256/vid/avc1/720x720/0BU_WCaNShjiSGSa.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2105649004638048256/vid/avc1/540x540/4nvg7DR9_aIxjXkW.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2105649004638048256/pl/9vizOo20DZvKW5uz.m3u8"
+          },
+          {
+            "bit_rate": 25128000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2105649004638048256/vid/avc1/1500x1500/Y0PbkVBDRc3qQ-Wq.mp4"
+          }
+        ],
+        "width": 1500
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2105649004638048256"
+          ],
+          "media_source_tweet_id": [
+            "2105649068362113086"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2106202464047514047",
+        "created_at": "2026-10-03T01:59:33.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T02:59:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106202464047514047"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1859795842376552448",
+              "start": 3,
+              "username": "neccoii"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/LeLbBNx0zC",
+              "end": 42,
+              "expanded_url": "https://x.com/neccoii/status/2105649068362113086/video/1",
+              "media_key": "13_2105649004638048256",
+              "start": 19,
+              "url": "https://t.co/LeLbBNx0zC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106202464047514047",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2105649004638048256"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 651
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105649068362113086",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @neccoii: 咲夜さん😍 https://t.co/LeLbBNx0zC"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2105649004638048256"
+          ]
+        },
+        "author_id": "1859795842376552448",
+        "conversation_id": "2105649068362113086",
+        "created_at": "2026-10-01T13:20:33.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T14:20:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105649068362113086"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/LeLbBNx0zC",
+              "end": 29,
+              "expanded_url": "https://x.com/neccoii/status/2105649068362113086/video/1",
+              "media_key": "13_2105649004638048256",
+              "start": 6,
+              "url": "https://t.co/LeLbBNx0zC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105649068362113086",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2105649004638048256"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4342,
+          "impression_count": 193069,
+          "like_count": 13798,
+          "quote_count": 5,
+          "reply_count": 22,
+          "retweet_count": 651
+        },
+        "reply_settings": "everyone",
+        "text": "咲夜さん😍 https://t.co/LeLbBNx0zC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 38,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 110,
+                "start": 100,
+                "username": "adCa00414"
+              },
+              {
+                "end": 125,
+                "start": 115,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2106202464047514047",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1535,
+          "following_count": 740,
+          "like_count": 4595,
+          "listed_count": 1,
+          "media_count": 225,
+          "tweet_count": 2271
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-11-22T03:07:49.000Z",
+        "description": "東方MMDやってます\n\n東方、バイク、洋ゲー、ドラえもんが好きです\n\nR18創作別垢🔞@mofumoko5",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 53,
+                "start": 43,
+                "username": "mofumoko5"
+              }
+            ]
+          }
+        },
+        "id": "1859795842376552448",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2106193838830457227",
+        "name": "neccoi",
+        "pinned_tweet_id": "2051541884850590074",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1859795842376552448/1734703232",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1864657038690930695/njdF499D_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 35160,
+          "following_count": 4,
+          "like_count": 2462,
+          "listed_count": 108,
+          "media_count": 168,
+          "tweet_count": 1600
+        },
+        "url": "",
+        "username": "neccoii",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

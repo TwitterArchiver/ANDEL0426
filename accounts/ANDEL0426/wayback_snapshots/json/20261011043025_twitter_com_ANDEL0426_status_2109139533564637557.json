@@ -1,0 +1,315 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108833372281999360"
+      ],
+      "media_source_tweet_id": [
+        "2108833383904362853"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2109139533564637557",
+    "created_at": "2026-10-11T04:30:25.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T05:30:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109139533564637557"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1539215115257794560",
+          "start": 3,
+          "username": "kaminose_d"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/VQfYajnEak",
+          "end": 44,
+          "expanded_url": "https://x.com/kaminose_d/status/2108833383904362853/photo/1",
+          "media_key": "3_2108833372281999360",
+          "start": 21,
+          "url": "https://t.co/VQfYajnEak"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109139533564637557",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2108833372281999360"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 371
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108833383904362853",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kaminose_d: 饕餮尤魔 https://t.co/VQfYajnEak"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2108833372281999360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUQUx21bkAApO9z.jpg",
+        "width": 2525
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108833372281999360"
+          ],
+          "media_source_tweet_id": [
+            "2108833383904362853"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2109139533564637557",
+        "created_at": "2026-10-11T04:30:25.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T05:30:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109139533564637557"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1539215115257794560",
+              "start": 3,
+              "username": "kaminose_d"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/VQfYajnEak",
+              "end": 44,
+              "expanded_url": "https://x.com/kaminose_d/status/2108833383904362853/photo/1",
+              "media_key": "3_2108833372281999360",
+              "start": 21,
+              "url": "https://t.co/VQfYajnEak"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109139533564637557",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2108833372281999360"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 371
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108833383904362853",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kaminose_d: 饕餮尤魔 https://t.co/VQfYajnEak"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108833372281999360"
+          ]
+        },
+        "author_id": "1539215115257794560",
+        "conversation_id": "2108833383904362853",
+        "created_at": "2026-10-10T08:13:53.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T09:13:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108833383904362853"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/VQfYajnEak",
+              "end": 28,
+              "expanded_url": "https://x.com/kaminose_d/status/2108833383904362853/photo/1",
+              "media_key": "3_2108833372281999360",
+              "start": 5,
+              "url": "https://t.co/VQfYajnEak"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108833383904362853",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2108833372281999360"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 248,
+          "impression_count": 21186,
+          "like_count": 2523,
+          "quote_count": 3,
+          "reply_count": 5,
+          "retweet_count": 371
+        },
+        "reply_settings": "everyone",
+        "text": "饕餮尤魔 https://t.co/VQfYajnEak"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n自拍都是高p和本人线下无联系\n亲人@PoisonN8964\n@yaniko3301",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 42,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 66,
+                "start": 55,
+                "username": "yaniko3301"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2109139533564637557",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1654,
+          "following_count": 841,
+          "like_count": 5091,
+          "listed_count": 1,
+          "media_count": 245,
+          "tweet_count": 2634
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-06-21T11:54:32.000Z",
+        "description": "紫苑ちゃん好きな人です。\n百合はよく分からないので、好きなように描いてます。\n避難所→＠subnose_d",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 53,
+                "start": 43,
+                "username": "subnose_d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "marshmallow-qa.com/3hun3ad3soa0vl…",
+                "end": 23,
+                "expanded_url": "https://marshmallow-qa.com/3hun3ad3soa0vl3?t=xaVckw&utm_medium=url_text&utm_source=promotion",
+                "start": 0,
+                "url": "https://t.co/jjtJ3V401x"
+              }
+            ]
+          }
+        },
+        "id": "1539215115257794560",
+        "is_identity_verified": false,
+        "location": "サークル名「あおいろモザイク」",
+        "most_recent_tweet_id": "2108925230517514688",
+        "name": "上ノ瀬🐬",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1539215115257794560/1759576500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1822519579752714240/WwxK1DYM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8175,
+          "following_count": 906,
+          "like_count": 54743,
+          "listed_count": 54,
+          "media_count": 384,
+          "tweet_count": 6045
+        },
+        "url": "https://t.co/jjtJ3V401x",
+        "username": "kaminose_d",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

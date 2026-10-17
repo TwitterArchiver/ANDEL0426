@@ -1,0 +1,367 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108884619265536000"
+      ],
+      "media_source_tweet_id": [
+        "2108884629277364716"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2109139809243738154",
+    "created_at": "2026-10-11T04:31:31.000Z",
+    "display_text_range": [
+      0,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T05:31:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109139809243738154"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1763790130110967808",
+          "start": 3,
+          "username": "amatukimahoro"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/M5gyJCEj5U",
+          "end": 49,
+          "expanded_url": "https://x.com/amatukimahoro/status/2108884629277364716/photo/1",
+          "media_key": "3_2108884619265536000",
+          "start": 26,
+          "url": "https://t.co/M5gyJCEj5U"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109139809243738154",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2108884619265536000"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 602
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108884629277364716",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @amatukimahoro: ロングフラン https://t.co/M5gyJCEj5U"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2108884619265536000",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HURDY0ubcAAW1Ze.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108884619265536000"
+          ],
+          "media_source_tweet_id": [
+            "2108884629277364716"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2109139809243738154",
+        "created_at": "2026-10-11T04:31:31.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T05:31:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109139809243738154"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1763790130110967808",
+              "start": 3,
+              "username": "amatukimahoro"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/M5gyJCEj5U",
+              "end": 49,
+              "expanded_url": "https://x.com/amatukimahoro/status/2108884629277364716/photo/1",
+              "media_key": "3_2108884619265536000",
+              "start": 26,
+              "url": "https://t.co/M5gyJCEj5U"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109139809243738154",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2108884619265536000"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 602
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108884629277364716",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @amatukimahoro: ロングフラン https://t.co/M5gyJCEj5U"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108884619265536000"
+          ]
+        },
+        "author_id": "1763790130110967808",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2108884629277364716",
+        "created_at": "2026-10-10T11:37:31.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T12:37:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108884629277364716"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/M5gyJCEj5U",
+              "end": 30,
+              "expanded_url": "https://x.com/amatukimahoro/status/2108884629277364716/photo/1",
+              "media_key": "3_2108884619265536000",
+              "start": 7,
+              "url": "https://t.co/M5gyJCEj5U"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108884629277364716",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2108884619265536000"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 618,
+          "impression_count": 43594,
+          "like_count": 6869,
+          "quote_count": 4,
+          "reply_count": 7,
+          "retweet_count": 602
+        },
+        "reply_settings": "everyone",
+        "text": "ロングフラン https://t.co/M5gyJCEj5U"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n自拍都是高p和本人线下无联系\n亲人@PoisonN8964\n@yaniko3301",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 42,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 66,
+                "start": 55,
+                "username": "yaniko3301"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2109139809243738154",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1654,
+          "following_count": 841,
+          "like_count": 5096,
+          "listed_count": 1,
+          "media_count": 245,
+          "tweet_count": 2636
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-03-02T04:56:13.000Z",
+        "description": "18 主に東方描きます 雑多 skeb: https://t.co/dyyxs0DQtr BOOTH：https://t.co/ZKeEmONrSH",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "skeb.jp/@amatukimahoro",
+                "end": 44,
+                "expanded_url": "https://skeb.jp/@amatukimahoro",
+                "start": 21,
+                "url": "https://t.co/dyyxs0DQtr"
+              },
+              {
+                "display_url": "mochinabe.booth.pm",
+                "end": 74,
+                "expanded_url": "https://mochinabe.booth.pm/",
+                "start": 51,
+                "url": "https://t.co/ZKeEmONrSH"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/mahorororo",
+                "end": 23,
+                "expanded_url": "https://lit.link/mahorororo",
+                "start": 0,
+                "url": "https://t.co/9PwF8XJ6Rk"
+              }
+            ]
+          }
+        },
+        "id": "1763790130110967808",
+        "is_identity_verified": false,
+        "location": "無断転載、AI学習禁止",
+        "most_recent_tweet_id": "2108884629277364716",
+        "name": "雨月まほろ@skeb募集中",
+        "pinned_tweet_id": "2105985469658120571",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1763790130110967808/1785327758",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1933506577123999744/Bnl2EM8P_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 20569,
+          "following_count": 2010,
+          "like_count": 31538,
+          "listed_count": 107,
+          "media_count": 521,
+          "tweet_count": 2702
+        },
+        "url": "https://t.co/9PwF8XJ6Rk",
+        "username": "amatukimahoro",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

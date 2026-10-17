@@ -1,0 +1,321 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2106671572669075456"
+      ],
+      "media_source_tweet_id": [
+        "2106672224354881933"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2106761167104561610",
+    "created_at": "2026-10-04T14:59:38.000Z",
+    "display_text_range": [
+      0,
+      72
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-04T15:59:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106761167104561610"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2087871687887065088",
+          "start": 3,
+          "username": "hemhem_t"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/SzDvvKQxbR",
+          "end": 72,
+          "expanded_url": "https://x.com/hemhem_t/status/2106672224354881933/photo/1",
+          "media_key": "3_2106671572669075456",
+          "start": 49,
+          "url": "https://t.co/SzDvvKQxbR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106761167104561610",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2106671572669075456"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 310
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106672224354881933",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @hemhem_t: バニーーー紫🐰💜\n\n「ちょ、ちょっと、サイズ合わないんだけど…！？」 https://t.co/SzDvvKQxbR"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2024,
+        "media_key": "3_2106671572669075456",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTxmojtakAA4omc.jpg",
+        "width": 1400
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106671572669075456"
+          ],
+          "media_source_tweet_id": [
+            "2106672224354881933"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2106761167104561610",
+        "created_at": "2026-10-04T14:59:38.000Z",
+        "display_text_range": [
+          0,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T15:59:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106761167104561610"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2087871687887065088",
+              "start": 3,
+              "username": "hemhem_t"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/SzDvvKQxbR",
+              "end": 72,
+              "expanded_url": "https://x.com/hemhem_t/status/2106672224354881933/photo/1",
+              "media_key": "3_2106671572669075456",
+              "start": 49,
+              "url": "https://t.co/SzDvvKQxbR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106761167104561610",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2106671572669075456"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 310
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106672224354881933",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @hemhem_t: バニーーー紫🐰💜\n\n「ちょ、ちょっと、サイズ合わないんだけど…！？」 https://t.co/SzDvvKQxbR"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106671572669075456"
+          ]
+        },
+        "author_id": "2087871687887065088",
+        "conversation_id": "2106672224354881933",
+        "created_at": "2026-10-04T09:06:13.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T10:06:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106672224354881933"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/SzDvvKQxbR",
+              "end": 58,
+              "expanded_url": "https://x.com/hemhem_t/status/2106672224354881933/photo/1",
+              "media_key": "3_2106671572669075456",
+              "start": 35,
+              "url": "https://t.co/SzDvvKQxbR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106672224354881933",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2106671572669075456"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 678,
+          "impression_count": 16451,
+          "like_count": 2815,
+          "quote_count": 3,
+          "reply_count": 3,
+          "retweet_count": 310
+        },
+        "reply_settings": "everyone",
+        "text": "バニーーー紫🐰💜\n\n「ちょ、ちょっと、サイズ合わないんだけど…！？」 https://t.co/SzDvvKQxbR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 38,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 110,
+                "start": 100,
+                "username": "adCa00414"
+              },
+              {
+                "end": 125,
+                "start": 115,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2106761167104561610",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1546,
+          "following_count": 761,
+          "like_count": 4729,
+          "listed_count": 1,
+          "media_count": 230,
+          "tweet_count": 2343
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-13T11:59:36.000Z",
+        "description": "好きに投稿する用です///東方///練習中///⚠️ややえっちなのもカプもある\nマシュマロ→　https://t.co/BU2N7Vrdmj\n🔞はpixiv↓",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "marshmallow-qa.com/jjzd5d2qhlltgj9",
+                "end": 70,
+                "expanded_url": "https://marshmallow-qa.com/jjzd5d2qhlltgj9",
+                "start": 47,
+                "url": "https://t.co/BU2N7Vrdmj"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/128161793",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/128161793",
+                "start": 0,
+                "url": "https://t.co/syRA5nsbLF"
+              }
+            ]
+          }
+        },
+        "id": "2087871687887065088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2106745120464969865",
+        "name": "hem",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2087871687887065088/1788204840",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2087872171733651456/5ZqLjqeH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1656,
+          "following_count": 0,
+          "like_count": 52,
+          "listed_count": 5,
+          "media_count": 36,
+          "tweet_count": 114
+        },
+        "url": "https://t.co/syRA5nsbLF",
+        "username": "hemhem_t",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,562 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107228171703812096"
+      ],
+      "media_source_tweet_id": [
+        "2107228176426610764"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "description": "Drawing and sketching",
+          "id": "847869251595542528",
+          "name": "Drawing & illustration"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Drawing and sketching",
+          "id": "847869251595542528",
+          "name": "Drawing & illustration"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Visual Arts",
+          "id": "1046577790353428480",
+          "name": "Visual arts"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1265660441822281728",
+          "name": "Art"
+        }
+      }
+    ],
+    "conversation_id": "2107431304958767547",
+    "created_at": "2026-10-06T11:22:31.000Z",
+    "display_text_range": [
+      0,
+      91
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T12:22:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107431304958767547"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 23,
+          "start": 16,
+          "tag": "毎日一チルノ"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 14,
+          "id": "812097889820282880",
+          "start": 3,
+          "username": "tiruno1017"
+        }
+      ],
+      "urls": [
+        {
+          "description": "「今日は天才のあたいをあがめる日よね！！」",
+          "display_url": "pixiv.net/artworks/14944…",
+          "end": 67,
+          "expanded_url": "https://www.pixiv.net/artworks/149447779",
+          "images": [
+            {
+              "height": 630,
+              "url": "https://pbs.twimg.com/news_img/2107228185452752896/i-ZERd8r?format=jpg&name=orig",
+              "width": 1200
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2107228185452752896/i-ZERd8r?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 44,
+          "status": 200,
+          "title": "9/9",
+          "unwound_url": "https://www.pixiv.net/artworks/149447779",
+          "url": "https://t.co/PBEpFAoOLm"
+        },
+        {
+          "display_url": "pic.x.com/KZbdlkZc3N",
+          "end": 91,
+          "expanded_url": "https://x.com/tiruno1017/status/2107228176426610764/photo/1",
+          "media_key": "3_2107228171703812096",
+          "start": 68,
+          "url": "https://t.co/KZbdlkZc3N"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107431304958767547",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2107228171703812096"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 178
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107228176426610764",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @tiruno1017: #毎日一チルノ\n絵師 白玉筑前@フォロワの方々に感謝様 https://t.co/PBEpFAoOLm https://t.co/KZbdlkZc3N"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1600,
+        "media_key": "3_2107228171703812096",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT5g24saAAA6TDK.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107228171703812096"
+          ],
+          "media_source_tweet_id": [
+            "2107228176426610764"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Visual Arts",
+              "id": "1046577790353428480",
+              "name": "Visual arts"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265660441822281728",
+              "name": "Art"
+            }
+          }
+        ],
+        "conversation_id": "2107431304958767547",
+        "created_at": "2026-10-06T11:22:31.000Z",
+        "display_text_range": [
+          0,
+          91
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T12:22:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107431304958767547"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 23,
+              "start": 16,
+              "tag": "毎日一チルノ"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 14,
+              "id": "812097889820282880",
+              "start": 3,
+              "username": "tiruno1017"
+            }
+          ],
+          "urls": [
+            {
+              "description": "「今日は天才のあたいをあがめる日よね！！」",
+              "display_url": "pixiv.net/artworks/14944…",
+              "end": 67,
+              "expanded_url": "https://www.pixiv.net/artworks/149447779",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2107228185452752896/i-ZERd8r?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2107228185452752896/i-ZERd8r?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 44,
+              "status": 200,
+              "title": "9/9",
+              "unwound_url": "https://www.pixiv.net/artworks/149447779",
+              "url": "https://t.co/PBEpFAoOLm"
+            },
+            {
+              "display_url": "pic.x.com/KZbdlkZc3N",
+              "end": 91,
+              "expanded_url": "https://x.com/tiruno1017/status/2107228176426610764/photo/1",
+              "media_key": "3_2107228171703812096",
+              "start": 68,
+              "url": "https://t.co/KZbdlkZc3N"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107431304958767547",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2107228171703812096"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 178
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107228176426610764",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @tiruno1017: #毎日一チルノ\n絵師 白玉筑前@フォロワの方々に感謝様 https://t.co/PBEpFAoOLm https://t.co/KZbdlkZc3N"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107228171703812096"
+          ]
+        },
+        "author_id": "812097889820282880",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Visual Arts",
+              "id": "1046577790353428480",
+              "name": "Visual arts"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265660441822281728",
+              "name": "Art"
+            }
+          }
+        ],
+        "conversation_id": "2107228176426610764",
+        "created_at": "2026-10-05T21:55:22.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T22:55:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107228176426610764"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 7,
+              "start": 0,
+              "tag": "毎日一チルノ"
+            }
+          ],
+          "urls": [
+            {
+              "description": "「今日は天才のあたいをあがめる日よね！！」",
+              "display_url": "pixiv.net/artworks/14944…",
+              "end": 51,
+              "expanded_url": "https://www.pixiv.net/artworks/149447779",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2107228185452752896/i-ZERd8r?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2107228185452752896/i-ZERd8r?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 28,
+              "status": 200,
+              "title": "9/9",
+              "unwound_url": "https://www.pixiv.net/artworks/149447779",
+              "url": "https://t.co/PBEpFAoOLm"
+            },
+            {
+              "display_url": "pic.x.com/KZbdlkZc3N",
+              "end": 75,
+              "expanded_url": "https://x.com/tiruno1017/status/2107228176426610764/photo/1",
+              "media_key": "3_2107228171703812096",
+              "start": 52,
+              "url": "https://t.co/KZbdlkZc3N"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107228176426610764",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2107228171703812096"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 429,
+          "impression_count": 22539,
+          "like_count": 2629,
+          "quote_count": 2,
+          "reply_count": 4,
+          "retweet_count": 178
+        },
+        "reply_settings": "everyone",
+        "text": "#毎日一チルノ\n絵師 白玉筑前@フォロワの方々に感謝様 https://t.co/PBEpFAoOLm https://t.co/KZbdlkZc3N"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n亲人@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 38,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 110,
+                "start": 98,
+                "username": "PoisonN8964"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2107431304958767547",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1576,
+          "following_count": 772,
+          "like_count": 4803,
+          "listed_count": 1,
+          "media_count": 237,
+          "tweet_count": 2442
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-12-23T00:49:59.000Z",
+        "description": "R(レミリアに)・O(堕ちた)こいし⑨でぇす\nチルノ・レミリア推しです！\n気に入った絵をあげていきます！\nご了承くださいm(_ _)m\n𝕄𝕚𝕤𝕤𝕜𝕖𝕪始めたよ！\nブルースカイ https://t.co/JhjR1H6qU3\n\nポミュー https://t.co/fX0lqnvYdh",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "bsky.app/profile/tiruno…",
+                "end": 111,
+                "expanded_url": "https://bsky.app/profile/tiruno1017.bsky.social",
+                "start": 88,
+                "url": "https://t.co/JhjR1H6qU3"
+              },
+              {
+                "display_url": "ch.dlsite.com/pommu/",
+                "end": 141,
+                "expanded_url": "https://ch.dlsite.com/pommu/",
+                "start": 118,
+                "url": "https://t.co/fX0lqnvYdh"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "misskey.io/@tiruno1017",
+                "end": 23,
+                "expanded_url": "https://misskey.io/@tiruno1017",
+                "start": 0,
+                "url": "https://t.co/BG0H6C9ToY"
+              }
+            ]
+          }
+        },
+        "id": "812097889820282880",
+        "is_identity_verified": false,
+        "location": "チルノの家",
+        "most_recent_tweet_id": "2107275866996973701",
+        "name": "R・O こいし⑨",
+        "pinned_tweet_id": "1385533731448922117",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/812097889820282880/1736580098",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1877979167163314176/roTsJ4P7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7438,
+          "following_count": 2156,
+          "like_count": 46975,
+          "listed_count": 34,
+          "media_count": 1554,
+          "tweet_count": 8567
+        },
+        "url": "https://t.co/BG0H6C9ToY",
+        "username": "tiruno1017",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

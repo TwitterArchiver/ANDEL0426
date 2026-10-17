@@ -1,0 +1,242 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2104538518534128017",
+    "created_at": "2026-09-28T14:21:08.000Z",
+    "display_text_range": [
+      9,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-28T15:21:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2104577151471419876"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1665955470371168256",
+          "start": 0,
+          "username": "tac56ak"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2104577151471419876",
+    "in_reply_to_user_id": "1665955470371168256",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2104574549119431146",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@tac56ak 牛逼这个"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2104538518534128017",
+        "created_at": "2026-09-28T14:21:08.000Z",
+        "display_text_range": [
+          9,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-28T15:21:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2104577151471419876"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1665955470371168256",
+              "start": 0,
+              "username": "tac56ak"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104577151471419876",
+        "in_reply_to_user_id": "1665955470371168256",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2104574549119431146",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@tac56ak 牛逼这个"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1665955470371168256",
+        "conversation_id": "2104538518534128017",
+        "created_at": "2026-09-28T14:10:48.000Z",
+        "display_text_range": [
+          11,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-28T15:10:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2104574549119431146"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1782410129012670464",
+              "start": 0,
+              "username": "ANDEL0426"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104574549119431146",
+        "in_reply_to_user_id": "1782410129012670464",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2104538518534128017",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ANDEL0426 拆了滤嘴的白将"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜中推烟蛆｜互fo｜无性别认同\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 36,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 108,
+                "start": 98,
+                "username": "adCa00414"
+              },
+              {
+                "end": 123,
+                "start": 113,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2104577151471419876",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102977624972853248/F1ibTcqF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1476,
+          "following_count": 658,
+          "like_count": 3963,
+          "listed_count": 1,
+          "media_count": 188,
+          "tweet_count": 1914
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-06T05:35:19.000Z",
+        "description": "中国人。アニオタ＋ゲーマー＋ミリオタ。友達をたくさん作りたい。お願いだから政治の話はホントしないでください。",
+        "id": "1665955470371168256",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2104574549119431146",
+        "name": "小寻",
+        "pinned_tweet_id": "2103109820534358233",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1665955470371168256/1790096478",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102443128750006272/hxgBjtW3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 148,
+          "following_count": 327,
+          "like_count": 4096,
+          "listed_count": 2,
+          "media_count": 40,
+          "tweet_count": 466
+        },
+        "url": "",
+        "username": "tac56ak",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,523 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2105265352041177088",
+        "3_2105265356831068160",
+        "3_2105265362254389249",
+        "3_2105265369225236481"
+      ],
+      "media_source_tweet_id": [
+        "2105265374967337202",
+        "2105265374967337202",
+        "2105265374967337202",
+        "2105265374967337202"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2105593331858518400",
+    "created_at": "2026-10-01T09:39:05.000Z",
+    "display_text_range": [
+      0,
+      73
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-01T10:39:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2105593331858518400"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 49,
+          "start": 37,
+          "tag": "今月描いた絵を晒そうㅤ"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1997971203227840512",
+          "start": 3,
+          "username": "lH5Ob294g653071"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/LReFe80o47",
+          "end": 73,
+          "expanded_url": "https://x.com/lH5Ob294g653071/status/2105265374967337202/photo/1",
+          "media_key": "3_2105265352041177088",
+          "start": 50,
+          "url": "https://t.co/LReFe80o47"
+        },
+        {
+          "display_url": "pic.x.com/LReFe80o47",
+          "end": 73,
+          "expanded_url": "https://x.com/lH5Ob294g653071/status/2105265374967337202/photo/1",
+          "media_key": "3_2105265356831068160",
+          "start": 50,
+          "url": "https://t.co/LReFe80o47"
+        },
+        {
+          "display_url": "pic.x.com/LReFe80o47",
+          "end": 73,
+          "expanded_url": "https://x.com/lH5Ob294g653071/status/2105265374967337202/photo/1",
+          "media_key": "3_2105265362254389249",
+          "start": 50,
+          "url": "https://t.co/LReFe80o47"
+        },
+        {
+          "display_url": "pic.x.com/LReFe80o47",
+          "end": 73,
+          "expanded_url": "https://x.com/lH5Ob294g653071/status/2105265374967337202/photo/1",
+          "media_key": "3_2105265369225236481",
+          "start": 50,
+          "url": "https://t.co/LReFe80o47"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105593331858518400",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2105265352041177088"
+      },
+      {
+        "media_key": "3_2105265356831068160"
+      },
+      {
+        "media_key": "3_2105265362254389249"
+      },
+      {
+        "media_key": "3_2105265369225236481"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 71
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105265374967337202",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @lH5Ob294g653071: 9月もありがとうございました！\n#今月描いた絵を晒そうㅤ https://t.co/LReFe80o47"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1748,
+        "media_key": "3_2105265352041177088",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTdnrvpaIAAKx99.jpg",
+        "width": 1181
+      },
+      {
+        "height": 1748,
+        "media_key": "3_2105265356831068160",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTdnsBfaEAAyrNa.jpg",
+        "width": 1181
+      },
+      {
+        "height": 1748,
+        "media_key": "3_2105265362254389249",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTdnsVsbYAEc12S.jpg",
+        "width": 1181
+      },
+      {
+        "height": 1748,
+        "media_key": "3_2105265369225236481",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTdnsvqaEAEnrqw.jpg",
+        "width": 1181
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105265352041177088",
+            "3_2105265356831068160",
+            "3_2105265362254389249",
+            "3_2105265369225236481"
+          ],
+          "media_source_tweet_id": [
+            "2105265374967337202",
+            "2105265374967337202",
+            "2105265374967337202",
+            "2105265374967337202"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2105593331858518400",
+        "created_at": "2026-10-01T09:39:05.000Z",
+        "display_text_range": [
+          0,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T10:39:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105593331858518400"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 49,
+              "start": 37,
+              "tag": "今月描いた絵を晒そうㅤ"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1997971203227840512",
+              "start": 3,
+              "username": "lH5Ob294g653071"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/LReFe80o47",
+              "end": 73,
+              "expanded_url": "https://x.com/lH5Ob294g653071/status/2105265374967337202/photo/1",
+              "media_key": "3_2105265352041177088",
+              "start": 50,
+              "url": "https://t.co/LReFe80o47"
+            },
+            {
+              "display_url": "pic.x.com/LReFe80o47",
+              "end": 73,
+              "expanded_url": "https://x.com/lH5Ob294g653071/status/2105265374967337202/photo/1",
+              "media_key": "3_2105265356831068160",
+              "start": 50,
+              "url": "https://t.co/LReFe80o47"
+            },
+            {
+              "display_url": "pic.x.com/LReFe80o47",
+              "end": 73,
+              "expanded_url": "https://x.com/lH5Ob294g653071/status/2105265374967337202/photo/1",
+              "media_key": "3_2105265362254389249",
+              "start": 50,
+              "url": "https://t.co/LReFe80o47"
+            },
+            {
+              "display_url": "pic.x.com/LReFe80o47",
+              "end": 73,
+              "expanded_url": "https://x.com/lH5Ob294g653071/status/2105265374967337202/photo/1",
+              "media_key": "3_2105265369225236481",
+              "start": 50,
+              "url": "https://t.co/LReFe80o47"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105593331858518400",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2105265352041177088"
+          },
+          {
+            "media_key": "3_2105265356831068160"
+          },
+          {
+            "media_key": "3_2105265362254389249"
+          },
+          {
+            "media_key": "3_2105265369225236481"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 71
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105265374967337202",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @lH5Ob294g653071: 9月もありがとうございました！\n#今月描いた絵を晒そうㅤ https://t.co/LReFe80o47"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105265352041177088",
+            "3_2105265356831068160",
+            "3_2105265362254389249",
+            "3_2105265369225236481"
+          ]
+        },
+        "author_id": "1997971203227840512",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2105265374967337202",
+        "created_at": "2026-09-30T11:55:53.000Z",
+        "display_text_range": [
+          0,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-30T12:55:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105265374967337202"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 28,
+              "start": 16,
+              "tag": "今月描いた絵を晒そうㅤ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/LReFe80o47",
+              "end": 52,
+              "expanded_url": "https://x.com/lH5Ob294g653071/status/2105265374967337202/photo/1",
+              "media_key": "3_2105265352041177088",
+              "start": 29,
+              "url": "https://t.co/LReFe80o47"
+            },
+            {
+              "display_url": "pic.x.com/LReFe80o47",
+              "end": 52,
+              "expanded_url": "https://x.com/lH5Ob294g653071/status/2105265374967337202/photo/1",
+              "media_key": "3_2105265356831068160",
+              "start": 29,
+              "url": "https://t.co/LReFe80o47"
+            },
+            {
+              "display_url": "pic.x.com/LReFe80o47",
+              "end": 52,
+              "expanded_url": "https://x.com/lH5Ob294g653071/status/2105265374967337202/photo/1",
+              "media_key": "3_2105265362254389249",
+              "start": 29,
+              "url": "https://t.co/LReFe80o47"
+            },
+            {
+              "display_url": "pic.x.com/LReFe80o47",
+              "end": 52,
+              "expanded_url": "https://x.com/lH5Ob294g653071/status/2105265374967337202/photo/1",
+              "media_key": "3_2105265369225236481",
+              "start": 29,
+              "url": "https://t.co/LReFe80o47"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105265374967337202",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2105265352041177088"
+          },
+          {
+            "media_key": "3_2105265356831068160"
+          },
+          {
+            "media_key": "3_2105265362254389249"
+          },
+          {
+            "media_key": "3_2105265369225236481"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 73,
+          "impression_count": 5909,
+          "like_count": 753,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 71
+        },
+        "reply_settings": "everyone",
+        "text": "9月もありがとうございました！\n#今月描いた絵を晒そうㅤ https://t.co/LReFe80o47"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 38,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 110,
+                "start": 100,
+                "username": "adCa00414"
+              },
+              {
+                "end": 125,
+                "start": 115,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2105593331858518400",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102977624972853248/F1ibTcqF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1508,
+          "following_count": 723,
+          "like_count": 4359,
+          "listed_count": 1,
+          "media_count": 205,
+          "tweet_count": 2138
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-08T10:08:23.000Z",
+        "description": "絵を勉強中です。好きなもの描きます  無断使用❌️　   　ブルスカhttps://t.co/OMGOMcSTXm",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "bsky.app/profile/aohosi…",
+                "end": 57,
+                "expanded_url": "https://bsky.app/profile/aohosi07.bsky.social",
+                "start": 34,
+                "url": "https://t.co/OMGOMcSTXm"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/11907754…",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/119077545/illustrations",
+                "start": 0,
+                "url": "https://t.co/UMPFJcyjDG"
+              }
+            ]
+          }
+        },
+        "id": "1997971203227840512",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2105570294438174811",
+        "name": "アオほし",
+        "pinned_tweet_id": "2099840187346178080",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1997971203227840512/1789313920",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102777160541048832/9p0KHHbH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1853,
+          "following_count": 1822,
+          "like_count": 11458,
+          "listed_count": 18,
+          "media_count": 160,
+          "tweet_count": 1734
+        },
+        "url": "https://t.co/UMPFJcyjDG",
+        "username": "lH5Ob294g653071",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

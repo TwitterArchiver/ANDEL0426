@@ -1,0 +1,311 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2103179635345248256"
+      ],
+      "media_source_tweet_id": [
+        "2103179659084984543"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2103355303706390638",
+    "created_at": "2026-09-25T05:25:57.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-25T06:25:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2103355303706390638"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2018756636353953792",
+          "start": 3,
+          "username": "voidedsentience"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/QGvLlvJaDF",
+          "end": 44,
+          "expanded_url": "https://x.com/voidedsentience/status/2103179659084984543/photo/1",
+          "media_key": "3_2103179635345248256",
+          "start": 21,
+          "url": "https://t.co/QGvLlvJaDF"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2103355303706390638",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2103179635345248256"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 706
+    },
+    "referenced_tweets": [
+      {
+        "id": "2103179659084984543",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @voidedsentience: https://t.co/QGvLlvJaDF"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 899,
+        "media_key": "3_2103179635345248256",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HS_-vDeW0AAY8Qn.jpg",
+        "width": 1199
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2103179635345248256"
+          ],
+          "media_source_tweet_id": [
+            "2103179659084984543"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2103355303706390638",
+        "created_at": "2026-09-25T05:25:57.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-25T06:25:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2103355303706390638"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2018756636353953792",
+              "start": 3,
+              "username": "voidedsentience"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/QGvLlvJaDF",
+              "end": 44,
+              "expanded_url": "https://x.com/voidedsentience/status/2103179659084984543/photo/1",
+              "media_key": "3_2103179635345248256",
+              "start": 21,
+              "url": "https://t.co/QGvLlvJaDF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103355303706390638",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2103179635345248256"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 706
+        },
+        "referenced_tweets": [
+          {
+            "id": "2103179659084984543",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @voidedsentience: https://t.co/QGvLlvJaDF"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2103179635345248256"
+          ]
+        },
+        "author_id": "2018756636353953792",
+        "conversation_id": "2103179659084984543",
+        "created_at": "2026-09-24T17:48:00.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-24T18:48:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2103179659084984543"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/QGvLlvJaDF",
+              "end": 23,
+              "expanded_url": "https://x.com/voidedsentience/status/2103179659084984543/photo/1",
+              "media_key": "3_2103179635345248256",
+              "start": 0,
+              "url": "https://t.co/QGvLlvJaDF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103179659084984543",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2103179635345248256"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1303,
+          "impression_count": 56686,
+          "like_count": 9829,
+          "quote_count": 8,
+          "reply_count": 3,
+          "retweet_count": 706
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/QGvLlvJaDF"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜无性别烟鬼喵｜互fo\n日本語下手desu 好兄弟@yoruheartpath\n非眼熟私信只回口令\n🚪30 纯绿墙外不加v 非得加的话150\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 46,
+                "start": 32,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 92,
+                "start": 82,
+                "username": "adCa00414"
+              },
+              {
+                "end": 107,
+                "start": 97,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "海女美术大学",
+        "most_recent_tweet_id": "2103355303706390638",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102977624972853248/F1ibTcqF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1438,
+          "following_count": 582,
+          "like_count": 3503,
+          "listed_count": 1,
+          "media_count": 172,
+          "tweet_count": 1691
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-03T18:41:39.000Z",
+        "description": "In oppression lies salvation\nF21\nhttps://t.co/AmtLhZPSQS",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/+yJ2yfGdHvvliO…",
+                "end": 56,
+                "expanded_url": "https://t.me/+yJ2yfGdHvvliOGUy",
+                "start": 33,
+                "url": "https://t.co/AmtLhZPSQS"
+              }
+            ]
+          }
+        },
+        "id": "2018756636353953792",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2103200764634292317",
+        "name": "voidedsentience",
+        "pinned_tweet_id": "2064315307657699543",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2018756636353953792/1770153334",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2018758651293360129/m2mMtbLb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 545,
+          "following_count": 106,
+          "like_count": 5048,
+          "listed_count": 4,
+          "media_count": 1807,
+          "tweet_count": 6281
+        },
+        "url": "",
+        "username": "voidedsentience",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

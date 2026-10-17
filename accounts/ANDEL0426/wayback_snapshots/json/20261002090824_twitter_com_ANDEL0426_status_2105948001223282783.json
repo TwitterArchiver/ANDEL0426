@@ -1,0 +1,336 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2105606950348341248"
+      ],
+      "media_source_tweet_id": [
+        "2105606959147929808"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2105948001223282783",
+    "created_at": "2026-10-02T09:08:24.000Z",
+    "display_text_range": [
+      0,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-02T10:08:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2105948001223282783"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2011397208504184832",
+          "start": 3,
+          "username": "ussame114"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/KTs8opjVUf",
+          "end": 42,
+          "expanded_url": "https://x.com/ussame114/status/2105606959147929808/photo/1",
+          "media_key": "3_2105606950348341248",
+          "start": 19,
+          "url": "https://t.co/KTs8opjVUf"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105948001223282783",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2105606950348341248"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 292
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105606959147929808",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ussame114: 今すぐ https://t.co/KTs8opjVUf"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4093,
+        "media_key": "3_2105606950348341248",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTieXYgbQAAI1bh.jpg",
+        "width": 2894
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105606950348341248"
+          ],
+          "media_source_tweet_id": [
+            "2105606959147929808"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2105948001223282783",
+        "created_at": "2026-10-02T09:08:24.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T10:08:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105948001223282783"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2011397208504184832",
+              "start": 3,
+              "username": "ussame114"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/KTs8opjVUf",
+              "end": 42,
+              "expanded_url": "https://x.com/ussame114/status/2105606959147929808/photo/1",
+              "media_key": "3_2105606950348341248",
+              "start": 19,
+              "url": "https://t.co/KTs8opjVUf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105948001223282783",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2105606950348341248"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 292
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105606959147929808",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ussame114: 今すぐ https://t.co/KTs8opjVUf"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105606950348341248"
+          ]
+        },
+        "author_id": "2011397208504184832",
+        "conversation_id": "2105606959147929808",
+        "created_at": "2026-10-01T10:33:14.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T11:33:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105606959147929808"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/KTs8opjVUf",
+              "end": 27,
+              "expanded_url": "https://x.com/ussame114/status/2105606959147929808/photo/1",
+              "media_key": "3_2105606950348341248",
+              "start": 4,
+              "url": "https://t.co/KTs8opjVUf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105606959147929808",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2105606950348341248"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 227,
+          "impression_count": 26799,
+          "like_count": 3972,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 292
+        },
+        "reply_settings": "everyone",
+        "text": "今すぐ https://t.co/KTs8opjVUf"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 38,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 110,
+                "start": 100,
+                "username": "adCa00414"
+              },
+              {
+                "end": 125,
+                "start": 115,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2105948001223282783",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1521,
+          "following_count": 741,
+          "like_count": 4522,
+          "listed_count": 1,
+          "media_count": 220,
+          "tweet_count": 2223
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-14T11:17:19.000Z",
+        "description": "うっさめと申します ご依頼はXのDMまで。\nサブ作りました @ussame222\n\nSkeb(簡易)⇒ https://t.co/YD51jpyO7p\nSkeb(通常)⇒https://t.co/qOo6yqKNVT\n\nAI学習、無断転載、無断使用❌",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 30,
+                "username": "ussame222"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "skeb.jp/@ussame222",
+                "end": 75,
+                "expanded_url": "https://skeb.jp/@ussame222",
+                "start": 52,
+                "url": "https://t.co/YD51jpyO7p"
+              },
+              {
+                "display_url": "skeb.jp/@ussame114",
+                "end": 108,
+                "expanded_url": "https://skeb.jp/@ussame114",
+                "start": 85,
+                "url": "https://t.co/qOo6yqKNVT"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "marshmallow-qa.com/tydxojnccpzk6s…",
+                "end": 23,
+                "expanded_url": "https://marshmallow-qa.com/tydxojnccpzk6s3?t=fgsqdg&utm_medium=url_text&utm_source=promotion",
+                "start": 0,
+                "url": "https://t.co/zHRlUmJ801"
+              }
+            ]
+          }
+        },
+        "id": "2011397208504184832",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2105659127871717690",
+        "name": "ussame@Skeb募集中",
+        "pinned_tweet_id": "2103455475627065481",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2011397208504184832/1788511933",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2022997412005236736/PUTOz5aK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4540,
+          "following_count": 235,
+          "like_count": 5753,
+          "listed_count": 16,
+          "media_count": 195,
+          "tweet_count": 1125
+        },
+        "url": "https://t.co/zHRlUmJ801",
+        "username": "ussame114",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

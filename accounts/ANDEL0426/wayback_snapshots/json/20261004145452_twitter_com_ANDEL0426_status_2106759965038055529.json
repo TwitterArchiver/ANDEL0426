@@ -1,0 +1,359 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2106698054204289024"
+      ],
+      "media_source_tweet_id": [
+        "2106698145879163232"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2106759965038055529",
+    "created_at": "2026-10-04T14:54:52.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-04T15:54:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106759965038055529"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1289743752865562624",
+          "start": 3,
+          "username": "ahoahopopopo"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/XqCsIJDkTx",
+          "end": 41,
+          "expanded_url": "https://x.com/ahoahopopopo/status/2106698145879163232/photo/1",
+          "media_key": "3_2106698054204289024",
+          "start": 18,
+          "url": "https://t.co/XqCsIJDkTx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106759965038055529",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2106698054204289024"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 132
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106698145879163232",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ahoahopopopo: https://t.co/XqCsIJDkTx"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2106698054204289024",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTx-t_HacAAk9Rj.jpg",
+        "width": 1448
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106698054204289024"
+          ],
+          "media_source_tweet_id": [
+            "2106698145879163232"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2106759965038055529",
+        "created_at": "2026-10-04T14:54:52.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T15:54:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106759965038055529"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1289743752865562624",
+              "start": 3,
+              "username": "ahoahopopopo"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/XqCsIJDkTx",
+              "end": 41,
+              "expanded_url": "https://x.com/ahoahopopopo/status/2106698145879163232/photo/1",
+              "media_key": "3_2106698054204289024",
+              "start": 18,
+              "url": "https://t.co/XqCsIJDkTx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106759965038055529",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2106698054204289024"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 132
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106698145879163232",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ahoahopopopo: https://t.co/XqCsIJDkTx"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106698054204289024"
+          ]
+        },
+        "author_id": "1289743752865562624",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2106698145879163232",
+        "created_at": "2026-10-04T10:49:13.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T11:49:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106698145879163232"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/XqCsIJDkTx",
+              "end": 23,
+              "expanded_url": "https://x.com/ahoahopopopo/status/2106698145879163232/photo/1",
+              "media_key": "3_2106698054204289024",
+              "start": 0,
+              "url": "https://t.co/XqCsIJDkTx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106698145879163232",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2106698054204289024"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 100,
+          "impression_count": 8766,
+          "like_count": 1247,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 132
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/XqCsIJDkTx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 38,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 110,
+                "start": 100,
+                "username": "adCa00414"
+              },
+              {
+                "end": 125,
+                "start": 115,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2106759965038055529",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1546,
+          "following_count": 761,
+          "like_count": 4722,
+          "listed_count": 1,
+          "media_count": 228,
+          "tweet_count": 2336
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-08-02T02:04:21.000Z",
+        "description": "絵。 pixiv→ https://t.co/oHRQgRR6nw skeb→https://t.co/Wj72ON1Xzg",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/70169966",
+                "end": 33,
+                "expanded_url": "http://pixiv.net/users/70169966",
+                "start": 10,
+                "url": "https://t.co/oHRQgRR6nw"
+              },
+              {
+                "display_url": "skeb.jp/@ahoahopopopo",
+                "end": 62,
+                "expanded_url": "http://skeb.jp/@ahoahopopopo",
+                "start": 39,
+                "url": "https://t.co/Wj72ON1Xzg"
+              }
+            ]
+          }
+        },
+        "id": "1289743752865562624",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2106698145879163232",
+        "name": "ぽ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1289743752865562624/1625908947",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1429420854761312260/UkjSFZgV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12553,
+          "following_count": 67,
+          "like_count": 19850,
+          "listed_count": 106,
+          "media_count": 304,
+          "tweet_count": 308
+        },
+        "url": "",
+        "username": "ahoahopopopo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

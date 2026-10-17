@@ -1,0 +1,306 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107133699397701633"
+      ],
+      "media_source_tweet_id": [
+        "2107133754401779986"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2107316038253887559",
+    "created_at": "2026-10-06T03:44:30.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T04:44:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107316038253887559"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1187042065386917888",
+          "start": 3,
+          "username": "murase_133"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/5mAi9CrgTv",
+          "end": 41,
+          "expanded_url": "https://x.com/murase_133/status/2107133754401779986/photo/1",
+          "media_key": "3_2107133699397701633",
+          "start": 18,
+          "url": "https://t.co/5mAi9CrgTv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107316038253887559",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2107133699397701633"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 63
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107133754401779986",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @murase_133: 練 https://t.co/5mAi9CrgTv"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1020,
+        "media_key": "3_2107133699397701633",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT4K737a0AExVez.jpg",
+        "width": 1076
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107133699397701633"
+          ],
+          "media_source_tweet_id": [
+            "2107133754401779986"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2107316038253887559",
+        "created_at": "2026-10-06T03:44:30.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T04:44:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107316038253887559"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1187042065386917888",
+              "start": 3,
+              "username": "murase_133"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/5mAi9CrgTv",
+              "end": 41,
+              "expanded_url": "https://x.com/murase_133/status/2107133754401779986/photo/1",
+              "media_key": "3_2107133699397701633",
+              "start": 18,
+              "url": "https://t.co/5mAi9CrgTv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107316038253887559",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2107133699397701633"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 63
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107133754401779986",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @murase_133: 練 https://t.co/5mAi9CrgTv"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107133699397701633"
+          ]
+        },
+        "author_id": "1187042065386917888",
+        "conversation_id": "2107133754401779986",
+        "created_at": "2026-10-05T15:40:10.000Z",
+        "display_text_range": [
+          0,
+          1
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T16:40:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107133754401779986"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/5mAi9CrgTv",
+              "end": 25,
+              "expanded_url": "https://x.com/murase_133/status/2107133754401779986/photo/1",
+              "media_key": "3_2107133699397701633",
+              "start": 2,
+              "url": "https://t.co/5mAi9CrgTv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107133754401779986",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2107133699397701633"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 39,
+          "impression_count": 2967,
+          "like_count": 507,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 63
+        },
+        "reply_settings": "everyone",
+        "text": "練 https://t.co/5mAi9CrgTv"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n亲人@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 38,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 110,
+                "start": 98,
+                "username": "PoisonN8964"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2107316038253887559",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1573,
+          "following_count": 766,
+          "like_count": 4767,
+          "listed_count": 1,
+          "media_count": 237,
+          "tweet_count": 2410
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-10-23T16:24:26.000Z",
+        "description": "絵が好き✍一次創作と二次創作✍                                                                                        \n各種リンク🔗https://t.co/ajGbskUBW6🔗\nSkeb✎リクエスト募集中です。",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "lit.link/murase133",
+                "end": 133,
+                "expanded_url": "https://lit.link/murase133",
+                "start": 110,
+                "url": "https://t.co/ajGbskUBW6"
+              }
+            ]
+          }
+        },
+        "id": "1187042065386917888",
+        "is_identity_verified": false,
+        "location": "無断転載✖︎",
+        "most_recent_tweet_id": "2107133754401779986",
+        "name": "邨瀬𓆟",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1187042065386917888/1696291890",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1708998169210793984/zfzSLFDU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1059,
+          "following_count": 136,
+          "like_count": 4604,
+          "listed_count": 16,
+          "media_count": 925,
+          "tweet_count": 1873
+        },
+        "url": "",
+        "username": "murase_133",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

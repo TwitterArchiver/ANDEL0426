@@ -1,0 +1,476 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108000865529339904",
+        "3_2108000871690760193",
+        "3_2108000878317674496",
+        "3_2108000885678718976"
+      ],
+      "media_source_tweet_id": [
+        "2108000892515766356",
+        "2108000892515766356",
+        "2108000892515766356",
+        "2108000892515766356"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2108409728271548911",
+    "created_at": "2026-10-09T04:10:26.000Z",
+    "display_text_range": [
+      0,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-09T05:10:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108409728271548911"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1496182649400008707",
+          "start": 3,
+          "username": "nyaicore"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ydKttey98s",
+          "end": 37,
+          "expanded_url": "https://x.com/nyaicore/status/2108000892515766356/photo/1",
+          "media_key": "3_2108000865529339904",
+          "start": 14,
+          "url": "https://t.co/ydKttey98s"
+        },
+        {
+          "display_url": "pic.x.com/ydKttey98s",
+          "end": 37,
+          "expanded_url": "https://x.com/nyaicore/status/2108000892515766356/photo/1",
+          "media_key": "3_2108000871690760193",
+          "start": 14,
+          "url": "https://t.co/ydKttey98s"
+        },
+        {
+          "display_url": "pic.x.com/ydKttey98s",
+          "end": 37,
+          "expanded_url": "https://x.com/nyaicore/status/2108000892515766356/photo/1",
+          "media_key": "3_2108000878317674496",
+          "start": 14,
+          "url": "https://t.co/ydKttey98s"
+        },
+        {
+          "display_url": "pic.x.com/ydKttey98s",
+          "end": 37,
+          "expanded_url": "https://x.com/nyaicore/status/2108000892515766356/photo/1",
+          "media_key": "3_2108000885678718976",
+          "start": 14,
+          "url": "https://t.co/ydKttey98s"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108409728271548911",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2108000865529339904"
+      },
+      {
+        "media_key": "3_2108000871690760193"
+      },
+      {
+        "media_key": "3_2108000878317674496"
+      },
+      {
+        "media_key": "3_2108000885678718976"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 209
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108000892515766356",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @nyaicore: https://t.co/ydKttey98s"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3986,
+        "media_key": "3_2108000865529339904",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUEfnlgXoAAo_L6.jpg",
+        "width": 1264
+      },
+      {
+        "height": 3986,
+        "media_key": "3_2108000871690760193",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUEfn8dXcAE0Cb9.jpg",
+        "width": 1264
+      },
+      {
+        "height": 3986,
+        "media_key": "3_2108000878317674496",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUEfoVJWIAAFlAp.jpg",
+        "width": 1264
+      },
+      {
+        "height": 3986,
+        "media_key": "3_2108000885678718976",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUEfowkWwAAMNyc.jpg",
+        "width": 1264
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108000865529339904",
+            "3_2108000871690760193",
+            "3_2108000878317674496",
+            "3_2108000885678718976"
+          ],
+          "media_source_tweet_id": [
+            "2108000892515766356",
+            "2108000892515766356",
+            "2108000892515766356",
+            "2108000892515766356"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2108409728271548911",
+        "created_at": "2026-10-09T04:10:26.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T05:10:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108409728271548911"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1496182649400008707",
+              "start": 3,
+              "username": "nyaicore"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ydKttey98s",
+              "end": 37,
+              "expanded_url": "https://x.com/nyaicore/status/2108000892515766356/photo/1",
+              "media_key": "3_2108000865529339904",
+              "start": 14,
+              "url": "https://t.co/ydKttey98s"
+            },
+            {
+              "display_url": "pic.x.com/ydKttey98s",
+              "end": 37,
+              "expanded_url": "https://x.com/nyaicore/status/2108000892515766356/photo/1",
+              "media_key": "3_2108000871690760193",
+              "start": 14,
+              "url": "https://t.co/ydKttey98s"
+            },
+            {
+              "display_url": "pic.x.com/ydKttey98s",
+              "end": 37,
+              "expanded_url": "https://x.com/nyaicore/status/2108000892515766356/photo/1",
+              "media_key": "3_2108000878317674496",
+              "start": 14,
+              "url": "https://t.co/ydKttey98s"
+            },
+            {
+              "display_url": "pic.x.com/ydKttey98s",
+              "end": 37,
+              "expanded_url": "https://x.com/nyaicore/status/2108000892515766356/photo/1",
+              "media_key": "3_2108000885678718976",
+              "start": 14,
+              "url": "https://t.co/ydKttey98s"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108409728271548911",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2108000865529339904"
+          },
+          {
+            "media_key": "3_2108000871690760193"
+          },
+          {
+            "media_key": "3_2108000878317674496"
+          },
+          {
+            "media_key": "3_2108000885678718976"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 209
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108000892515766356",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @nyaicore: https://t.co/ydKttey98s"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108000865529339904",
+            "3_2108000871690760193",
+            "3_2108000878317674496",
+            "3_2108000885678718976"
+          ]
+        },
+        "author_id": "1496182649400008707",
+        "conversation_id": "2108000892515766356",
+        "created_at": "2026-10-08T01:05:52.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T02:05:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108000892515766356"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ydKttey98s",
+              "end": 23,
+              "expanded_url": "https://x.com/nyaicore/status/2108000892515766356/photo/1",
+              "media_key": "3_2108000865529339904",
+              "start": 0,
+              "url": "https://t.co/ydKttey98s"
+            },
+            {
+              "display_url": "pic.x.com/ydKttey98s",
+              "end": 23,
+              "expanded_url": "https://x.com/nyaicore/status/2108000892515766356/photo/1",
+              "media_key": "3_2108000871690760193",
+              "start": 0,
+              "url": "https://t.co/ydKttey98s"
+            },
+            {
+              "display_url": "pic.x.com/ydKttey98s",
+              "end": 23,
+              "expanded_url": "https://x.com/nyaicore/status/2108000892515766356/photo/1",
+              "media_key": "3_2108000878317674496",
+              "start": 0,
+              "url": "https://t.co/ydKttey98s"
+            },
+            {
+              "display_url": "pic.x.com/ydKttey98s",
+              "end": 23,
+              "expanded_url": "https://x.com/nyaicore/status/2108000892515766356/photo/1",
+              "media_key": "3_2108000885678718976",
+              "start": 0,
+              "url": "https://t.co/ydKttey98s"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108000892515766356",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2108000865529339904"
+          },
+          {
+            "media_key": "3_2108000871690760193"
+          },
+          {
+            "media_key": "3_2108000878317674496"
+          },
+          {
+            "media_key": "3_2108000885678718976"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 286,
+          "impression_count": 24332,
+          "like_count": 3151,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 209
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/ydKttey98s"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n亲人@PoisonN8964\n我老婆我宝宝@hanhanboy_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 38,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 82,
+                "start": 70,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 100,
+                "start": 89,
+                "username": "hanhanboy_"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2108409728271548911",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1652,
+          "following_count": 806,
+          "like_count": 4947,
+          "listed_count": 1,
+          "media_count": 241,
+          "tweet_count": 2536
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-02-22T17:58:47.000Z",
+        "description": ":¨·.·¨: shapeshifting eldritch catgirl • artist ꒰ ☠️🔪 ꒱\n ☠︎︎ ┆ designs: @cherricries ♱ @littlecorpsee\n`· . 𖤐 ₊ ꒰ #nyaicore ꒱ ₊ 𖤐 alt: @nyaxore",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 122,
+                "start": 113,
+                "tag": "nyaicore"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 84,
+                "start": 72,
+                "username": "cherricries"
+              },
+              {
+                "end": 101,
+                "start": 87,
+                "username": "littlecorpsee"
+              },
+              {
+                "end": 142,
+                "start": 134,
+                "username": "nyaxore"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "nyami.uwu.ai",
+                "end": 23,
+                "expanded_url": "https://nyami.uwu.ai",
+                "start": 0,
+                "url": "https://t.co/kkmND1jR8j"
+              }
+            ]
+          }
+        },
+        "id": "1496182649400008707",
+        "is_identity_verified": false,
+        "location": "i & b: BansheeIso",
+        "most_recent_tweet_id": "2108339845206565080",
+        "name": "nyami ♡",
+        "pinned_tweet_id": "2004945528854052990",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1496182649400008707/1791187467",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107957571063615488/ek8xehL6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 44312,
+          "following_count": 982,
+          "like_count": 19637,
+          "listed_count": 106,
+          "media_count": 806,
+          "tweet_count": 11987
+        },
+        "url": "https://t.co/kkmND1jR8j",
+        "username": "nyaicore",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,331 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108758102602575872"
+      ],
+      "media_source_tweet_id": [
+        "2108758159028605253"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2108771870896263550",
+    "created_at": "2026-10-10T04:09:27.000Z",
+    "display_text_range": [
+      0,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T05:09:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108771870896263550"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1349333335680577537",
+          "start": 3,
+          "username": "chuhaibane"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/qNrtyYu3sJ",
+          "end": 42,
+          "expanded_url": "https://x.com/chuhaibane/status/2108758159028605253/photo/1",
+          "media_key": "3_2108758102602575872",
+          "start": 19,
+          "url": "https://t.co/qNrtyYu3sJ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108771870896263550",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2108758102602575872"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 45
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108758159028605253",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @chuhaibane: 貪欲 https://t.co/qNrtyYu3sJ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2984,
+        "media_key": "3_2108758102602575872",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUPQUlbacAAZiaX.jpg",
+        "width": 2393
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108758102602575872"
+          ],
+          "media_source_tweet_id": [
+            "2108758159028605253"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2108771870896263550",
+        "created_at": "2026-10-10T04:09:27.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T05:09:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108771870896263550"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1349333335680577537",
+              "start": 3,
+              "username": "chuhaibane"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/qNrtyYu3sJ",
+              "end": 42,
+              "expanded_url": "https://x.com/chuhaibane/status/2108758159028605253/photo/1",
+              "media_key": "3_2108758102602575872",
+              "start": 19,
+              "url": "https://t.co/qNrtyYu3sJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108771870896263550",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2108758102602575872"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 45
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108758159028605253",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @chuhaibane: 貪欲 https://t.co/qNrtyYu3sJ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108758102602575872"
+          ]
+        },
+        "author_id": "1349333335680577537",
+        "conversation_id": "2108758159028605253",
+        "created_at": "2026-10-10T03:14:58.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T04:14:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108758159028605253"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/qNrtyYu3sJ",
+              "end": 26,
+              "expanded_url": "https://x.com/chuhaibane/status/2108758159028605253/photo/1",
+              "media_key": "3_2108758102602575872",
+              "start": 3,
+              "url": "https://t.co/qNrtyYu3sJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108758159028605253",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2108758102602575872"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 49,
+          "impression_count": 2230,
+          "like_count": 407,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 45
+        },
+        "reply_settings": "everyone",
+        "text": "貪欲 https://t.co/qNrtyYu3sJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n自拍都是高p和本人线下无联系\n亲人@PoisonN8964\n@yaniko3301",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 42,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 66,
+                "start": 55,
+                "username": "yaniko3301"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2108771870896263550",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1659,
+          "following_count": 837,
+          "like_count": 5028,
+          "listed_count": 1,
+          "media_count": 244,
+          "tweet_count": 2593
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-01-13T12:37:18.000Z",
+        "description": "イラストレーター・ご依頼はDMかメールでお願いします。｜chuhaibane@gmail.com\n【ご依頼詳細】https://t.co/TQz6say6Ya\n【skeb】https://t.co/B7YPSAwhUe\n【fanbox】https://t.co/Fp9qQVDQ8m",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "lit.link/chuhaibane",
+                "end": 79,
+                "expanded_url": "https://lit.link/chuhaibane",
+                "start": 56,
+                "url": "https://t.co/TQz6say6Ya"
+              },
+              {
+                "display_url": "skeb.jp/@chuhaibane",
+                "end": 109,
+                "expanded_url": "http://skeb.jp/@chuhaibane",
+                "start": 86,
+                "url": "https://t.co/B7YPSAwhUe"
+              },
+              {
+                "display_url": "chuhaibane.fanbox.cc",
+                "end": 141,
+                "expanded_url": "https://chuhaibane.fanbox.cc/",
+                "start": 118,
+                "url": "https://t.co/Fp9qQVDQ8m"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/34813201",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/34813201",
+                "start": 0,
+                "url": "https://t.co/gS3XZzhtBL"
+              }
+            ]
+          }
+        },
+        "id": "1349333335680577537",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108758159028605253",
+        "name": "灰羽衷",
+        "pinned_tweet_id": "2105631954402177233",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1349333335680577537/1730172431",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1780786919921872896/apdd2tTw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 41149,
+          "following_count": 239,
+          "like_count": 3327,
+          "listed_count": 265,
+          "media_count": 998,
+          "tweet_count": 1021
+        },
+        "url": "https://t.co/gS3XZzhtBL",
+        "username": "chuhaibane",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

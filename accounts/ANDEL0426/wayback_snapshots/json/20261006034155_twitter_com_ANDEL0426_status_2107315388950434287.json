@@ -1,0 +1,325 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107089846271705088"
+      ],
+      "media_source_tweet_id": [
+        "2107089852403781900"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2107315388950434287",
+    "created_at": "2026-10-06T03:41:55.000Z",
+    "display_text_range": [
+      0,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T04:41:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107315388950434287"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1625504621748944897",
+          "start": 3,
+          "username": "2__83n"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/pDJ4Q4EphE",
+          "end": 52,
+          "expanded_url": "https://x.com/2__83n/status/2107089852403781900/photo/1",
+          "media_key": "3_2107089846271705088",
+          "start": 29,
+          "url": "https://t.co/pDJ4Q4EphE"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107315388950434287",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2107089846271705088"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 123
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107089852403781900",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "following",
+    "text": "RT @2__83n: 寄稿させていただきましたよん🩵💙 https://t.co/pDJ4Q4EphE"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2107089846271705088",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT3jDSTbgAAADjT.jpg",
+        "width": 1451
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107089846271705088"
+          ],
+          "media_source_tweet_id": [
+            "2107089852403781900"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2107315388950434287",
+        "created_at": "2026-10-06T03:41:55.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T04:41:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107315388950434287"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1625504621748944897",
+              "start": 3,
+              "username": "2__83n"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/pDJ4Q4EphE",
+              "end": 52,
+              "expanded_url": "https://x.com/2__83n/status/2107089852403781900/photo/1",
+              "media_key": "3_2107089846271705088",
+              "start": 29,
+              "url": "https://t.co/pDJ4Q4EphE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107315388950434287",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2107089846271705088"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 123
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107089852403781900",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "following",
+        "text": "RT @2__83n: 寄稿させていただきましたよん🩵💙 https://t.co/pDJ4Q4EphE"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107089846271705088"
+          ]
+        },
+        "author_id": "1625504621748944897",
+        "conversation_id": "2107089852403781900",
+        "created_at": "2026-10-05T12:45:43.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T13:45:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107089852403781900"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/pDJ4Q4EphE",
+              "end": 40,
+              "expanded_url": "https://x.com/2__83n/status/2107089852403781900/photo/1",
+              "media_key": "3_2107089846271705088",
+              "start": 17,
+              "url": "https://t.co/pDJ4Q4EphE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107089852403781900",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2107089846271705088"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 111,
+          "impression_count": 10428,
+          "like_count": 1005,
+          "quote_count": 2,
+          "reply_count": 0,
+          "retweet_count": 123
+        },
+        "reply_settings": "following",
+        "text": "寄稿させていただきましたよん🩵💙 https://t.co/pDJ4Q4EphE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n亲人@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 38,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 110,
+                "start": 98,
+                "username": "PoisonN8964"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2107315388950434287",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1573,
+          "following_count": 766,
+          "like_count": 4760,
+          "listed_count": 1,
+          "media_count": 237,
+          "tweet_count": 2404
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-02-14T14:38:21.000Z",
+        "description": "74(ﾅｼ) ✧ お仕事募集中 ✧ 𝒾𝒸ℴ𝓃 ｲﾂﾂｶﾄﾞ様 ✧ 𝒽ℯ𝒶𝒹ℯ𝓇 ﾐﾁｰﾙ様 ✧ 💌 283n74@gmail.com ✧ ご依頼用相談フォーム▷ https://t.co/pDK4YTepVA ✧ https://t.co/GKmN2r4zML",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "x.gd/xQqS7",
+                "end": 104,
+                "expanded_url": "https://x.gd/xQqS7",
+                "start": 81,
+                "url": "https://t.co/pDK4YTepVA"
+              },
+              {
+                "display_url": "lit.link/283n74",
+                "end": 130,
+                "expanded_url": "https://lit.link/283n74",
+                "start": 107,
+                "url": "https://t.co/GKmN2r4zML"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "skeb.jp/@2__83n",
+                "end": 23,
+                "expanded_url": "http://skeb.jp/@2__83n",
+                "start": 0,
+                "url": "https://t.co/uVrrFxfiCR"
+              }
+            ]
+          }
+        },
+        "id": "1625504621748944897",
+        "is_identity_verified": false,
+        "location": "会社員",
+        "most_recent_tweet_id": "2107310189418561762",
+        "name": "74",
+        "pinned_tweet_id": "2103112566956577238",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1625504621748944897/1751196355",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1955279155874172928/RB2499Ig_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3850,
+          "following_count": 76,
+          "like_count": 9788,
+          "listed_count": 42,
+          "media_count": 50,
+          "tweet_count": 2915
+        },
+        "url": "https://t.co/uVrrFxfiCR",
+        "username": "2__83n",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

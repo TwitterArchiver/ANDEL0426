@@ -1,0 +1,249 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2105343650146431035",
+    "created_at": "2026-09-30T17:33:51.000Z",
+    "display_text_range": [
+      12,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-30T18:33:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2105350426703098151"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2101498602766077952",
+          "start": 0,
+          "username": "Box3_jilil"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105350426703098151",
+    "in_reply_to_user_id": "2101498602766077952",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105343650146431035",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Box3_jilil 其实可以永ai跑的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2105343650146431035",
+        "created_at": "2026-09-30T17:33:51.000Z",
+        "display_text_range": [
+          12,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-30T18:33:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105350426703098151"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2101498602766077952",
+              "start": 0,
+              "username": "Box3_jilil"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105350426703098151",
+        "in_reply_to_user_id": "2101498602766077952",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105343650146431035",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Box3_jilil 其实可以永ai跑的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2101498602766077952",
+        "conversation_id": "2105343650146431035",
+        "created_at": "2026-09-30T17:06:56.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-30T18:06:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105343650146431035"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2105343650146431035",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 193,
+          "like_count": 12,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我辛辛苦苦写的申诉词你就秒拒\nmsk窝巢腻冯"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜无性别认同\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 48,
+                "start": 34,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 106,
+                "start": 96,
+                "username": "adCa00414"
+              },
+              {
+                "end": 121,
+                "start": 111,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2105350426703098151",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102977624972853248/F1ibTcqF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1490,
+          "following_count": 700,
+          "like_count": 4203,
+          "listed_count": 1,
+          "media_count": 200,
+          "tweet_count": 2044
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-20T02:31:57.000Z",
+        "description": "🩵泥嚎(⁠・⁠∀⁠・⁠)🩷我是小盒子🤍无证含糖（暂时断糖）🩷生产日期 2012.4.6🩵\n这个号关注我的都会回关，可以和小盒子聊天喵\n大盒子：@Box3_ji",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 79,
+                "start": 71,
+                "username": "Box3_ji"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com/Box3_ji",
+                "end": 23,
+                "expanded_url": "https://x.com/Box3_ji",
+                "start": 0,
+                "url": "https://t.co/GR4eLNlNDm"
+              }
+            ]
+          }
+        },
+        "id": "2101498602766077952",
+        "is_identity_verified": false,
+        "location": "粉丝的心里🩵🩷🤍",
+        "most_recent_tweet_id": "2105348603464364121",
+        "name": "lilBox🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2101956147934798127",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2101498602766077952/1789872242",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101501392825528320/yX7RB4Dk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 507,
+          "following_count": 438,
+          "like_count": 45,
+          "listed_count": 1,
+          "media_count": 28,
+          "tweet_count": 221
+        },
+        "url": "https://t.co/GR4eLNlNDm",
+        "username": "Box3_jilil",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

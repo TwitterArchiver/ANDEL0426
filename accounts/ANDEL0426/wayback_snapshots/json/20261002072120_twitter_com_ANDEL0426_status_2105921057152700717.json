@@ -1,0 +1,311 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2105593239181070336"
+      ],
+      "media_source_tweet_id": [
+        "2105593244411416637"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2105921057152700717",
+    "created_at": "2026-10-02T07:21:20.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-02T08:21:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2105921057152700717"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1922572063136686080",
+          "start": 3,
+          "username": "Tya_514"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/0suDWl7kyc",
+          "end": 44,
+          "expanded_url": "https://x.com/Tya_514/status/2105593244411416637/photo/1",
+          "media_key": "3_2105593239181070336",
+          "start": 21,
+          "url": "https://t.co/0suDWl7kyc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105921057152700717",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2105593239181070336"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 177
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105593244411416637",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "mentionedUsers",
+    "text": "RT @Tya_514: 孤影悄然の妖怪 https://t.co/0suDWl7kyc"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2105593239181070336",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTiR5SbaEAA_1-d.jpg",
+        "width": 1462
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105593239181070336"
+          ],
+          "media_source_tweet_id": [
+            "2105593244411416637"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2105921057152700717",
+        "created_at": "2026-10-02T07:21:20.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T08:21:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105921057152700717"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1922572063136686080",
+              "start": 3,
+              "username": "Tya_514"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/0suDWl7kyc",
+              "end": 44,
+              "expanded_url": "https://x.com/Tya_514/status/2105593244411416637/photo/1",
+              "media_key": "3_2105593239181070336",
+              "start": 21,
+              "url": "https://t.co/0suDWl7kyc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105921057152700717",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2105593239181070336"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 177
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105593244411416637",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "mentionedUsers",
+        "text": "RT @Tya_514: 孤影悄然の妖怪 https://t.co/0suDWl7kyc"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105593239181070336"
+          ]
+        },
+        "author_id": "1922572063136686080",
+        "conversation_id": "2105593244411416637",
+        "created_at": "2026-10-01T09:38:44.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T10:38:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105593244411416637"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/0suDWl7kyc",
+              "end": 31,
+              "expanded_url": "https://x.com/Tya_514/status/2105593244411416637/photo/1",
+              "media_key": "3_2105593239181070336",
+              "start": 8,
+              "url": "https://t.co/0suDWl7kyc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105593244411416637",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2105593239181070336"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 133,
+          "impression_count": 8187,
+          "like_count": 1424,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 177
+        },
+        "reply_settings": "mentionedUsers",
+        "text": "孤影悄然の妖怪 https://t.co/0suDWl7kyc"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 38,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 110,
+                "start": 100,
+                "username": "adCa00414"
+              },
+              {
+                "end": 125,
+                "start": 115,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2105921068460552488",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1520,
+          "following_count": 740,
+          "like_count": 4493,
+          "listed_count": 1,
+          "media_count": 215,
+          "tweet_count": 2206
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-14T08:38:57.000Z",
+        "description": "捧（ささげ）です",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/123152940",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/123152940",
+                "start": 0,
+                "url": "https://t.co/Gj1g8qTaLZ"
+              }
+            ]
+          }
+        },
+        "id": "1922572063136686080",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2105782727681458507",
+        "name": "捧@秋例【け38ab】",
+        "pinned_tweet_id": "2103403313962295666",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1922572063136686080/1784401002",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078554039051333632/ffgufB8p_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4653,
+          "following_count": 12,
+          "like_count": 978,
+          "listed_count": 27,
+          "media_count": 89,
+          "tweet_count": 114
+        },
+        "url": "https://t.co/Gj1g8qTaLZ",
+        "username": "Tya_514",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

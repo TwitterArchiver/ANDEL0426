@@ -1,0 +1,345 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2105221489637371904"
+      ],
+      "media_source_tweet_id": [
+        "2105221497346564153"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2105569031067697605",
+    "created_at": "2026-10-01T08:02:31.000Z",
+    "display_text_range": [
+      0,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-01T09:02:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2105569031067697605"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 22,
+          "start": 16,
+          "tag": "自撮り界隈"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1854915067994841088",
+          "start": 3,
+          "username": "chiinaku11"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/zWNkFF27Ch",
+          "end": 46,
+          "expanded_url": "https://x.com/chiinaku11/status/2105221497346564153/photo/1",
+          "media_key": "3_2105221489637371904",
+          "start": 23,
+          "url": "https://t.co/zWNkFF27Ch"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105569031067697605",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2105221489637371904"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 51
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105221497346564153",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @chiinaku11: #自撮り界隈 https://t.co/zWNkFF27Ch"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2105221489637371904",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTc_yndasAAz2Mj.jpg",
+        "width": 2036
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105221489637371904"
+          ],
+          "media_source_tweet_id": [
+            "2105221497346564153"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2105569031067697605",
+        "created_at": "2026-10-01T08:02:31.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T09:02:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105569031067697605"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 22,
+              "start": 16,
+              "tag": "自撮り界隈"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1854915067994841088",
+              "start": 3,
+              "username": "chiinaku11"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/zWNkFF27Ch",
+              "end": 46,
+              "expanded_url": "https://x.com/chiinaku11/status/2105221497346564153/photo/1",
+              "media_key": "3_2105221489637371904",
+              "start": 23,
+              "url": "https://t.co/zWNkFF27Ch"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105569031067697605",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2105221489637371904"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 51
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105221497346564153",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @chiinaku11: #自撮り界隈 https://t.co/zWNkFF27Ch"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105221489637371904"
+          ]
+        },
+        "author_id": "1854915067994841088",
+        "conversation_id": "2105221497346564153",
+        "created_at": "2026-09-30T09:01:32.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-30T10:01:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105221497346564153"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 6,
+              "start": 0,
+              "tag": "自撮り界隈"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/zWNkFF27Ch",
+              "end": 30,
+              "expanded_url": "https://x.com/chiinaku11/status/2105221497346564153/photo/1",
+              "media_key": "3_2105221489637371904",
+              "start": 7,
+              "url": "https://t.co/zWNkFF27Ch"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105221497346564153",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2105221489637371904"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 88,
+          "impression_count": 17022,
+          "like_count": 1677,
+          "quote_count": 2,
+          "reply_count": 1,
+          "retweet_count": 51
+        },
+        "reply_settings": "everyone",
+        "text": "#自撮り界隈 https://t.co/zWNkFF27Ch"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 38,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 110,
+                "start": 100,
+                "username": "adCa00414"
+              },
+              {
+                "end": 125,
+                "start": 115,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2105569031067697605",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102977624972853248/F1ibTcqF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1506,
+          "following_count": 717,
+          "like_count": 4340,
+          "listed_count": 1,
+          "media_count": 205,
+          "tweet_count": 2126
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-11-08T15:53:35.000Z",
+        "description": "｜性格は悪いが善良だ｜旦那様 ＠_yQi4｜裏垢 @lukalukacry",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 15,
+                "username": "_yQi4"
+              },
+              {
+                "end": 37,
+                "start": 25,
+                "username": "lukalukacry"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/crycry92872",
+                "end": 23,
+                "expanded_url": "https://ngl.link/crycry92872",
+                "start": 0,
+                "url": "https://t.co/hRTe26VoVn"
+              }
+            ]
+          }
+        },
+        "id": "1854915067994841088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2105221497346564153",
+        "name": "泣",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1854915067994841088/1776222454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095188214260854785/DzLYhr-p_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2699,
+          "following_count": 136,
+          "like_count": 1387,
+          "listed_count": 5,
+          "media_count": 123,
+          "tweet_count": 2617
+        },
+        "url": "https://t.co/hRTe26VoVn",
+        "username": "chiinaku11",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

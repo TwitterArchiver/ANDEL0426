@@ -1,0 +1,423 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2103800091471704064"
+      ],
+      "media_source_tweet_id": [
+        "2103800119061811646"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      }
+    ],
+    "conversation_id": "2103826063591915702",
+    "created_at": "2026-09-26T12:36:35.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-26T13:36:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2103826063591915702"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1521319326221217792",
+          "start": 3,
+          "username": "W178_"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/IIwtAfz1ei",
+          "end": 43,
+          "expanded_url": "https://x.com/W178_/status/2103800119061811646/photo/1",
+          "media_key": "3_2103800091471704064",
+          "start": 20,
+          "url": "https://t.co/IIwtAfz1ei"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2103826063591915702",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2103800091471704064"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 114
+    },
+    "referenced_tweets": [
+      {
+        "id": "2103800119061811646",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @W178_: 奴隷コスプレ永琳 https://t.co/IIwtAfz1ei"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2004,
+        "media_key": "3_2103800091471704064",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTIzCWqa8AAlzlj.jpg",
+        "width": 1586
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2103800091471704064"
+          ],
+          "media_source_tweet_id": [
+            "2103800119061811646"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2103826063591915702",
+        "created_at": "2026-09-26T12:36:35.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-26T13:36:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2103826063591915702"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1521319326221217792",
+              "start": 3,
+              "username": "W178_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/IIwtAfz1ei",
+              "end": 43,
+              "expanded_url": "https://x.com/W178_/status/2103800119061811646/photo/1",
+              "media_key": "3_2103800091471704064",
+              "start": 20,
+              "url": "https://t.co/IIwtAfz1ei"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103826063591915702",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2103800091471704064"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 114
+        },
+        "referenced_tweets": [
+          {
+            "id": "2103800119061811646",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @W178_: 奴隷コスプレ永琳 https://t.co/IIwtAfz1ei"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2103800091471704064"
+          ]
+        },
+        "author_id": "1521319326221217792",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2103800119061811646",
+        "created_at": "2026-09-26T10:53:29.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-26T11:53:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2103800119061811646"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/IIwtAfz1ei",
+              "end": 32,
+              "expanded_url": "https://x.com/W178_/status/2103800119061811646/photo/1",
+              "media_key": "3_2103800091471704064",
+              "start": 9,
+              "url": "https://t.co/IIwtAfz1ei"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103800119061811646",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2103800091471704064"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 129,
+          "impression_count": 4931,
+          "like_count": 749,
+          "quote_count": 1,
+          "reply_count": 5,
+          "retweet_count": 114
+        },
+        "reply_settings": "everyone",
+        "text": "奴隷コスプレ永琳 https://t.co/IIwtAfz1ei"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜无性别烟鬼喵｜互fo\n日本語下手desu 好兄弟@yoruheartpath\n非眼熟私信只回口令\n🚪30 纯绿墙外不加v 非得加的话150\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 46,
+                "start": 32,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 92,
+                "start": 82,
+                "username": "adCa00414"
+              },
+              {
+                "end": 107,
+                "start": 97,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "海女美术大学",
+        "most_recent_tweet_id": "2103826063591915702",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102977624972853248/F1ibTcqF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1456,
+          "following_count": 620,
+          "like_count": 3738,
+          "listed_count": 1,
+          "media_count": 181,
+          "tweet_count": 1802
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-05-03T02:43:09.000Z",
+        "description": "",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "skeb.jp/@w178",
+                "end": 23,
+                "expanded_url": "https://skeb.jp/@w178",
+                "start": 0,
+                "url": "https://t.co/pMuCAQ35lU"
+              }
+            ]
+          }
+        },
+        "id": "1521319326221217792",
+        "is_identity_verified": false,
+        "location": "w178maguro@gmail.com",
+        "most_recent_tweet_id": "2103804814757134527",
+        "name": "き26a わーっ",
+        "pinned_tweet_id": "2100518881811116264",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1521319326221217792/1729656300",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1784550659649634304/l6yrLOtk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 20014,
+          "following_count": 16,
+          "like_count": 3994,
+          "listed_count": 98,
+          "media_count": 402,
+          "tweet_count": 1397
+        },
+        "url": "https://t.co/pMuCAQ35lU",
+        "username": "W178_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

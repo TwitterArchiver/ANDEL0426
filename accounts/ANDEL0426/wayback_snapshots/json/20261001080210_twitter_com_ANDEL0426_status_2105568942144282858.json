@@ -1,0 +1,330 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2105246751540355073"
+      ],
+      "media_source_tweet_id": [
+        "2105246822281482344"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2105568942144282858",
+    "created_at": "2026-10-01T08:02:10.000Z",
+    "display_text_range": [
+      0,
+      60
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-01T09:02:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2105568942144282858"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 19,
+          "start": 13,
+          "tag": "初音ミクㅤ"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1140204144625455107",
+          "start": 3,
+          "username": "mcore_8"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/sG5qYcVCuy",
+          "end": 60,
+          "expanded_url": "https://x.com/mcore_8/status/2105246822281482344/photo/1",
+          "media_key": "3_2105246751540355073",
+          "start": 37,
+          "url": "https://t.co/sG5qYcVCuy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105568942144282858",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2105246751540355073"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 209
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105246822281482344",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @mcore_8: #初音ミクㅤ \nM:毛量多くてやんなっちゃう。 https://t.co/sG5qYcVCuy"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2105246751540355073",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTdWxDYboAEBvFp.jpg",
+        "width": 2045
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105246751540355073"
+          ],
+          "media_source_tweet_id": [
+            "2105246822281482344"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2105568942144282858",
+        "created_at": "2026-10-01T08:02:10.000Z",
+        "display_text_range": [
+          0,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T09:02:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105568942144282858"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 19,
+              "start": 13,
+              "tag": "初音ミクㅤ"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1140204144625455107",
+              "start": 3,
+              "username": "mcore_8"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/sG5qYcVCuy",
+              "end": 60,
+              "expanded_url": "https://x.com/mcore_8/status/2105246822281482344/photo/1",
+              "media_key": "3_2105246751540355073",
+              "start": 37,
+              "url": "https://t.co/sG5qYcVCuy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105568942144282858",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2105246751540355073"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 209
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105246822281482344",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @mcore_8: #初音ミクㅤ \nM:毛量多くてやんなっちゃう。 https://t.co/sG5qYcVCuy"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105246751540355073"
+          ]
+        },
+        "author_id": "1140204144625455107",
+        "conversation_id": "2105246822281482344",
+        "created_at": "2026-09-30T10:42:10.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-30T11:42:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105246822281482344"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 6,
+              "start": 0,
+              "tag": "初音ミクㅤ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/sG5qYcVCuy",
+              "end": 47,
+              "expanded_url": "https://x.com/mcore_8/status/2105246822281482344/photo/1",
+              "media_key": "3_2105246751540355073",
+              "start": 24,
+              "url": "https://t.co/sG5qYcVCuy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105246822281482344",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2105246751540355073"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 467,
+          "impression_count": 19925,
+          "like_count": 2884,
+          "quote_count": 3,
+          "reply_count": 2,
+          "retweet_count": 209
+        },
+        "reply_settings": "everyone",
+        "text": "#初音ミクㅤ \nM:毛量多くてやんなっちゃう。 https://t.co/sG5qYcVCuy"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 38,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 110,
+                "start": 100,
+                "username": "adCa00414"
+              },
+              {
+                "end": 125,
+                "start": 115,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2105568942144282858",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102977624972853248/F1ibTcqF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1506,
+          "following_count": 715,
+          "like_count": 4337,
+          "listed_count": 1,
+          "media_count": 205,
+          "tweet_count": 2123
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-06-16T10:27:06.000Z",
+        "description": "contact➡️ mcore734@gmail.com\nJPN/ENG/KR⭕️\n\nCOMMISSION➡️ @myucore",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 64,
+                "start": 56,
+                "username": "myucore"
+              }
+            ]
+          }
+        },
+        "id": "1140204144625455107",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2105454949937406397",
+        "name": "メ",
+        "pinned_tweet_id": "1867468645821268463",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1140204144625455107/1747632428",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104189028807639040/j7WQ7aN0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 22072,
+          "following_count": 13,
+          "like_count": 10789,
+          "listed_count": 84,
+          "media_count": 66,
+          "tweet_count": 4229
+        },
+        "url": "",
+        "username": "mcore_8",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

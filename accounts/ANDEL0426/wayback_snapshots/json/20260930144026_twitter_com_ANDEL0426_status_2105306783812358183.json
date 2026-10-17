@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2105179007918731354",
+    "created_at": "2026-09-30T14:40:26.000Z",
+    "display_text_range": [
+      11,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-30T15:40:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2105306783812358183"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1901633821696483329",
+          "start": 0,
+          "username": "even12694"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105306783812358183",
+    "in_reply_to_user_id": "1901633821696483329",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105179007918731354",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@even12694 对面没给转账急哭了发推蛐蛐的小猪妞一个呀"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 303,
+        "media_key": "3_2105178756285657088",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTcY7NUa8AAEas_.png",
+        "width": 371
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2105179007918731354",
+        "created_at": "2026-09-30T14:40:26.000Z",
+        "display_text_range": [
+          11,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-30T15:40:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105306783812358183"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1901633821696483329",
+              "start": 0,
+              "username": "even12694"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105306783812358183",
+        "in_reply_to_user_id": "1901633821696483329",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105179007918731354",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@even12694 对面没给转账急哭了发推蛐蛐的小猪妞一个呀"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105178756285657088"
+          ]
+        },
+        "author_id": "1901633821696483329",
+        "conversation_id": "2105179007918731354",
+        "created_at": "2026-09-30T06:12:42.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-30T07:12:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105179007918731354"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/yg74a4k8pt",
+              "end": 46,
+              "expanded_url": "https://x.com/even12694/status/2105179007918731354/photo/1",
+              "media_key": "3_2105178756285657088",
+              "start": 23,
+              "url": "https://t.co/yg74a4k8pt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105179007918731354",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2105178756285657088"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 22,
+          "impression_count": 129617,
+          "like_count": 990,
+          "quote_count": 24,
+          "reply_count": 265,
+          "retweet_count": 13
+        },
+        "reply_settings": "everyone",
+        "text": "有人懂这种聊天内容吗，聊了之后心情糟糕一百倍 https://t.co/yg74a4k8pt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜无性别认同\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 48,
+                "start": 34,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 106,
+                "start": 96,
+                "username": "adCa00414"
+              },
+              {
+                "end": 121,
+                "start": 111,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2105306783812358183",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102977624972853248/F1ibTcqF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1484,
+          "following_count": 698,
+          "like_count": 4175,
+          "listed_count": 1,
+          "media_count": 199,
+          "tweet_count": 2020
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-17T13:57:08.000Z",
+        "description": "ᜊ( ' ⩊ '𖦹)ᜊ",
+        "id": "1901633821696483329",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2105295790772293972",
+        "name": "ZzGG",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1901633821696483329/1776282402",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058918434734272512/iwQSERnD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 136,
+          "following_count": 46,
+          "like_count": 5706,
+          "listed_count": 0,
+          "media_count": 68,
+          "tweet_count": 1957
+        },
+        "url": "",
+        "username": "even12694",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,457 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2106344913017409536",
+        "3_2106344912967073792",
+        "3_2106344912950325250",
+        "3_2106344912954552321"
+      ],
+      "media_source_tweet_id": [
+        "2106344918285468144",
+        "2106344918285468144",
+        "2106344918285468144",
+        "2106344918285468144"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2106624566428889462",
+    "created_at": "2026-10-04T05:56:50.000Z",
+    "display_text_range": [
+      0,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-04T06:56:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106624566428889462"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 26,
+          "start": 21,
+          "tag": "カロガド"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2054903145675845632",
+          "start": 3,
+          "username": "lauren_cos95187"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/1qoKdNdMfX",
+          "end": 50,
+          "expanded_url": "https://x.com/lauren_cos95187/status/2106344918285468144/photo/1",
+          "media_key": "3_2106344913017409536",
+          "start": 27,
+          "url": "https://t.co/1qoKdNdMfX"
+        },
+        {
+          "display_url": "pic.x.com/1qoKdNdMfX",
+          "end": 50,
+          "expanded_url": "https://x.com/lauren_cos95187/status/2106344918285468144/photo/1",
+          "media_key": "3_2106344912967073792",
+          "start": 27,
+          "url": "https://t.co/1qoKdNdMfX"
+        },
+        {
+          "display_url": "pic.x.com/1qoKdNdMfX",
+          "end": 50,
+          "expanded_url": "https://x.com/lauren_cos95187/status/2106344918285468144/photo/1",
+          "media_key": "3_2106344912950325250",
+          "start": 27,
+          "url": "https://t.co/1qoKdNdMfX"
+        },
+        {
+          "display_url": "pic.x.com/1qoKdNdMfX",
+          "end": 50,
+          "expanded_url": "https://x.com/lauren_cos95187/status/2106344918285468144/photo/1",
+          "media_key": "3_2106344912954552321",
+          "start": 27,
+          "url": "https://t.co/1qoKdNdMfX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106624566428889462",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2106344913017409536"
+      },
+      {
+        "media_key": "3_2106344912967073792"
+      },
+      {
+        "media_key": "3_2106344912950325250"
+      },
+      {
+        "media_key": "3_2106344912954552321"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1234
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106344918285468144",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "following",
+    "text": "RT @lauren_cos95187: #カロガド https://t.co/1qoKdNdMfX"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1685,
+        "media_key": "3_2106344913017409536",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTs9idrakAAPJId.jpg",
+        "width": 640
+      },
+      {
+        "height": 1685,
+        "media_key": "3_2106344912967073792",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTs9idfagAAiUtk.jpg",
+        "width": 640
+      },
+      {
+        "height": 1685,
+        "media_key": "3_2106344912950325250",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTs9idba8AI_HDt.jpg",
+        "width": 640
+      },
+      {
+        "height": 1685,
+        "media_key": "3_2106344912954552321",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTs9idcbcAEKA3Y.jpg",
+        "width": 640
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106344913017409536",
+            "3_2106344912967073792",
+            "3_2106344912950325250",
+            "3_2106344912954552321"
+          ],
+          "media_source_tweet_id": [
+            "2106344918285468144",
+            "2106344918285468144",
+            "2106344918285468144",
+            "2106344918285468144"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2106624566428889462",
+        "created_at": "2026-10-04T05:56:50.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T06:56:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106624566428889462"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 26,
+              "start": 21,
+              "tag": "カロガド"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2054903145675845632",
+              "start": 3,
+              "username": "lauren_cos95187"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/1qoKdNdMfX",
+              "end": 50,
+              "expanded_url": "https://x.com/lauren_cos95187/status/2106344918285468144/photo/1",
+              "media_key": "3_2106344913017409536",
+              "start": 27,
+              "url": "https://t.co/1qoKdNdMfX"
+            },
+            {
+              "display_url": "pic.x.com/1qoKdNdMfX",
+              "end": 50,
+              "expanded_url": "https://x.com/lauren_cos95187/status/2106344918285468144/photo/1",
+              "media_key": "3_2106344912967073792",
+              "start": 27,
+              "url": "https://t.co/1qoKdNdMfX"
+            },
+            {
+              "display_url": "pic.x.com/1qoKdNdMfX",
+              "end": 50,
+              "expanded_url": "https://x.com/lauren_cos95187/status/2106344918285468144/photo/1",
+              "media_key": "3_2106344912950325250",
+              "start": 27,
+              "url": "https://t.co/1qoKdNdMfX"
+            },
+            {
+              "display_url": "pic.x.com/1qoKdNdMfX",
+              "end": 50,
+              "expanded_url": "https://x.com/lauren_cos95187/status/2106344918285468144/photo/1",
+              "media_key": "3_2106344912954552321",
+              "start": 27,
+              "url": "https://t.co/1qoKdNdMfX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106624566428889462",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2106344913017409536"
+          },
+          {
+            "media_key": "3_2106344912967073792"
+          },
+          {
+            "media_key": "3_2106344912950325250"
+          },
+          {
+            "media_key": "3_2106344912954552321"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1234
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106344918285468144",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "following",
+        "text": "RT @lauren_cos95187: #カロガド https://t.co/1qoKdNdMfX"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106344913017409536",
+            "3_2106344912967073792",
+            "3_2106344912950325250",
+            "3_2106344912954552321"
+          ]
+        },
+        "author_id": "2054903145675845632",
+        "conversation_id": "2106344918285468144",
+        "created_at": "2026-10-03T11:25:37.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T12:25:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106344918285468144"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 5,
+              "start": 0,
+              "tag": "カロガド"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/1qoKdNdMfX",
+              "end": 29,
+              "expanded_url": "https://x.com/lauren_cos95187/status/2106344918285468144/photo/1",
+              "media_key": "3_2106344913017409536",
+              "start": 6,
+              "url": "https://t.co/1qoKdNdMfX"
+            },
+            {
+              "display_url": "pic.x.com/1qoKdNdMfX",
+              "end": 29,
+              "expanded_url": "https://x.com/lauren_cos95187/status/2106344918285468144/photo/1",
+              "media_key": "3_2106344912967073792",
+              "start": 6,
+              "url": "https://t.co/1qoKdNdMfX"
+            },
+            {
+              "display_url": "pic.x.com/1qoKdNdMfX",
+              "end": 29,
+              "expanded_url": "https://x.com/lauren_cos95187/status/2106344918285468144/photo/1",
+              "media_key": "3_2106344912950325250",
+              "start": 6,
+              "url": "https://t.co/1qoKdNdMfX"
+            },
+            {
+              "display_url": "pic.x.com/1qoKdNdMfX",
+              "end": 29,
+              "expanded_url": "https://x.com/lauren_cos95187/status/2106344918285468144/photo/1",
+              "media_key": "3_2106344912954552321",
+              "start": 6,
+              "url": "https://t.co/1qoKdNdMfX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106344918285468144",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2106344913017409536"
+          },
+          {
+            "media_key": "3_2106344912967073792"
+          },
+          {
+            "media_key": "3_2106344912950325250"
+          },
+          {
+            "media_key": "3_2106344912954552321"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 951,
+          "impression_count": 103364,
+          "like_count": 13501,
+          "quote_count": 24,
+          "reply_count": 0,
+          "retweet_count": 1234
+        },
+        "reply_settings": "following",
+        "text": "#カロガド https://t.co/1qoKdNdMfX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 38,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 110,
+                "start": 100,
+                "username": "adCa00414"
+              },
+              {
+                "end": 125,
+                "start": 115,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2106624566428889462",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1543,
+          "following_count": 752,
+          "like_count": 4700,
+          "listed_count": 1,
+          "media_count": 229,
+          "tweet_count": 2324
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-14T12:34:46.000Z",
+        "description": "好きなものを描く/通知OFF🔕",
+        "id": "2054903145675845632",
+        "is_identity_verified": false,
+        "location": "20↑",
+        "most_recent_tweet_id": "2106344918285468144",
+        "name": "𝙉𝙞𝙥𝙖",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054903145675845632/1790671147",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104146301315403776/U8Cg721u_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2597,
+          "following_count": 3,
+          "like_count": 25,
+          "listed_count": 8,
+          "media_count": 17,
+          "tweet_count": 19
+        },
+        "url": "",
+        "username": "lauren_cos95187",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

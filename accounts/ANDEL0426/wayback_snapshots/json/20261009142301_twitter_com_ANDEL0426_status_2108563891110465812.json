@@ -1,0 +1,358 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108174871318700032",
+        "3_2108174871318663168"
+      ],
+      "media_source_tweet_id": [
+        "2108174877404606576",
+        "2108174877404606576"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2108563891110465812",
+    "created_at": "2026-10-09T14:23:01.000Z",
+    "display_text_range": [
+      0,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-09T15:23:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108563891110465812"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1979389665804455940",
+          "start": 3,
+          "username": "sui_cos0415"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/e1ufmssyss",
+          "end": 48,
+          "expanded_url": "https://x.com/sui_cos0415/status/2108174877404606576/photo/1",
+          "media_key": "3_2108174871318700032",
+          "start": 25,
+          "url": "https://t.co/e1ufmssyss"
+        },
+        {
+          "display_url": "pic.x.com/e1ufmssyss",
+          "end": 48,
+          "expanded_url": "https://x.com/sui_cos0415/status/2108174877404606576/photo/1",
+          "media_key": "3_2108174871318663168",
+          "start": 25,
+          "url": "https://t.co/e1ufmssyss"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108563891110465812",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2108174871318700032"
+      },
+      {
+        "media_key": "3_2108174871318663168"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 29
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108174877404606576",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @sui_cos0415: レミフラまとめ https://t.co/e1ufmssyss"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2108174871318700032",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUG94DlbIAA1E2G.jpg",
+        "width": 1588
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2108174871318663168",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUG94DlakAAlhlt.jpg",
+        "width": 1588
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108174871318700032",
+            "3_2108174871318663168"
+          ],
+          "media_source_tweet_id": [
+            "2108174877404606576",
+            "2108174877404606576"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2108563891110465812",
+        "created_at": "2026-10-09T14:23:01.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T15:23:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108563891110465812"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1979389665804455940",
+              "start": 3,
+              "username": "sui_cos0415"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/e1ufmssyss",
+              "end": 48,
+              "expanded_url": "https://x.com/sui_cos0415/status/2108174877404606576/photo/1",
+              "media_key": "3_2108174871318700032",
+              "start": 25,
+              "url": "https://t.co/e1ufmssyss"
+            },
+            {
+              "display_url": "pic.x.com/e1ufmssyss",
+              "end": 48,
+              "expanded_url": "https://x.com/sui_cos0415/status/2108174877404606576/photo/1",
+              "media_key": "3_2108174871318663168",
+              "start": 25,
+              "url": "https://t.co/e1ufmssyss"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108563891110465812",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2108174871318700032"
+          },
+          {
+            "media_key": "3_2108174871318663168"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 29
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108174877404606576",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @sui_cos0415: レミフラまとめ https://t.co/e1ufmssyss"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108174871318700032",
+            "3_2108174871318663168"
+          ]
+        },
+        "author_id": "1979389665804455940",
+        "conversation_id": "2108174877404606576",
+        "created_at": "2026-10-08T12:37:13.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T13:37:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108174877404606576"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/e1ufmssyss",
+              "end": 31,
+              "expanded_url": "https://x.com/sui_cos0415/status/2108174877404606576/photo/1",
+              "media_key": "3_2108174871318700032",
+              "start": 8,
+              "url": "https://t.co/e1ufmssyss"
+            },
+            {
+              "display_url": "pic.x.com/e1ufmssyss",
+              "end": 31,
+              "expanded_url": "https://x.com/sui_cos0415/status/2108174877404606576/photo/1",
+              "media_key": "3_2108174871318663168",
+              "start": 8,
+              "url": "https://t.co/e1ufmssyss"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108174877404606576",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2108174871318700032"
+          },
+          {
+            "media_key": "3_2108174871318663168"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 36,
+          "impression_count": 4254,
+          "like_count": 400,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 29
+        },
+        "reply_settings": "everyone",
+        "text": "レミフラまとめ https://t.co/e1ufmssyss"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n亲人@PoisonN8964\n我老婆我宝宝@hanhanboy_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 38,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 82,
+                "start": 70,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 100,
+                "start": 89,
+                "username": "hanhanboy_"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2108563891110465812",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1657,
+          "following_count": 818,
+          "like_count": 4966,
+          "listed_count": 1,
+          "media_count": 241,
+          "tweet_count": 2553
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-18T03:31:05.000Z",
+        "description": "sui\nhttps://t.co/EaskaLDEpm",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "lit.link/sui_cos0415",
+                "end": 27,
+                "expanded_url": "https://lit.link/sui_cos0415",
+                "start": 4,
+                "url": "https://t.co/EaskaLDEpm"
+              }
+            ]
+          }
+        },
+        "id": "1979389665804455940",
+        "is_identity_verified": false,
+        "location": "lit.link確認必須‼︎",
+        "most_recent_tweet_id": "2108531056005796079",
+        "name": "H₂O",
+        "pinned_tweet_id": "2092252610904670439",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1979389665804455940/1785601946",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092492407611011072/WgWEJq5W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1406,
+          "following_count": 126,
+          "like_count": 4899,
+          "listed_count": 11,
+          "media_count": 277,
+          "tweet_count": 2382
+        },
+        "url": "",
+        "username": "sui_cos0415",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
