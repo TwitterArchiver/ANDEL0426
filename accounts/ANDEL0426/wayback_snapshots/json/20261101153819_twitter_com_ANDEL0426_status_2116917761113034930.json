@@ -1,0 +1,312 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2116471764897406976"
+      ],
+      "media_source_tweet_id": [
+        "2116471770928889901"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2116917761113034930",
+    "created_at": "2026-11-01T15:38:19.000Z",
+    "display_text_range": [
+      0,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T16:38:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116917761113034930"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "972325862455431168",
+          "start": 3,
+          "username": "ss_yuetsu"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/UqLUrE83FM",
+          "end": 40,
+          "expanded_url": "https://x.com/ss_yuetsu/status/2116471770928889901/photo/1",
+          "media_key": "3_2116471764897406976",
+          "start": 17,
+          "url": "https://t.co/UqLUrE83FM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116917761113034930",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2116471764897406976"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1284
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116471770928889901",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ss_yuetsu: 🩸 https://t.co/UqLUrE83FM"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2116471764897406976",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV8320vaoAAvCBs.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116471764897406976"
+          ],
+          "media_source_tweet_id": [
+            "2116471770928889901"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2116917761113034930",
+        "created_at": "2026-11-01T15:38:19.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T16:38:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116917761113034930"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "972325862455431168",
+              "start": 3,
+              "username": "ss_yuetsu"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/UqLUrE83FM",
+              "end": 40,
+              "expanded_url": "https://x.com/ss_yuetsu/status/2116471770928889901/photo/1",
+              "media_key": "3_2116471764897406976",
+              "start": 17,
+              "url": "https://t.co/UqLUrE83FM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116917761113034930",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2116471764897406976"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1284
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116471770928889901",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ss_yuetsu: 🩸 https://t.co/UqLUrE83FM"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116471764897406976"
+          ]
+        },
+        "author_id": "972325862455431168",
+        "conversation_id": "2116471770928889901",
+        "created_at": "2026-10-31T10:06:06.000Z",
+        "display_text_range": [
+          0,
+          1
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T11:06:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116471770928889901"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/UqLUrE83FM",
+              "end": 25,
+              "expanded_url": "https://x.com/ss_yuetsu/status/2116471770928889901/photo/1",
+              "media_key": "3_2116471764897406976",
+              "start": 2,
+              "url": "https://t.co/UqLUrE83FM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116471770928889901",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2116471764897406976"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7680,
+          "impression_count": 436118,
+          "like_count": 48900,
+          "quote_count": 60,
+          "reply_count": 106,
+          "retweet_count": 1284
+        },
+        "reply_settings": "everyone",
+        "text": "🩸 https://t.co/UqLUrE83FM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "2010.4｜烟蛆｜互fo｜ftx｜高p\n永远爱男朋友\n🚪100纯绿不➕v\n性别为猫\n里账@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 45,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2116917761113034930",
+        "name": "A(*´∇｀*)D",
+        "pinned_tweet_id": "2111578493209468938",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2115,
+          "following_count": 1061,
+          "like_count": 6837,
+          "listed_count": 1,
+          "media_count": 377,
+          "tweet_count": 3653
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-03-10T04:18:45.000Z",
+        "description": "香港のコスプレイヤー。日本語が下手ですみません。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "syuetsu.store/links/",
+                "end": 23,
+                "expanded_url": "https://syuetsu.store/links/",
+                "start": 0,
+                "url": "https://t.co/N24MwJ9gne"
+              }
+            ]
+          }
+        },
+        "id": "972325862455431168",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116864462573703227",
+        "name": "絲🕸️",
+        "pinned_tweet_id": "1834169263575499181",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/972325862455431168/1730471194",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1563033108558925824/1SSs29dA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 559113,
+          "following_count": 1606,
+          "like_count": 187745,
+          "listed_count": 1983,
+          "media_count": 1512,
+          "tweet_count": 5212
+        },
+        "url": "https://t.co/N24MwJ9gne",
+        "username": "ss_yuetsu",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

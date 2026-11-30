@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112403370510348288",
+        "3_2112403370577375232",
+        "3_2112403370535464960"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2112403379460919344",
+    "created_at": "2026-10-20T04:39:46.000Z",
+    "display_text_range": [
+      0,
+      0
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T05:39:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112403379460919344"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/VPCHFvzdWx",
+          "end": 23,
+          "expanded_url": "https://x.com/ANDEL0426/status/2112403379460919344/photo/1",
+          "media_key": "3_2112403370510348288",
+          "start": 0,
+          "url": "https://t.co/VPCHFvzdWx"
+        },
+        {
+          "display_url": "pic.x.com/VPCHFvzdWx",
+          "end": 23,
+          "expanded_url": "https://x.com/ANDEL0426/status/2112403379460919344/photo/1",
+          "media_key": "3_2112403370577375232",
+          "start": 0,
+          "url": "https://t.co/VPCHFvzdWx"
+        },
+        {
+          "display_url": "pic.x.com/VPCHFvzdWx",
+          "end": 23,
+          "expanded_url": "https://x.com/ANDEL0426/status/2112403379460919344/photo/1",
+          "media_key": "3_2112403370535464960",
+          "start": 0,
+          "url": "https://t.co/VPCHFvzdWx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112403379460919344",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2112403370510348288"
+      },
+      {
+        "media_key": "3_2112403370577375232"
+      },
+      {
+        "media_key": "3_2112403370535464960"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "https://t.co/VPCHFvzdWx"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2112403370510348288",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVDDrGmbcAAsCUU.jpg",
+        "width": 944
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2112403370577375232",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVDDrG2aMAAsDgm.jpg",
+        "width": 944
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2112403370535464960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVDDrGsasAARqF7.jpg",
+        "width": 944
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112403370510348288",
+            "3_2112403370577375232",
+            "3_2112403370535464960"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2112403379460919344",
+        "created_at": "2026-10-20T04:39:46.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T05:39:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112403379460919344"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/VPCHFvzdWx",
+              "end": 23,
+              "expanded_url": "https://x.com/ANDEL0426/status/2112403379460919344/photo/1",
+              "media_key": "3_2112403370510348288",
+              "start": 0,
+              "url": "https://t.co/VPCHFvzdWx"
+            },
+            {
+              "display_url": "pic.x.com/VPCHFvzdWx",
+              "end": 23,
+              "expanded_url": "https://x.com/ANDEL0426/status/2112403379460919344/photo/1",
+              "media_key": "3_2112403370577375232",
+              "start": 0,
+              "url": "https://t.co/VPCHFvzdWx"
+            },
+            {
+              "display_url": "pic.x.com/VPCHFvzdWx",
+              "end": 23,
+              "expanded_url": "https://x.com/ANDEL0426/status/2112403379460919344/photo/1",
+              "media_key": "3_2112403370535464960",
+              "start": 0,
+              "url": "https://t.co/VPCHFvzdWx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112403379460919344",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2112403370510348288"
+          },
+          {
+            "media_key": "3_2112403370577375232"
+          },
+          {
+            "media_key": "3_2112403370535464960"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/VPCHFvzdWx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "2010.4｜烟蛆｜互fo｜ftx｜高p\n推=记事本 啥都发\n非单 永远爱对象\n🚪50 没有v 过了给你唱歌\n小烟@yaniko3301",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 57,
+                "username": "yaniko3301"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2112403379460919344",
+        "name": "A(*´∇｀*)D",
+        "pinned_tweet_id": "2111578493209468938",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2066,
+          "following_count": 1008,
+          "like_count": 6270,
+          "listed_count": 1,
+          "media_count": 323,
+          "tweet_count": 3344
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

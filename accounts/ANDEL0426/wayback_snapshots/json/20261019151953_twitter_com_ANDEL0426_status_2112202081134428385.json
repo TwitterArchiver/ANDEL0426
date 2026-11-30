@@ -1,0 +1,284 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2111846047895203892",
+    "created_at": "2026-10-19T15:19:53.000Z",
+    "display_text_range": [
+      17,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T16:19:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112202081134428385"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2079818716184010753",
+          "start": 0,
+          "username": "fifteen0105ting"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112202081134428385",
+    "in_reply_to_user_id": "2079818716184010753",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112199550324625472",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@fifteen0105ting 我他妈笑死了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2670,
+        "media_key": "3_2112199535707512832",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVAKSWyXYAAQLR0.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2111846047895203892",
+        "created_at": "2026-10-19T15:19:53.000Z",
+        "display_text_range": [
+          17,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T16:19:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112202081134428385"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2079818716184010753",
+              "start": 0,
+              "username": "fifteen0105ting"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112202081134428385",
+        "in_reply_to_user_id": "2079818716184010753",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112199550324625472",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@fifteen0105ting 我他妈笑死了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112199535707512832"
+          ]
+        },
+        "author_id": "2079818716184010753",
+        "conversation_id": "2111846047895203892",
+        "created_at": "2026-10-19T15:09:50.000Z",
+        "display_text_range": [
+          11,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T16:09:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112199550324625472"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1782410129012670464",
+              "start": 0,
+              "username": "ANDEL0426"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/oWgTBoqV8M",
+              "end": 46,
+              "expanded_url": "https://x.com/fifteen0105ting/status/2112199550324625472/photo/1",
+              "media_key": "3_2112199535707512832",
+              "start": 23,
+              "url": "https://t.co/oWgTBoqV8M"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112199550324625472",
+        "in_reply_to_user_id": "1782410129012670464",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112199535707512832"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111846047895203892",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ANDEL0426 这人咋到处让别人踩他。 https://t.co/oWgTBoqV8M"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "2010.4｜烟蛆｜互fo｜ftx｜高p\n推=记事本 啥都发\n非单 永远爱对象\n🚪50 没有v 过了给你唱歌\n小烟@yaniko3301",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 57,
+                "username": "yaniko3301"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2112202081134428385",
+        "name": "A(*´∇｀*)D",
+        "pinned_tweet_id": "2111578493209468938",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2057,
+          "following_count": 1008,
+          "like_count": 6252,
+          "listed_count": 1,
+          "media_count": 322,
+          "tweet_count": 3335
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-22T06:41:53.000Z",
+        "description": "10后的一个小女孩。不要问是不是真的10后了，我真的是……\n纯绿🚪52   防丢！@JashaElmford",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 41,
+                "username": "JashaElmford"
+              }
+            ]
+          }
+        },
+        "id": "2079818716184010753",
+        "is_identity_verified": false,
+        "location": "昼与夜交界处",
+        "most_recent_tweet_id": "2112199811323584790",
+        "name": "昼与夜",
+        "pinned_tweet_id": "2110002560241119251",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2079818716184010753/1790776190",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105294047678255104/Hi7LQA8N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2160,
+          "following_count": 38,
+          "like_count": 1849,
+          "listed_count": 3,
+          "media_count": 110,
+          "tweet_count": 1014
+        },
+        "url": "",
+        "username": "fifteen0105ting",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

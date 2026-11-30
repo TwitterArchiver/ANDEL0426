@@ -1,0 +1,266 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2110025645141242234",
+    "created_at": "2026-10-13T15:19:05.000Z",
+    "display_text_range": [
+      9,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T16:19:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110027552928764255"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2062055352762613760",
+          "start": 0,
+          "username": "Kylegpj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110027552928764255",
+    "in_reply_to_user_id": "2062055352762613760",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110027427540087201",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Kylegpj 这个怕是有点痛哦"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1098,
+        "media_key": "3_2110027413019410432",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUhSwLNbwAA_2U3.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2110025645141242234",
+        "created_at": "2026-10-13T15:19:05.000Z",
+        "display_text_range": [
+          9,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T16:19:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110027552928764255"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2062055352762613760",
+              "start": 0,
+              "username": "Kylegpj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110027552928764255",
+        "in_reply_to_user_id": "2062055352762613760",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110027427540087201",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Kylegpj 这个怕是有点痛哦"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110027413019410432"
+          ]
+        },
+        "author_id": "2062055352762613760",
+        "conversation_id": "2110025645141242234",
+        "created_at": "2026-10-13T15:18:35.000Z",
+        "display_text_range": [
+          11,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T16:18:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110027427540087201"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1782410129012670464",
+              "start": 0,
+              "username": "ANDEL0426"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/mMcW41bSIF",
+              "end": 53,
+              "expanded_url": "https://x.com/Kylegpj/status/2110027427540087201/photo/1",
+              "media_key": "3_2110027413019410432",
+              "start": 30,
+              "url": "https://t.co/mMcW41bSIF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110027427540087201",
+        "in_reply_to_user_id": "1782410129012670464",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110027413019410432"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110025645141242234",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ANDEL0426 老吴哦内个内个内个内个内个内个内个哈 https://t.co/mMcW41bSIF"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n自拍都是高p和本人线下无联系\n亲人@PoisonN8964\n@yaniko3301",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 42,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 66,
+                "start": 55,
+                "username": "yaniko3301"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2110027552928764255",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1667,
+          "following_count": 869,
+          "like_count": 5235,
+          "listed_count": 1,
+          "media_count": 251,
+          "tweet_count": 2701
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-03T06:19:30.000Z",
+        "description": "",
+        "id": "2062055352762613760",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2110027427540087201",
+        "name": "Kyle",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2062055352762613760/1780469863",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093259206187155456/nZPcTeek_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9,
+          "following_count": 19,
+          "like_count": 174,
+          "listed_count": 0,
+          "media_count": 15,
+          "tweet_count": 126
+        },
+        "url": "",
+        "username": "Kylegpj",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

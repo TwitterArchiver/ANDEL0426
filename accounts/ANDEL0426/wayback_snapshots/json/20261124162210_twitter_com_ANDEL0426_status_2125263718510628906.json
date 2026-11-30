@@ -1,0 +1,285 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2125257930819907663",
+    "created_at": "2026-11-24T16:22:10.000Z",
+    "display_text_range": [
+      21,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T17:22:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125263718510628906"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1595598903835074560",
+          "start": 0,
+          "username": "wxbacc"
+        },
+        {
+          "end": 20,
+          "id": "2108577112571727872",
+          "start": 8,
+          "username": "6_Yk7mA0_4d"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125263718510628906",
+    "in_reply_to_user_id": "1595598903835074560",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125261503964340495",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@wxbacc @6_Yk7mA0_4d 是呢"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2125257930819907663",
+        "created_at": "2026-11-24T16:22:10.000Z",
+        "display_text_range": [
+          21,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T17:22:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125263718510628906"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1595598903835074560",
+              "start": 0,
+              "username": "wxbacc"
+            },
+            {
+              "end": 20,
+              "id": "2108577112571727872",
+              "start": 8,
+              "username": "6_Yk7mA0_4d"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125263718510628906",
+        "in_reply_to_user_id": "1595598903835074560",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125261503964340495",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wxbacc @6_Yk7mA0_4d 是呢"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1595598903835074560",
+        "conversation_id": "2125257930819907663",
+        "created_at": "2026-11-24T16:13:22.000Z",
+        "display_text_range": [
+          24,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T17:13:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125261503964340495"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1782410129012670464",
+              "start": 0,
+              "username": "ANDEL0426"
+            },
+            {
+              "end": 23,
+              "id": "2108577112571727872",
+              "start": 11,
+              "username": "6_Yk7mA0_4d"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125261503964340495",
+        "in_reply_to_user_id": "1782410129012670464",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125257930819907663",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ANDEL0426 @6_Yk7mA0_4d 老大的分身"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "出去\n里@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 4,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2125263718510628906",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2323,
+          "following_count": 1074,
+          "like_count": 7494,
+          "listed_count": 1,
+          "media_count": 440,
+          "tweet_count": 4029
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-11-24T02:03:56.000Z",
+        "description": "",
+        "id": "1595598903835074560",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA",
+        "most_recent_tweet_id": "2125261503964340495",
+        "name": "accelerator",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109604603960733696/bflK3AIL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4,
+          "following_count": 55,
+          "like_count": 31,
+          "listed_count": 1,
+          "media_count": 7,
+          "tweet_count": 199
+        },
+        "url": "",
+        "username": "wxbacc",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-09T15:17:30.000Z",
+        "description": "死ね",
+        "id": "2108577112571727872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122311486668440063",
+        "name": "雪山　氷見子",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2108577112571727872/1795535782",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125257484067868673/T8d6lPLG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 45,
+          "following_count": 0,
+          "like_count": 0,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 1
+        },
+        "url": "",
+        "username": "6_Yk7mA0_4d",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

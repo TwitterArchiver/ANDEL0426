@@ -1,0 +1,244 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2111073608785355168",
+    "created_at": "2026-10-16T13:06:32.000Z",
+    "display_text_range": [
+      17,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T14:06:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111081356495360176"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1966987715590893568",
+          "start": 0,
+          "username": "xiwangyujuewang"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111081356495360176",
+    "in_reply_to_user_id": "1966987715590893568",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111073608785355168",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xiwangyujuewang 揉揉"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2111073608785355168",
+        "created_at": "2026-10-16T13:06:32.000Z",
+        "display_text_range": [
+          17,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T14:06:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111081356495360176"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1966987715590893568",
+              "start": 0,
+              "username": "xiwangyujuewang"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111081356495360176",
+        "in_reply_to_user_id": "1966987715590893568",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111073608785355168",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xiwangyujuewang 揉揉"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1966987715590893568",
+        "conversation_id": "2111073608785355168",
+        "created_at": "2026-10-16T12:35:44.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T13:35:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111073608785355168"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2111073608785355168",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 77,
+          "like_count": 10,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "耳机带多了 耳朵疼😵‍💫"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx｜高p\n推=记事本 啥都发\n纯绿聊天🚪50\n里@PoisonN8964\n小烟@yaniko3301",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 53,
+                "start": 41,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 67,
+                "start": 56,
+                "username": "yaniko3301"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrkez"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2111081356495360176",
+        "name": "A(*´꒳`*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1814,
+          "following_count": 936,
+          "like_count": 5626,
+          "listed_count": 1,
+          "media_count": 285,
+          "tweet_count": 2989
+        },
+        "url": "https://t.co/HuZvfIrkez",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-13T22:10:07.000Z",
+        "description": "“在希望渺茫的絕望之巔不惜一切追覓希望。”\n社會自由主義/反出生主義/LGBTQ+友好/ISFP/中抑重焦/中度睡眠障礙/苦逼的掛讀學生/查成分互fo\n逃生艙：@juewangyuxiwang 本帳號發布內容皆為紀錄生活 如引人不適請封鎖我謝謝 不喜歡吵架 不要人身攻擊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 96,
+                "start": 80,
+                "username": "juewangyuxiwang"
+              }
+            ]
+          }
+        },
+        "id": "1966987715590893568",
+        "is_identity_verified": false,
+        "location": "殘酷的人性",
+        "most_recent_tweet_id": "2111074419972112786",
+        "name": "声声笙声",
+        "pinned_tweet_id": "2104286490159452636",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1966987715590893568/1788955581",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108964567879753728/WKwmZRRH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 240,
+          "following_count": 258,
+          "like_count": 11861,
+          "listed_count": 0,
+          "media_count": 111,
+          "tweet_count": 958
+        },
+        "url": "",
+        "username": "xiwangyujuewang",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

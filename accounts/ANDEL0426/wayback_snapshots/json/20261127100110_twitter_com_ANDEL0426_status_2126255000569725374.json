@@ -1,0 +1,421 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2126240875554668934",
+    "created_at": "2026-11-27T10:01:10.000Z",
+    "display_text_range": [
+      32,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T11:01:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126255000569725374"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "949885601444020224",
+          "start": 0,
+          "username": "AnarchyUnity3"
+        },
+        {
+          "end": 31,
+          "id": "2090037143972593664",
+          "start": 15,
+          "username": "Acetaffyismymom"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126255000569725374",
+    "in_reply_to_user_id": "949885601444020224",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126240875554668934",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AnarchyUnity3 @Acetaffyismymom 我要蹲"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3000,
+        "media_key": "3_2126240811268653056",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYHswKabQAAEsI9.jpg",
+        "width": 4000
+      },
+      {
+        "height": 3000,
+        "media_key": "3_2126240844978212864",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYHsyH_aUAAylqq.jpg",
+        "width": 4000
+      },
+      {
+        "height": 3000,
+        "media_key": "3_2126240861172494336",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYHszEUbcAA_kQQ.jpg",
+        "width": 4000
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2126240875554668934",
+        "created_at": "2026-11-27T10:01:10.000Z",
+        "display_text_range": [
+          32,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T11:01:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126255000569725374"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "949885601444020224",
+              "start": 0,
+              "username": "AnarchyUnity3"
+            },
+            {
+              "end": 31,
+              "id": "2090037143972593664",
+              "start": 15,
+              "username": "Acetaffyismymom"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126255000569725374",
+        "in_reply_to_user_id": "949885601444020224",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126240875554668934",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AnarchyUnity3 @Acetaffyismymom 我要蹲"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126240811268653056",
+            "3_2126240844978212864",
+            "3_2126240861172494336"
+          ]
+        },
+        "author_id": "949885601444020224",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2126240875554668934",
+        "created_at": "2026-11-27T09:05:03.000Z",
+        "display_text_range": [
+          0,
+          138
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T10:05:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126240875554668934"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/X5utMnIKAs",
+              "end": 162,
+              "expanded_url": "https://x.com/AnarchyUnity3/status/2126240875554668934/photo/1",
+              "media_key": "3_2126240811268653056",
+              "start": 139,
+              "url": "https://t.co/X5utMnIKAs"
+            },
+            {
+              "display_url": "pic.x.com/X5utMnIKAs",
+              "end": 162,
+              "expanded_url": "https://x.com/AnarchyUnity3/status/2126240875554668934/photo/2",
+              "media_key": "3_2126240844978212864",
+              "start": 139,
+              "url": "https://t.co/X5utMnIKAs"
+            },
+            {
+              "display_url": "pic.x.com/X5utMnIKAs",
+              "end": 162,
+              "expanded_url": "https://x.com/AnarchyUnity3/status/2126240875554668934/photo/3",
+              "media_key": "3_2126240861172494336",
+              "start": 139,
+              "url": "https://t.co/X5utMnIKAs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126240875554668934",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126240811268653056"
+          },
+          {
+            "media_key": "3_2126240844978212864"
+          },
+          {
+            "media_key": "3_2126240861172494336"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 691,
+          "like_count": 30,
+          "quote_count": 1,
+          "reply_count": 24,
+          "retweet_count": 21
+        },
+        "reply_settings": "everyone",
+        "text": "因为想抽奖了所以要抽奖🎁抽点不要的，欢迎参加‍🔥有点杂‍就是。。\n一等奖：普瑞巴林原粉11g💝\n二等奖：普瑞巴林原粉7g‍🩹\n三等奖：加巴喷丁原粉100g🎃\n特赠：骨传导式耳机（因为我现在不用了\n参与方式：关注+评论+转发☃️\n因为抽的很多所以就11.30or12.1开奖🎉🎉 https://t.co/X5utMnIKAs"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2126255000569725374",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2334,
+          "following_count": 1094,
+          "like_count": 7598,
+          "listed_count": 2,
+          "media_count": 446,
+          "tweet_count": 4085
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-01-07T06:09:10.000Z",
+        "description": "想称呼我就叫我安那其，双性恋🌈，一位普通的罪木厨，超高校级的oder💊，孤独症谱系人，11年，传奇药师攒学费中☠️恋人@8yellowmika8/正在期盼大麻与致幻剂合法化/提问https://t.co/Q0NvoZO8xm\ndis群组：https://t.co/qo02O9G4mC",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 72,
+                "start": 59,
+                "username": "8yellowmika8"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/anarchy18939",
+                "end": 112,
+                "expanded_url": "https://ngl.link/anarchy18939",
+                "start": 89,
+                "url": "https://t.co/Q0NvoZO8xm"
+              },
+              {
+                "display_url": "discord.gg/V9hxkR3B",
+                "end": 142,
+                "expanded_url": "https://discord.gg/V9hxkR3B",
+                "start": 119,
+                "url": "https://t.co/qo02O9G4mC"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+yni2P3MRcnw3Y…",
+                "end": 23,
+                "expanded_url": "https://t.me/+yni2P3MRcnw3YWM0",
+                "start": 0,
+                "url": "https://t.co/rdnIyxYAJs"
+              }
+            ]
+          }
+        },
+        "id": "949885601444020224",
+        "is_identity_verified": false,
+        "location": "tg找我",
+        "most_recent_tweet_id": "2126253169932169696",
+        "name": "安那其联盟的三次方👾（虚无版）",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/949885601444020224/1793590483",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117099876479799296/EDIOGUox_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 645,
+          "following_count": 228,
+          "like_count": 401,
+          "listed_count": 3,
+          "media_count": 35,
+          "tweet_count": 340
+        },
+        "url": "https://t.co/rdnIyxYAJs",
+        "username": "AnarchyUnity3",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-19T11:29:21.000Z",
+        "description": "窝是一个正常人中的少数人，少数人中的正常人，窝只反對一些立場錯誤的極端羣體，對大部分人都友好，此號多發些碎碎念，可能很多負能量，但我希望一切都變好，祝大家都能生活順利喵\n你永远都是男孩子\n一代已隕落:@Acetaffyismydad",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 116,
+                "start": 100,
+                "username": "Acetaffyismydad"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/acetaffyismydad",
+                "end": 23,
+                "expanded_url": "https://ngl.link/acetaffyismydad",
+                "start": 0,
+                "url": "https://t.co/szTYSvKGYp"
+              }
+            ]
+          }
+        },
+        "id": "2090037143972593664",
+        "is_identity_verified": false,
+        "location": "永雛塔菲生產基地",
+        "most_recent_tweet_id": "2126254195741430133",
+        "name": "塔菲是我疊",
+        "pinned_tweet_id": "2110856098974732313",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2090037143972593664/1787139514",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119406448996491265/Vk_xAKaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1313,
+          "following_count": 1351,
+          "like_count": 7036,
+          "listed_count": 1,
+          "media_count": 249,
+          "tweet_count": 3180
+        },
+        "url": "https://t.co/szTYSvKGYp",
+        "username": "Acetaffyismymom",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

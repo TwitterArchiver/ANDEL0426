@@ -1,0 +1,315 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109759509849931777"
+      ],
+      "media_source_tweet_id": [
+        "2109759514681696683"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2109867105579565063",
+    "created_at": "2026-10-13T04:41:32.000Z",
+    "display_text_range": [
+      0,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T05:41:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109867105579565063"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1816842528492257285",
+          "start": 3,
+          "username": "Samezawa_jp"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/I0jl7dIvlN",
+          "end": 40,
+          "expanded_url": "https://x.com/Samezawa_jp/status/2109759514681696683/photo/1",
+          "media_key": "3_2109759509849931777",
+          "start": 17,
+          "url": "https://t.co/I0jl7dIvlN"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109867105579565063",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2109759509849931777"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 569
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109759514681696683",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Samezawa_jp: https://t.co/I0jl7dIvlN"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1500,
+        "media_key": "3_2109759509849931777",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUdfGKIbgAE48FQ.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109759509849931777"
+          ],
+          "media_source_tweet_id": [
+            "2109759514681696683"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2109867105579565063",
+        "created_at": "2026-10-13T04:41:32.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T05:41:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109867105579565063"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1816842528492257285",
+              "start": 3,
+              "username": "Samezawa_jp"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/I0jl7dIvlN",
+              "end": 40,
+              "expanded_url": "https://x.com/Samezawa_jp/status/2109759514681696683/photo/1",
+              "media_key": "3_2109759509849931777",
+              "start": 17,
+              "url": "https://t.co/I0jl7dIvlN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109867105579565063",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2109759509849931777"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 569
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109759514681696683",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Samezawa_jp: https://t.co/I0jl7dIvlN"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109759509849931777"
+          ]
+        },
+        "author_id": "1816842528492257285",
+        "conversation_id": "2109759514681696683",
+        "created_at": "2026-10-12T21:34:00.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T22:34:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109759514681696683"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/I0jl7dIvlN",
+              "end": 23,
+              "expanded_url": "https://x.com/Samezawa_jp/status/2109759514681696683/photo/1",
+              "media_key": "3_2109759509849931777",
+              "start": 0,
+              "url": "https://t.co/I0jl7dIvlN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109759514681696683",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2109759509849931777"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 223,
+          "impression_count": 18559,
+          "like_count": 3268,
+          "quote_count": 5,
+          "reply_count": 1,
+          "retweet_count": 569
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/I0jl7dIvlN"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n自拍都是高p和本人线下无联系\n亲人@PoisonN8964\n@yaniko3301",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 42,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 66,
+                "start": 55,
+                "username": "yaniko3301"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2109867105579565063",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1663,
+          "following_count": 864,
+          "like_count": 5198,
+          "listed_count": 1,
+          "media_count": 248,
+          "tweet_count": 2687
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-26T14:26:41.000Z",
+        "description": "👁️\nFA_ #夢見標本",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 12,
+                "start": 7,
+                "tag": "夢見標本"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/samezawa_",
+                "end": 23,
+                "expanded_url": "https://lit.link/samezawa_",
+                "start": 0,
+                "url": "https://t.co/gno0UBk2cy"
+              }
+            ]
+          }
+        },
+        "id": "1816842528492257285",
+        "is_identity_verified": false,
+        "location": "ご依頼や、他SNSなどのリンク先➡️",
+        "most_recent_tweet_id": "2109759514681696683",
+        "name": "鮫沢ｸﾝ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1816842528492257285/1790279799",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053561539987492864/rJbAZMl7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3345,
+          "following_count": 101,
+          "like_count": 7197,
+          "listed_count": 14,
+          "media_count": 1568,
+          "tweet_count": 6126
+        },
+        "url": "https://t.co/gno0UBk2cy",
+        "username": "Samezawa_jp",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

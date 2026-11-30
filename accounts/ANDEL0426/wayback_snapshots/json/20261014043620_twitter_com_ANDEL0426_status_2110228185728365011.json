@@ -1,0 +1,247 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2110224756746387784",
+    "created_at": "2026-10-14T04:36:20.000Z",
+    "display_text_range": [
+      15,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T05:36:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110228185728365011"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2078372136184401920",
+          "start": 0,
+          "username": "kongyueling78"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110228185728365011",
+    "in_reply_to_user_id": "2078372136184401920",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110226915420508397",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kongyueling78 😎"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2110224756746387784",
+        "created_at": "2026-10-14T04:36:20.000Z",
+        "display_text_range": [
+          15,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T05:36:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110228185728365011"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2078372136184401920",
+              "start": 0,
+              "username": "kongyueling78"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110228185728365011",
+        "in_reply_to_user_id": "2078372136184401920",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110226915420508397",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kongyueling78 😎"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2078372136184401920",
+        "conversation_id": "2110224756746387784",
+        "created_at": "2026-10-14T04:31:17.000Z",
+        "display_text_range": [
+          11,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T05:31:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110226915420508397"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1782410129012670464",
+              "start": 0,
+              "username": "ANDEL0426"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110226915420508397",
+        "in_reply_to_user_id": "1782410129012670464",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110224756746387784",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ANDEL0426 我看到我了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n自拍都是高p和本人线下无联系\n亲人@PoisonN8964\n@yaniko3301",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 42,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 66,
+                "start": 55,
+                "username": "yaniko3301"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrkez"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2110228185728365011",
+        "name": "AD毒奶",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1713,
+          "following_count": 875,
+          "like_count": 5258,
+          "listed_count": 1,
+          "media_count": 259,
+          "tweet_count": 2726
+        },
+        "url": "https://t.co/HuZvfIrkez",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-18T06:52:31.000Z",
+        "description": "—巧克力红丝绒\n生理男，心理无性，全属性友好，fo了的我也会回fo，网区，傻逼精神病|轻度焦虑轻度抑郁|离了互联网不能活，纯良萌萌人，不怎么骂人也不怎么向外社交，如果可以的话可以多和我互动哦\n人能够活的比动物好，最大的区别就是同理心，如果心情不好的话我会随时安慰你们哦",
+        "id": "2078372136184401920",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110226915420508397",
+        "name": "巧克力红丝绒",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2078372136184401920/1784623822",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088645498270101504/afYoWCLd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 32,
+          "following_count": 89,
+          "like_count": 1897,
+          "listed_count": 0,
+          "media_count": 11,
+          "tweet_count": 319
+        },
+        "url": "",
+        "username": "kongyueling78",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

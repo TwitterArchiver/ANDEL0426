@@ -1,0 +1,202 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2124832327478170027",
+    "created_at": "2026-11-23T11:47:59.000Z",
+    "display_text_range": [
+      0,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T12:47:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124832327478170027"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/andel0426/stat…",
+          "end": 37,
+          "expanded_url": "https://twitter.com/andel0426/status/2124808090881290627",
+          "start": 14,
+          "url": "https://t.co/3XbpMFcoK6"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124832327478170027",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124808090881290627",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "买了烤冷面了 一会回家吃😋 https://t.co/3XbpMFcoK6"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2124832327478170027",
+        "created_at": "2026-11-23T11:47:59.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T12:47:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124832327478170027"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/andel0426/stat…",
+              "end": 37,
+              "expanded_url": "https://twitter.com/andel0426/status/2124808090881290627",
+              "start": 14,
+              "url": "https://t.co/3XbpMFcoK6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124832327478170027",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124808090881290627",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "买了烤冷面了 一会回家吃😋 https://t.co/3XbpMFcoK6"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2124808090881290627",
+        "created_at": "2026-11-23T10:11:40.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T11:11:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124808090881290627"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124808090881290627",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 240,
+          "like_count": 9,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "突然想起来好久没吃烤冷面了 这么一想超级想吃"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "出去\n里@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 4,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2124832327478170027",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2318,
+          "following_count": 1072,
+          "like_count": 7450,
+          "listed_count": 1,
+          "media_count": 436,
+          "tweet_count": 4005
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

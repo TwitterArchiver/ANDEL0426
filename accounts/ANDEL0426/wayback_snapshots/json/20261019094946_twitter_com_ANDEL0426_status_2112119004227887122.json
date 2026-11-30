@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2112059419647447378",
+    "created_at": "2026-10-19T09:49:46.000Z",
+    "display_text_range": [
+      10,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T10:49:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112119004227887122"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1640016063478857729",
+          "start": 0,
+          "username": "RedTing5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112119004227887122",
+    "in_reply_to_user_id": "1640016063478857729",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112093735500579019",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@RedTing5 😽"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2112059419647447378",
+        "created_at": "2026-10-19T09:49:46.000Z",
+        "display_text_range": [
+          10,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T10:49:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112119004227887122"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1640016063478857729",
+              "start": 0,
+              "username": "RedTing5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112119004227887122",
+        "in_reply_to_user_id": "1640016063478857729",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112093735500579019",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@RedTing5 😽"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1640016063478857729",
+        "conversation_id": "2112059419647447378",
+        "created_at": "2026-10-19T08:09:22.000Z",
+        "display_text_range": [
+          11,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T09:09:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112093735500579019"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1782410129012670464",
+              "start": 0,
+              "username": "ANDEL0426"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112093735500579019",
+        "in_reply_to_user_id": "1782410129012670464",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112059419647447378",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ANDEL0426 米米呀"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "2010.4｜烟蛆｜互fo｜ftx｜高p\n推=记事本 啥都发\n非单 永远爱对象\n🚪50 没有v 过了给你唱歌\n小烟@yaniko3301",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 57,
+                "username": "yaniko3301"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2112119004227887122",
+        "name": "A(*´∇｀*)D",
+        "pinned_tweet_id": "2111578493209468938",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2047,
+          "following_count": 1008,
+          "like_count": 6219,
+          "listed_count": 1,
+          "media_count": 319,
+          "tweet_count": 3320
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-03-26T15:41:26.000Z",
+        "description": "焦虑症/不会社交/苦逼大学生/低精力/恨所有人\n防走丢@RedMesh5",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 36,
+                "start": 27,
+                "username": "RedMesh5"
+              }
+            ]
+          }
+        },
+        "id": "1640016063478857729",
+        "is_identity_verified": false,
+        "location": "互联网角落",
+        "most_recent_tweet_id": "2112113118675697769",
+        "name": "Red Ting",
+        "pinned_tweet_id": "2102798342736740425",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1640016063478857729/1789565877",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043644945987231744/-Y9Dbxbz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 40,
+          "following_count": 368,
+          "like_count": 2176,
+          "listed_count": 0,
+          "media_count": 29,
+          "tweet_count": 925
+        },
+        "url": "",
+        "username": "RedTing5",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

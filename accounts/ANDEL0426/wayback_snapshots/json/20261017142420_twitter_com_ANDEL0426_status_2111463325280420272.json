@@ -1,0 +1,260 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2111420290622513270",
+    "created_at": "2026-10-17T14:24:20.000Z",
+    "display_text_range": [
+      14,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T15:24:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111463325280420272"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2029403000293474307",
+          "start": 0,
+          "username": "AcaneYu10309"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111463325280420272",
+    "in_reply_to_user_id": "2029403000293474307",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111445268889800896",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AcaneYu10309 陪！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2111420290622513270",
+        "created_at": "2026-10-17T14:24:20.000Z",
+        "display_text_range": [
+          14,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T15:24:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111463325280420272"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2029403000293474307",
+              "start": 0,
+              "username": "AcaneYu10309"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111463325280420272",
+        "in_reply_to_user_id": "2029403000293474307",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111445268889800896",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AcaneYu10309 陪！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2029403000293474307",
+        "conversation_id": "2111420290622513270",
+        "created_at": "2026-10-17T13:12:35.000Z",
+        "display_text_range": [
+          11,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T14:12:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111445268889800896"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1782410129012670464",
+              "start": 0,
+              "username": "ANDEL0426"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111445268889800896",
+        "in_reply_to_user_id": "1782410129012670464",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111420290622513270",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ANDEL0426 陪一根喵"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "2010.4｜烟蛆｜互fo｜ftx｜高p\n推=记事本 啥都发\n🚪50 过了会获得一个会说话的尼古喵\n里@PoisonN8964\n小烟@yaniko3301",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 51,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 77,
+                "start": 66,
+                "username": "yaniko3301"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrkez"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2111463325280420272",
+        "name": "A(*´∇｀*)D",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1931,
+          "following_count": 979,
+          "like_count": 5941,
+          "listed_count": 1,
+          "media_count": 308,
+          "tweet_count": 3218
+        },
+        "url": "https://t.co/HuZvfIrkez",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-05T03:47:01.000Z",
+        "description": "19 尼古丁重度依赖\n请不要在意我的性别\n偶尔刷屏对不起\n我反对将具象个体统括成抽象形象的行为 不了解的圈子我不作任何评价\n我的评价只会从自己出发落到个人 可能狭隘偏见\n私信请随意 我尽量回复\n如果我的发言造成了困扰请告知\n我有过抑郁症 目前正在尽自己所能爱生活 会发画会发日常 概率割手图\n会回fo 感谢捧场",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/13381610",
+                "end": 23,
+                "expanded_url": "https://ngl.link/13381610",
+                "start": 0,
+                "url": "https://t.co/EJnjRPiJYH"
+              }
+            ]
+          }
+        },
+        "id": "2029403000293474307",
+        "is_identity_verified": false,
+        "location": "地球不存在的思想中",
+        "most_recent_tweet_id": "2111445268889800896",
+        "name": "拾叁叁",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2029403000293474307/1772989226",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078451034377375744/dPpDSUd__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 44,
+          "following_count": 293,
+          "like_count": 2252,
+          "listed_count": 0,
+          "media_count": 100,
+          "tweet_count": 662
+        },
+        "url": "https://t.co/EJnjRPiJYH",
+        "username": "AcaneYu10309",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

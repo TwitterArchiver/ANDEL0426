@@ -1,0 +1,296 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2110777666899173490",
+    "created_at": "2026-10-16T13:10:32.000Z",
+    "display_text_range": [
+      12,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T14:10:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111082366173356483"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2110987255385128961",
+          "start": 0,
+          "username": "AndyouChao"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111082366173356483",
+    "in_reply_to_user_id": "2110987255385128961",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111006594322649092",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AndyouChao 哇没事我没骂人应该不会"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2111006580422610944",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUvNTOCaEAA72LD.jpg",
+        "width": 942
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2110777666899173490",
+        "created_at": "2026-10-16T13:10:32.000Z",
+        "display_text_range": [
+          12,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T14:10:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111082366173356483"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2110987255385128961",
+              "start": 0,
+              "username": "AndyouChao"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111082366173356483",
+        "in_reply_to_user_id": "2110987255385128961",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111006594322649092",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AndyouChao 哇没事我没骂人应该不会"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111006580422610944"
+          ]
+        },
+        "author_id": "2110987255385128961",
+        "conversation_id": "2110777666899173490",
+        "created_at": "2026-10-16T08:09:27.000Z",
+        "display_text_range": [
+          11,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T09:09:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111006594322649092"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1782410129012670464",
+              "start": 0,
+              "username": "ANDEL0426"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/6j6InciU9Y",
+              "end": 60,
+              "expanded_url": "https://x.com/AndyouChao/status/2111006594322649092/photo/1",
+              "media_key": "3_2111006580422610944",
+              "start": 37,
+              "url": "https://t.co/6j6InciU9Y"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111006594322649092",
+        "in_reply_to_user_id": "1782410129012670464",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111006580422610944"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110777666899173490",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ANDEL0426 那人被我拷打了把我我号射了 哇 靠 你小心点号你炸 https://t.co/6j6InciU9Y"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx｜高p\n推=记事本 啥都发\n纯绿聊天🚪50\n里@PoisonN8964\n小烟@yaniko3301",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 53,
+                "start": 41,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 67,
+                "start": 56,
+                "username": "yaniko3301"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrkez"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2111082366173356483",
+        "name": "A(*´꒳`*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1814,
+          "following_count": 936,
+          "like_count": 5640,
+          "listed_count": 1,
+          "media_count": 286,
+          "tweet_count": 3002
+        },
+        "url": "https://t.co/HuZvfIrkez",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-16T06:53:52.000Z",
+        "description": "频道 https://t.co/QonbRlGaam\n本人 @Tuichao3 ✈️\n诚信第一 除了雪尘也有别的卖 可以先问问 不加墙内\n抱歉啊健全，缺爱b是不会改变的",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 39,
+                "start": 30,
+                "username": "Tuichao3"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/DeliriooceneWo…",
+                "end": 26,
+                "expanded_url": "https://t.me/DeliriooceneWorld",
+                "start": 3,
+                "url": "https://t.co/QonbRlGaam"
+              }
+            ]
+          }
+        },
+        "id": "2110987255385128961",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111019230581960754",
+        "name": "完美selfdeprecation",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2110987255385128961/1792135379",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110987731388248064/nDcmvQn__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4,
+          "following_count": 17,
+          "like_count": 23,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 14
+        },
+        "url": "",
+        "username": "AndyouChao",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

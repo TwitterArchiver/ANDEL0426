@@ -1,0 +1,298 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2126227690885939268",
+    "created_at": "2026-11-27T10:15:24.000Z",
+    "display_text_range": [
+      20,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T11:15:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126258581129597413"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1629688479805489152",
+          "start": 0,
+          "username": "KillAiri"
+        },
+        {
+          "end": 19,
+          "id": "1640016063478857729",
+          "start": 10,
+          "username": "RedTing5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126258581129597413",
+    "in_reply_to_user_id": "1629688479805489152",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126227690885939268",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@KillAiri @RedTing5 羡慕"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2126227690885939268",
+        "created_at": "2026-11-27T10:15:24.000Z",
+        "display_text_range": [
+          20,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T11:15:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126258581129597413"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1629688479805489152",
+              "start": 0,
+              "username": "KillAiri"
+            },
+            {
+              "end": 19,
+              "id": "1640016063478857729",
+              "start": 10,
+              "username": "RedTing5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126258581129597413",
+        "in_reply_to_user_id": "1629688479805489152",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126227690885939268",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@KillAiri @RedTing5 羡慕"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1629688479805489152",
+        "conversation_id": "2126227690885939268",
+        "created_at": "2026-11-27T08:12:39.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T09:12:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126227690885939268"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1640016063478857729",
+              "start": 0,
+              "username": "RedTing5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126227690885939268",
+        "in_reply_to_user_id": "1640016063478857729",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 139,
+          "like_count": 10,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "@RedTing5 这个人躺着鸡巴可以当手机支架"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2126258581129597413",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2332,
+          "following_count": 1092,
+          "like_count": 7606,
+          "listed_count": 2,
+          "media_count": 446,
+          "tweet_count": 4091
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-02-26T03:43:13.000Z",
+        "description": "丁香@AiriDead",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 11,
+                "start": 2,
+                "username": "AiriDead"
+              }
+            ]
+          }
+        },
+        "id": "1629688479805489152",
+        "is_identity_verified": false,
+        "location": "妈妈的子宫里",
+        "most_recent_tweet_id": "2126228039382209019",
+        "name": "爱理",
+        "pinned_tweet_id": "2124143650955555108",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1629688479805489152/1792738265",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113523538196054016/eLRc5MTG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 626,
+          "following_count": 248,
+          "like_count": 15124,
+          "listed_count": 3,
+          "media_count": 69,
+          "tweet_count": 2687
+        },
+        "url": "",
+        "username": "KillAiri",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-03-26T15:41:26.000Z",
+        "description": "2008.01.05/重度抑郁/恐怖性焦虑/中度精神问题/严重人际关系问题/不会社交/可以互关呀/低精力/我爱你们\n想能认识更多和我一样的人\n🚪20可以加我QQ\n防走丢@RedMesh5",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 93,
+                "start": 84,
+                "username": "RedMesh5"
+              }
+            ]
+          }
+        },
+        "id": "1640016063478857729",
+        "is_identity_verified": false,
+        "location": "互联网角落",
+        "most_recent_tweet_id": "2126252730037477861",
+        "name": "Red Ting",
+        "pinned_tweet_id": "2113984513428578434",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1640016063478857729/1792847547",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113981081703628801/1WIS_9Uf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 191,
+          "following_count": 490,
+          "like_count": 5233,
+          "listed_count": 0,
+          "media_count": 81,
+          "tweet_count": 2083
+        },
+        "url": "",
+        "username": "RedTing5",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

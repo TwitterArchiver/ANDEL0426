@@ -1,0 +1,211 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2112025055672844335",
+    "created_at": "2026-10-19T03:57:00.000Z",
+    "display_text_range": [
+      15,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T04:57:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112030225760690349"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1952561951911079936",
+          "start": 0,
+          "username": "Kirisame_Sat0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112030225760690349",
+    "in_reply_to_user_id": "1952561951911079936",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112025055672844335",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Kirisame_Sat0 我吃"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2112025055672844335].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2112025055672844335",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2112025055672844335"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2112025055672844335",
+        "created_at": "2026-10-19T03:57:00.000Z",
+        "display_text_range": [
+          15,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T04:57:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112030225760690349"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1952561951911079936",
+              "start": 0,
+              "username": "Kirisame_Sat0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112030225760690349",
+        "in_reply_to_user_id": "1952561951911079936",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112025055672844335",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Kirisame_Sat0 我吃"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "2010.4｜烟蛆｜互fo｜ftx｜高p\n推=记事本 啥都发\n非单 永远爱对象\n🚪50 没有v 过了给你唱歌\n小烟@yaniko3301",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 57,
+                "username": "yaniko3301"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2112030225760690349",
+        "name": "A(*´∇｀*)D",
+        "pinned_tweet_id": "2111578493209468938",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2039,
+          "following_count": 1008,
+          "like_count": 6183,
+          "listed_count": 1,
+          "media_count": 315,
+          "tweet_count": 3306
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-05T02:47:10.000Z",
+        "description": "=尸蜡\n生理心理女｜餐卷🔪🩸🚬重焦重抑双相确诊脑残一个｜线下查无此人；互联网永生｜直fo就是喜欢你💕好感互fo我爱你们呀🩷扩v请私信，只加好感的\n防炸@Kirisame_Sat02",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 90,
+                "start": 75,
+                "username": "Kirisame_Sat02"
+              }
+            ]
+          }
+        },
+        "id": "1952561951911079936",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112023707443151070",
+        "name": "尸蜡",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1952561951911079936/1791707817",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109199497264029696/E7ElMzwW_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 458,
+          "following_count": 604,
+          "like_count": 7034,
+          "listed_count": 0,
+          "media_count": 53,
+          "tweet_count": 1836
+        },
+        "url": "",
+        "username": "Kirisame_Sat0",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

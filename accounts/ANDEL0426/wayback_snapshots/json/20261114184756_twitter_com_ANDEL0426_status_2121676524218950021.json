@@ -1,0 +1,298 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2121408351154348212",
+    "created_at": "2026-11-14T18:47:56.000Z",
+    "display_text_range": [
+      9,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T19:47:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121676524218950021"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1159716395069800448",
+          "start": 0,
+          "username": "ABB6160"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121676524218950021",
+    "in_reply_to_user_id": "1159716395069800448",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121408351154348212",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ABB6160 这不就拿ai跑的么 一点技术含量都没有 恶臭老中就这样。"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2556,
+        "media_key": "3_2121408342996533248",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXDBpfPbwAAJfgQ.jpg",
+        "width": 1179
+      },
+      {
+        "height": 837,
+        "media_key": "3_2121408343000723456",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXDBpfQbsAAdm-X.jpg",
+        "width": 1179
+      },
+      {
+        "height": 918,
+        "media_key": "3_2121408343361376256",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXDBpgma0AAgWuJ.jpg",
+        "width": 876
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2121408351154348212",
+        "created_at": "2026-11-14T18:47:56.000Z",
+        "display_text_range": [
+          9,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T19:47:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121676524218950021"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1159716395069800448",
+              "start": 0,
+              "username": "ABB6160"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121676524218950021",
+        "in_reply_to_user_id": "1159716395069800448",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121408351154348212",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ABB6160 这不就拿ai跑的么 一点技术含量都没有 恶臭老中就这样。"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121408342996533248",
+            "3_2121408343000723456",
+            "3_2121408343361376256"
+          ]
+        },
+        "author_id": "1159716395069800448",
+        "conversation_id": "2121408351154348212",
+        "created_at": "2026-11-14T01:02:19.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T02:02:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121408351154348212"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/FF7vbcLiH6",
+              "end": 57,
+              "expanded_url": "https://x.com/ABB6160/status/2121408351154348212/photo/1",
+              "media_key": "3_2121408342996533248",
+              "start": 34,
+              "url": "https://t.co/FF7vbcLiH6"
+            },
+            {
+              "display_url": "pic.x.com/FF7vbcLiH6",
+              "end": 57,
+              "expanded_url": "https://x.com/ABB6160/status/2121408351154348212/photo/2",
+              "media_key": "3_2121408343000723456",
+              "start": 34,
+              "url": "https://t.co/FF7vbcLiH6"
+            },
+            {
+              "display_url": "pic.x.com/FF7vbcLiH6",
+              "end": 57,
+              "expanded_url": "https://x.com/ABB6160/status/2121408351154348212/photo/3",
+              "media_key": "3_2121408343361376256",
+              "start": 34,
+              "url": "https://t.co/FF7vbcLiH6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121408351154348212",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121408342996533248"
+          },
+          {
+            "media_key": "3_2121408343000723456"
+          },
+          {
+            "media_key": "3_2121408343361376256"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 552,
+          "impression_count": 1579417,
+          "like_count": 2344,
+          "quote_count": 20,
+          "reply_count": 232,
+          "retweet_count": 60
+        },
+        "reply_settings": "everyone",
+        "text": "这兄弟的文章堪称变态中的变态\n\n已经影响到了国际舆情\n\n在下佩服🤙 https://t.co/FF7vbcLiH6"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2121676524218950021",
+        "name": "AD",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2227,
+          "following_count": 1054,
+          "like_count": 7089,
+          "listed_count": 1,
+          "media_count": 405,
+          "tweet_count": 3791
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-08-09T06:41:49.000Z",
+        "description": "🌟AI学习ing |外贸新人 |\n💵金融投资略懂 亿 点点\n🔍在对的方向坚持长期主义\n🫵早点睡觉",
+        "id": "1159716395069800448",
+        "is_identity_verified": false,
+        "location": "Scotland, United Kingdom",
+        "most_recent_tweet_id": "2121658130249757081",
+        "name": "炸鱼薯条(关必回)",
+        "pinned_tweet_id": "2121408351154348212",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1159716395069800448/1654817512",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113130485392293888/1SXzbDyk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6513,
+          "following_count": 4497,
+          "like_count": 3363,
+          "listed_count": 7,
+          "media_count": 142,
+          "tweet_count": 3800
+        },
+        "url": "",
+        "username": "ABB6160",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

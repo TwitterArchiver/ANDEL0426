@@ -1,0 +1,300 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125934546080382976"
+      ],
+      "media_source_tweet_id": [
+        "2125934589642522836"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2126260946918428947",
+    "created_at": "2026-11-27T10:24:48.000Z",
+    "display_text_range": [
+      0,
+      56
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T11:24:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126260946918428947"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "2125932842614185984",
+          "start": 3,
+          "username": "YuzukiAoba0731"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/yBijHQou0I",
+          "end": 56,
+          "expanded_url": "https://x.com/YuzukiAoba0731/status/2125934589642522836/photo/1",
+          "media_key": "3_2125934546080382976",
+          "start": 33,
+          "url": "https://t.co/yBijHQou0I"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126260946918428947",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2125934546080382976"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 12
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125934589642522836",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @YuzukiAoba0731: 求转 寻回互fo啊啊啊啊 https://t.co/yBijHQou0I"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2125934546080382976",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYDWNLraQAA_gAa.jpg",
+        "width": 942
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125934546080382976"
+          ],
+          "media_source_tweet_id": [
+            "2125934589642522836"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2126260946918428947",
+        "created_at": "2026-11-27T10:24:48.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T11:24:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126260946918428947"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2125932842614185984",
+              "start": 3,
+              "username": "YuzukiAoba0731"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/yBijHQou0I",
+              "end": 56,
+              "expanded_url": "https://x.com/YuzukiAoba0731/status/2125934589642522836/photo/1",
+              "media_key": "3_2125934546080382976",
+              "start": 33,
+              "url": "https://t.co/yBijHQou0I"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126260946918428947",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2125934546080382976"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 12
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125934589642522836",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @YuzukiAoba0731: 求转 寻回互fo啊啊啊啊 https://t.co/yBijHQou0I"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125934546080382976"
+          ]
+        },
+        "author_id": "2125932842614185984",
+        "conversation_id": "2125934589642522836",
+        "created_at": "2026-11-26T12:47:58.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T13:47:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125934589642522836"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/yBijHQou0I",
+              "end": 36,
+              "expanded_url": "https://x.com/YuzukiAoba0731/status/2125934589642522836/photo/1",
+              "media_key": "3_2125934546080382976",
+              "start": 13,
+              "url": "https://t.co/yBijHQou0I"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125934589642522836",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2125934546080382976"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 580,
+          "like_count": 25,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 12
+        },
+        "reply_settings": "everyone",
+        "text": "求转 寻回互fo啊啊啊啊 https://t.co/yBijHQou0I"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2126260946918428947",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2332,
+          "following_count": 1093,
+          "like_count": 7624,
+          "listed_count": 2,
+          "media_count": 446,
+          "tweet_count": 4097
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-26T12:41:57.000Z",
+        "description": "Nonbinary非二元性别🏳️‍🌈mtx/182cm/72kg（在减肥qaq/infp/09/0m/就读于长沙市某中学/双相情感障碍/畏惧死亡/精神活性物质（不限于药品,化工品,酒精）滥用&依赖&成瘾/焦虑障碍（包括惊恐发作、PTSD）/自私/自伤/自杀",
+        "id": "2125932842614185984",
+        "is_identity_verified": false,
+        "location": "长沙",
+        "most_recent_tweet_id": "2126224998369226865",
+        "name": "青葉結月",
+        "pinned_tweet_id": "2125934589642522836",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2125932842614185984/1795697955",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125933304100851712/TSaKOqp8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 32,
+          "following_count": 23,
+          "like_count": 5,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 4
+        },
+        "url": "",
+        "username": "YuzukiAoba0731",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

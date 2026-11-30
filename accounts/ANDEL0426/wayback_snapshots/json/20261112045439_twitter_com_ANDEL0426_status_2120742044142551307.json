@@ -1,0 +1,334 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120464721170370560"
+      ],
+      "media_source_tweet_id": [
+        "2120464864267456800"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2120742044142551307",
+    "created_at": "2026-11-12T04:54:39.000Z",
+    "display_text_range": [
+      0,
+      72
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T05:54:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120742044142551307"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 35,
+          "start": 21,
+          "tag": "東方Projectㅤㅤㅤㅤ"
+        },
+        {
+          "end": 48,
+          "start": 36,
+          "tag": "アリス・マーガトロイド"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1215923055207124994",
+          "start": 3,
+          "username": "ningyou_futairo"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/AUYPMSDXdG",
+          "end": 72,
+          "expanded_url": "https://x.com/ningyou_futairo/status/2120464864267456800/photo/1",
+          "media_key": "3_2120464721170370560",
+          "start": 49,
+          "url": "https://t.co/AUYPMSDXdG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120742044142551307",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2120464721170370560"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 219
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120464864267456800",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ningyou_futairo: #東方Projectㅤㅤㅤㅤ #アリス・マーガトロイド https://t.co/AUYPMSDXdG"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1920,
+        "media_key": "3_2120464721170370560",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW1nbeAbkAARTA0.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120464721170370560"
+          ],
+          "media_source_tweet_id": [
+            "2120464864267456800"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2120742044142551307",
+        "created_at": "2026-11-12T04:54:39.000Z",
+        "display_text_range": [
+          0,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T05:54:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120742044142551307"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 35,
+              "start": 21,
+              "tag": "東方Projectㅤㅤㅤㅤ"
+            },
+            {
+              "end": 48,
+              "start": 36,
+              "tag": "アリス・マーガトロイド"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1215923055207124994",
+              "start": 3,
+              "username": "ningyou_futairo"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/AUYPMSDXdG",
+              "end": 72,
+              "expanded_url": "https://x.com/ningyou_futairo/status/2120464864267456800/photo/1",
+              "media_key": "3_2120464721170370560",
+              "start": 49,
+              "url": "https://t.co/AUYPMSDXdG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120742044142551307",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2120464721170370560"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 219
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120464864267456800",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ningyou_futairo: #東方Projectㅤㅤㅤㅤ #アリス・マーガトロイド https://t.co/AUYPMSDXdG"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120464721170370560"
+          ]
+        },
+        "author_id": "1215923055207124994",
+        "conversation_id": "2120464864267456800",
+        "created_at": "2026-11-11T10:33:14.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T11:33:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120464864267456800"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 14,
+              "start": 0,
+              "tag": "東方Projectㅤㅤㅤㅤ"
+            },
+            {
+              "end": 27,
+              "start": 15,
+              "tag": "アリス・マーガトロイド"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/AUYPMSDXdG",
+              "end": 51,
+              "expanded_url": "https://x.com/ningyou_futairo/status/2120464864267456800/photo/1",
+              "media_key": "3_2120464721170370560",
+              "start": 28,
+              "url": "https://t.co/AUYPMSDXdG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120464864267456800",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2120464721170370560"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 646,
+          "impression_count": 40499,
+          "like_count": 4990,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 219
+        },
+        "reply_settings": "everyone",
+        "text": "#東方Projectㅤㅤㅤㅤ #アリス・マーガトロイド https://t.co/AUYPMSDXdG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2120742054976471218",
+        "name": "AD",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2201,
+          "following_count": 1054,
+          "like_count": 6979,
+          "listed_count": 1,
+          "media_count": 394,
+          "tweet_count": 3737
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-01-11T09:07:10.000Z",
+        "description": "ノイズで絵を描く魔法がある",
+        "id": "1215923055207124994",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120464864267456800",
+        "name": "Futairo",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1215923055207124994/1790957714",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116503620091088896/p4U1ufiq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1386,
+          "following_count": 634,
+          "like_count": 1013,
+          "listed_count": 6,
+          "media_count": 30,
+          "tweet_count": 33
+        },
+        "url": "",
+        "username": "ningyou_futairo",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

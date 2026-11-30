@@ -1,0 +1,357 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109841035975356416"
+      ],
+      "media_source_tweet_id": [
+        "2109841046410858944"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2109867021693542515",
+    "created_at": "2026-10-13T04:41:12.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T05:41:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109867021693542515"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "959803951133605889",
+          "start": 3,
+          "username": "akama_chlorine"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/dPEQ6HJLos",
+          "end": 43,
+          "expanded_url": "https://x.com/akama_chlorine/status/2109841046410858944/photo/1",
+          "media_key": "3_2109841035975356416",
+          "start": 20,
+          "url": "https://t.co/dPEQ6HJLos"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109867021693542515",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2109841035975356416"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 39
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109841046410858944",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @akama_chlorine: https://t.co/dPEQ6HJLos"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1761,
+        "media_key": "3_2109841035975356416",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUepPmnacAAFsFu.jpg",
+        "width": 1761
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109841035975356416"
+          ],
+          "media_source_tweet_id": [
+            "2109841046410858944"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2109867021693542515",
+        "created_at": "2026-10-13T04:41:12.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T05:41:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109867021693542515"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "959803951133605889",
+              "start": 3,
+              "username": "akama_chlorine"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/dPEQ6HJLos",
+              "end": 43,
+              "expanded_url": "https://x.com/akama_chlorine/status/2109841046410858944/photo/1",
+              "media_key": "3_2109841035975356416",
+              "start": 20,
+              "url": "https://t.co/dPEQ6HJLos"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109867021693542515",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2109841035975356416"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 39
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109841046410858944",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @akama_chlorine: https://t.co/dPEQ6HJLos"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109841035975356416"
+          ]
+        },
+        "author_id": "959803951133605889",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2109841046410858944",
+        "created_at": "2026-10-13T02:57:59.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T03:57:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109841046410858944"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/dPEQ6HJLos",
+              "end": 23,
+              "expanded_url": "https://x.com/akama_chlorine/status/2109841046410858944/photo/1",
+              "media_key": "3_2109841035975356416",
+              "start": 0,
+              "url": "https://t.co/dPEQ6HJLos"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109841046410858944",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2109841035975356416"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 23,
+          "impression_count": 1922,
+          "like_count": 316,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 39
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/dPEQ6HJLos"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n自拍都是高p和本人线下无联系\n亲人@PoisonN8964\n@yaniko3301",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 42,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 66,
+                "start": 55,
+                "username": "yaniko3301"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2109867033123057995",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1663,
+          "following_count": 864,
+          "like_count": 5196,
+          "listed_count": 1,
+          "media_count": 248,
+          "tweet_count": 2686
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-02-03T15:01:09.000Z",
+        "description": "赫（あきら）\n東方と色々FA¦創作 日本語/ENG/한국말 ok\nFA #煉獄デサ迷ウ夜ノ羊",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 46,
+                "start": 36,
+                "tag": "煉獄デサ迷ウ夜ノ羊"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "vgen.co/akama_chlorine",
+                "end": 23,
+                "expanded_url": "https://vgen.co/akama_chlorine",
+                "start": 0,
+                "url": "https://t.co/v1WbrLxoNL"
+              }
+            ]
+          }
+        },
+        "id": "959803951133605889",
+        "is_identity_verified": false,
+        "location": "akamapluto@gmail.com",
+        "most_recent_tweet_id": "2109841606480462295",
+        "name": "赤間赫",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/959803951133605889/1774711227",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1957926357788422147/cqvZz4ZZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 20227,
+          "following_count": 1065,
+          "like_count": 82469,
+          "listed_count": 67,
+          "media_count": 118,
+          "tweet_count": 18228
+        },
+        "url": "https://t.co/v1WbrLxoNL",
+        "username": "akama_chlorine",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

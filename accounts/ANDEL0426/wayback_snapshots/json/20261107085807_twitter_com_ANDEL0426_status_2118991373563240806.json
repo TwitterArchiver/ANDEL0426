@@ -1,0 +1,243 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2118731135467614326",
+    "created_at": "2026-11-07T08:58:07.000Z",
+    "display_text_range": [
+      12,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T09:58:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118991373563240806"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1994004560298561541",
+          "start": 0,
+          "username": "wnn1318500"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118991373563240806",
+    "in_reply_to_user_id": "1994004560298561541",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118977179589775437",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@wnn1318500 还行劲挺大"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2118731135467614326",
+        "created_at": "2026-11-07T08:58:07.000Z",
+        "display_text_range": [
+          12,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T09:58:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118991373563240806"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1994004560298561541",
+              "start": 0,
+              "username": "wnn1318500"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118991373563240806",
+        "in_reply_to_user_id": "1994004560298561541",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118977179589775437",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wnn1318500 还行劲挺大"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1994004560298561541",
+        "conversation_id": "2118731135467614326",
+        "created_at": "2026-11-07T08:01:42.000Z",
+        "display_text_range": [
+          11,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T09:01:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118977179589775437"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1782410129012670464",
+              "start": 0,
+              "username": "ANDEL0426"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118977179589775437",
+        "in_reply_to_user_id": "1782410129012670464",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118731135467614326",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ANDEL0426 没抽过这个…好抽吗🥺"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2118991373563240806",
+        "name": "AD",
+        "pinned_tweet_id": "2116806777933386195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2171,
+          "following_count": 1059,
+          "like_count": 6925,
+          "listed_count": 1,
+          "media_count": 383,
+          "tweet_count": 3697
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-27T11:25:26.000Z",
+        "description": "米娜，这里风灵系统｜多意识体｜自伤｜od｜吞药72泰诺加烷胺加pr加碳酸锂氟伏沙明自杀幸存玩家｜传奇耐杀王｜不教唆任何人od｜ed｜09｜女｜那刻夏gb梦女（过激）｜同价好似喵｜梦想是没有抗药性一直活在药效里直到死去…活着什么的真的很痛苦啊",
+        "id": "1994004560298561541",
+        "is_identity_verified": false,
+        "location": "天堂",
+        "most_recent_tweet_id": "2118977179589775437",
+        "name": "皖安",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1994004560298561541/1766915412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2005214640830373889/wIYlRd4W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 151,
+          "following_count": 55,
+          "like_count": 496,
+          "listed_count": 0,
+          "media_count": 26,
+          "tweet_count": 233
+        },
+        "url": "",
+        "username": "wnn1318500",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

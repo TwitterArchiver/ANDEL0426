@@ -1,0 +1,278 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2125152429557633120",
+    "created_at": "2026-11-25T15:24:50.000Z",
+    "display_text_range": [
+      10,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T16:24:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125611676158562511"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2108423522317963264",
+          "start": 0,
+          "username": "YUSAAASU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125611676158562511",
+    "in_reply_to_user_id": "2108423522317963264",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125152429557633120",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@YUSAAASU 希特勒的儿子吸嗨乐"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1670,
+        "media_key": "3_2125152409462652928",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX4O21uWQAA63uD.jpg",
+        "width": 1869
+      },
+      {
+        "height": 1385,
+        "media_key": "3_2125152419478691841",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX4O3bCW4AEQAgv.jpg",
+        "width": 1885
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2125152429557633120",
+        "created_at": "2026-11-25T15:24:50.000Z",
+        "display_text_range": [
+          10,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T16:24:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125611676158562511"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2108423522317963264",
+              "start": 0,
+              "username": "YUSAAASU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125611676158562511",
+        "in_reply_to_user_id": "2108423522317963264",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125152429557633120",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YUSAAASU 希特勒的儿子吸嗨乐"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125152409462652928",
+            "3_2125152419478691841"
+          ]
+        },
+        "author_id": "2108423522317963264",
+        "conversation_id": "2125152429557633120",
+        "created_at": "2026-11-24T08:59:57.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T09:59:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125152429557633120"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Hjj1q0LW8w",
+              "end": 28,
+              "expanded_url": "https://x.com/YUSAAASU/status/2125152429557633120/photo/1",
+              "media_key": "3_2125152409462652928",
+              "start": 5,
+              "url": "https://t.co/Hjj1q0LW8w"
+            },
+            {
+              "display_url": "pic.x.com/Hjj1q0LW8w",
+              "end": 28,
+              "expanded_url": "https://x.com/YUSAAASU/status/2125152429557633120/photo/2",
+              "media_key": "3_2125152419478691841",
+              "start": 5,
+              "url": "https://t.co/Hjj1q0LW8w"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125152429557633120",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125152409462652928"
+          },
+          {
+            "media_key": "3_2125152419478691841"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 4558,
+          "like_count": 118,
+          "quote_count": 3,
+          "reply_count": 11,
+          "retweet_count": 11
+        },
+        "reply_settings": "everyone",
+        "text": "鸡哥疯了 https://t.co/Hjj1q0LW8w"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2125611676158562511",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2328,
+          "following_count": 1092,
+          "like_count": 7562,
+          "listed_count": 1,
+          "media_count": 443,
+          "tweet_count": 4055
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-09T05:08:30.000Z",
+        "description": "=湯茶   100↑↓1盒 长期收盐野义\n一个傻缺｜现生忙低能量不怎么社交 只发自己喜欢的东西｜OD｜顺女无性恋｜ENTP-T｜DM🉑｜同类互fo没fo就是忘了可以dm提醒我",
+        "id": "2108423522317963264",
+        "is_identity_verified": false,
+        "location": "🚪52纯绿可以陪你打烤",
+        "most_recent_tweet_id": "2125584508162363897",
+        "name": "ゆさ",
+        "pinned_tweet_id": "2124444656561734026",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2108423522317963264/1794454603",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120722429144133632/fW0iF3UC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 355,
+          "following_count": 465,
+          "like_count": 1776,
+          "listed_count": 2,
+          "media_count": 43,
+          "tweet_count": 1157
+        },
+        "url": "",
+        "username": "YUSAAASU",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

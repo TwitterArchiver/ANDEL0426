@@ -1,0 +1,244 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2126566314458464295",
+    "created_at": "2026-11-28T09:42:46.000Z",
+    "display_text_range": [
+      15,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T10:42:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126612755138613509"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "746958386080550914",
+          "start": 0,
+          "username": "Marinahls6767"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126612755138613509",
+    "in_reply_to_user_id": "746958386080550914",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126605264011047205",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Marinahls6767 是的！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2126566314458464295",
+        "created_at": "2026-11-28T09:42:46.000Z",
+        "display_text_range": [
+          15,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T10:42:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126612755138613509"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "746958386080550914",
+              "start": 0,
+              "username": "Marinahls6767"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126612755138613509",
+        "in_reply_to_user_id": "746958386080550914",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126605264011047205",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Marinahls6767 是的！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "746958386080550914",
+        "conversation_id": "2126566314458464295",
+        "created_at": "2026-11-28T09:13:00.000Z",
+        "display_text_range": [
+          11,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T10:13:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126605264011047205"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1782410129012670464",
+              "start": 0,
+              "username": "ANDEL0426"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126605264011047205",
+        "in_reply_to_user_id": "1782410129012670464",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126566314458464295",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ANDEL0426 感觉好好吃"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2126612755138613509",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2343,
+          "following_count": 1096,
+          "like_count": 7738,
+          "listed_count": 2,
+          "media_count": 455,
+          "tweet_count": 4172
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-06-26T06:48:52.000Z",
+        "description": "无名氏一枚\n09 抑郁 精神病 割手 抽烟 中职生 \n爱姐姐有姐姐爱我呀´ₒ⦁⩊⦁ₒ`\n,很好相处，请和我玩！",
+        "id": "746958386080550914",
+        "is_identity_verified": false,
+        "location": "大肠",
+        "most_recent_tweet_id": "2126605264011047205",
+        "name": "-4°",
+        "pinned_tweet_id": "2116852693390262553",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/746958386080550914/1792588430",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113264371539591168/0oLOvRbG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 200,
+          "following_count": 210,
+          "like_count": 1617,
+          "listed_count": 0,
+          "media_count": 14,
+          "tweet_count": 470
+        },
+        "url": "",
+        "username": "Marinahls6767",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

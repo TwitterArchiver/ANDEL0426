@@ -1,0 +1,318 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2125254678460150179",
+    "created_at": "2026-11-24T15:49:37.000Z",
+    "display_text_range": [
+      15,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T16:49:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125255528368787631"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1652733611022635009",
+          "start": 0,
+          "username": "Painki11er_09"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125255528368787631",
+    "in_reply_to_user_id": "1652733611022635009",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125254678460150179",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Painki11er_09 可以可以"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2125254670579118080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX5r3OEbsAARp8g.jpg",
+        "width": 947
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2125254678460150179",
+        "created_at": "2026-11-24T15:49:37.000Z",
+        "display_text_range": [
+          15,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T16:49:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125255528368787631"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1652733611022635009",
+              "start": 0,
+              "username": "Painki11er_09"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125255528368787631",
+        "in_reply_to_user_id": "1652733611022635009",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125254678460150179",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Painki11er_09 可以可以"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125254670579118080"
+          ]
+        },
+        "author_id": "1652733611022635009",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2125254678460150179",
+        "created_at": "2026-11-24T15:46:15.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T16:46:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125254678460150179"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/YxvXxDJjmZ",
+              "end": 37,
+              "expanded_url": "https://x.com/Painki11er_09/status/2125254678460150179/photo/1",
+              "media_key": "3_2125254670579118080",
+              "start": 14,
+              "url": "https://t.co/YxvXxDJjmZ"
+            },
+            {
+              "display_url": "x.com/andel0426/stat…",
+              "end": 61,
+              "expanded_url": "https://twitter.com/andel0426/status/2125193217725632682",
+              "start": 38,
+              "url": "https://t.co/IlCwnvYUJm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125254678460150179",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125254670579118080"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125193217725632682",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "hhhhhh😁怪老师就是呢 https://t.co/YxvXxDJjmZ https://t.co/IlCwnvYUJm"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "出去\n里@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 4,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2125255528368787631",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2323,
+          "following_count": 1074,
+          "like_count": 7486,
+          "listed_count": 1,
+          "media_count": 440,
+          "tweet_count": 4024
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-04-30T17:56:40.000Z",
+        "description": "待至来年又月圆，海棠花烂漫，再抚七弦阔阔与君谈。\n恋人：@17yearsDaye",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 28,
+                "username": "17yearsDaye"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kingcrimson177…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kingcrimson17700",
+                "start": 0,
+                "url": "https://t.co/p1Qj5Vpr8m"
+              }
+            ]
+          }
+        },
+        "id": "1652733611022635009",
+        "is_identity_verified": false,
+        "location": "越过晨昏线，跨过日界线",
+        "most_recent_tweet_id": "2125254678460150179",
+        "name": "你是多首的怪物",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1652733611022635009/1793728762",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121087519857258497/3A_tpV0p_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 673,
+          "following_count": 622,
+          "like_count": 3728,
+          "listed_count": 3,
+          "media_count": 632,
+          "tweet_count": 3174
+        },
+        "url": "https://t.co/p1Qj5Vpr8m",
+        "username": "Painki11er_09",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

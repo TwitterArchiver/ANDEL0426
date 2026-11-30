@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2116166212145324287",
+    "created_at": "2026-10-31T04:35:43.000Z",
+    "display_text_range": [
+      10,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T05:35:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116388625143488906"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2110794893052596224",
+          "start": 0,
+          "username": "yc051026"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116388625143488906",
+    "in_reply_to_user_id": "2110794893052596224",
+    "lang": "in",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116166212145324287",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yc051026 mama"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1908,
+        "media_key": "3_2116166206399107072",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV4h8-oa0AAqvsQ.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2116166212145324287",
+        "created_at": "2026-10-31T04:35:43.000Z",
+        "display_text_range": [
+          10,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T05:35:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116388625143488906"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2110794893052596224",
+              "start": 0,
+              "username": "yc051026"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116388625143488906",
+        "in_reply_to_user_id": "2110794893052596224",
+        "lang": "in",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116166212145324287",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yc051026 mama"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116166206399107072"
+          ]
+        },
+        "author_id": "2110794893052596224",
+        "conversation_id": "2116166212145324287",
+        "created_at": "2026-10-30T13:51:56.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T14:51:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116166212145324287"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/1gRl3fm9Lz",
+              "end": 47,
+              "expanded_url": "https://x.com/yc051026/status/2116166212145324287/photo/1",
+              "media_key": "3_2116166206399107072",
+              "start": 24,
+              "url": "https://t.co/1gRl3fm9Lz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116166212145324287",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2116166206399107072"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 328,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "emmmm……不给糖就捣蛋？\n((つ✧ω✧)つ https://t.co/1gRl3fm9Lz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "2010.4｜烟蛆｜互fo｜ftx｜高p\n永远爱男朋友\n🚪100纯绿不➕v\n性别为猫\n里账@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 45,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2116388625143488906",
+        "name": "A(*´∇｀*)D",
+        "pinned_tweet_id": "2111578493209468938",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2112,
+          "following_count": 1057,
+          "like_count": 6778,
+          "listed_count": 1,
+          "media_count": 370,
+          "tweet_count": 3609
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-15T18:11:33.000Z",
+        "description": "就是想发点照片和碎碎念，带给大家快乐的话我会很开心，喜欢可爱的小女孩和薄肌长发帅哥，微m倾向。\n喜欢我请给我打钱呀，可互fo看情况，回礼貌私信，私信太多有可能看不见，没有🚪没有涩涩不要问啦！\n希望得到你的关注💕",
+        "id": "2110794893052596224",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2116256293308793245",
+        "name": "言辞💕",
+        "pinned_tweet_id": "2116249760428696004",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2110794893052596224/1792088891",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116253552582770688/bbh7KXUe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 282,
+          "following_count": 9,
+          "like_count": 472,
+          "listed_count": 1,
+          "media_count": 122,
+          "tweet_count": 556
+        },
+        "url": "",
+        "username": "yc051026",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

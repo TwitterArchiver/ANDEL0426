@@ -1,0 +1,244 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2123693654170861969",
+    "created_at": "2026-11-20T11:28:32.000Z",
+    "display_text_range": [
+      11,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T12:28:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123740272513388690"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2106290894404210688",
+          "start": 0,
+          "username": "kuuki_mp4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123740272513388690",
+    "in_reply_to_user_id": "2106290894404210688",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123697657743053288",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kuuki_mp4 no。。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2123693654170861969",
+        "created_at": "2026-11-20T11:28:32.000Z",
+        "display_text_range": [
+          11,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T12:28:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123740272513388690"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2106290894404210688",
+              "start": 0,
+              "username": "kuuki_mp4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123740272513388690",
+        "in_reply_to_user_id": "2106290894404210688",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123697657743053288",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kuuki_mp4 no。。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2106290894404210688",
+        "conversation_id": "2123693654170861969",
+        "created_at": "2026-11-20T08:39:12.000Z",
+        "display_text_range": [
+          11,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T09:39:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123697657743053288"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1782410129012670464",
+              "start": 0,
+              "username": "ANDEL0426"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123697657743053288",
+        "in_reply_to_user_id": "1782410129012670464",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 66,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123693654170861969",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ANDEL0426 我好像也被幹過"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "烂蛆一条\n里@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 6,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrkez"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2123740272513388690",
+        "name": "AD",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2279,
+          "following_count": 1052,
+          "like_count": 7277,
+          "listed_count": 1,
+          "media_count": 422,
+          "tweet_count": 3919
+        },
+        "url": "https://t.co/HuZvfIrkez",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-03T07:53:21.000Z",
+        "description": "ＡＳＥＸＵＡＬ｜ＮＯＮ−ＢＩＮＡＲＹ",
+        "id": "2106290894404210688",
+        "is_identity_verified": false,
+        "location": "キミの心",
+        "most_recent_tweet_id": "2123740001330679858",
+        "name": "Ｋｕｕｋｉ",
+        "pinned_tweet_id": "2116684892599902705",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2106290894404210688/1793458502",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106291649588731904/Tl3-Z2H2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 71,
+          "following_count": 73,
+          "like_count": 1522,
+          "listed_count": 0,
+          "media_count": 85,
+          "tweet_count": 355
+        },
+        "url": "",
+        "username": "kuuki_mp4",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

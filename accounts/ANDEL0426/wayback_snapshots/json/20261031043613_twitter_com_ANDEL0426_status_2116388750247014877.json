@@ -1,0 +1,295 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2116090065587978443",
+    "created_at": "2026-10-31T04:36:13.000Z",
+    "display_text_range": [
+      15,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T05:36:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116388750247014877"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2090691594127343616",
+          "start": 0,
+          "username": "lysanderr1014"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116388750247014877",
+    "in_reply_to_user_id": "2090691594127343616",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116090065587978443",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@lysanderr1014 一个外星人在吐白色烟雾"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 3831,
+        "height": 1280,
+        "media_key": "13_2116090047015649280",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2116090047015649280/img/YFJRyluBFQVhdRze.jpg",
+        "public_metrics": {
+          "view_count": 81
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116090047015649280/vid/avc1/320x568/HZa6o1GrpkcKT-WJ.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116090047015649280/vid/avc1/480x852/Kspa3QqlLibl4Bj2.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116090047015649280/vid/avc1/720x1280/4dMff0Qy7f18NeHE.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2116090047015649280/pl/EJraPOUnD2TMjDdJ.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2116090065587978443",
+        "created_at": "2026-10-31T04:36:13.000Z",
+        "display_text_range": [
+          15,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T05:36:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116388750247014877"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2090691594127343616",
+              "start": 0,
+              "username": "lysanderr1014"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116388750247014877",
+        "in_reply_to_user_id": "2090691594127343616",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116090065587978443",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lysanderr1014 一个外星人在吐白色烟雾"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2116090047015649280"
+          ]
+        },
+        "author_id": "2090691594127343616",
+        "conversation_id": "2116090065587978443",
+        "created_at": "2026-10-30T08:49:21.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T09:49:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116090065587978443"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/OMW4R1bhjW",
+              "end": 27,
+              "expanded_url": "https://x.com/lysanderr1014/status/2116090065587978443/video/1",
+              "media_key": "13_2116090047015649280",
+              "start": 4,
+              "url": "https://t.co/OMW4R1bhjW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116090065587978443",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2116090047015649280"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 227,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "阴不阴 https://t.co/OMW4R1bhjW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "2010.4｜烟蛆｜互fo｜ftx｜高p\n永远爱男朋友\n🚪100纯绿不➕v\n性别为猫\n里账@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 45,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2116388750247014877",
+        "name": "A(*´∇｀*)D",
+        "pinned_tweet_id": "2111578493209468938",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2112,
+          "following_count": 1058,
+          "like_count": 6779,
+          "listed_count": 1,
+          "media_count": 370,
+          "tweet_count": 3610
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-21T06:48:43.000Z",
+        "description": "♪♫*•♪",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "pighub.top",
+                "end": 23,
+                "expanded_url": "https://pighub.top/",
+                "start": 0,
+                "url": "https://t.co/TUluCKVTf9"
+              }
+            ]
+          }
+        },
+        "id": "2090691594127343616",
+        "is_identity_verified": false,
+        "location": "level-974",
+        "most_recent_tweet_id": "2116266545538375757",
+        "name": "Lysander",
+        "pinned_tweet_id": "2114311652837384310",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2090691594127343616/1792855376",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116141292342390784/MsCWM6to_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 75,
+          "following_count": 260,
+          "like_count": 12769,
+          "listed_count": 0,
+          "media_count": 171,
+          "tweet_count": 1450
+        },
+        "url": "https://t.co/TUluCKVTf9",
+        "username": "lysanderr1014",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

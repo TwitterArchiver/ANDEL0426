@@ -1,0 +1,299 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120794975810056192"
+      ],
+      "media_source_tweet_id": [
+        "2120794985285251098"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2121047679111487904",
+    "created_at": "2026-11-13T01:09:08.000Z",
+    "display_text_range": [
+      0,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T02:09:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121047679111487904"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1763262737294192640",
+          "start": 3,
+          "username": "AllNewC4_"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/IOGW9gl67g",
+          "end": 38,
+          "expanded_url": "https://x.com/AllNewC4_/status/2120794985285251098/photo/1",
+          "media_key": "3_2120794975810056192",
+          "start": 15,
+          "url": "https://t.co/IOGW9gl67g"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121047679111487904",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2120794975810056192"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 546
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120794985285251098",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @AllNewC4_: https://t.co/IOGW9gl67g"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1379,
+        "media_key": "3_2120794975810056192",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW6Ty0aXcAAWYyY.jpg",
+        "width": 1537
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120794975810056192"
+          ],
+          "media_source_tweet_id": [
+            "2120794985285251098"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2121047679111487904",
+        "created_at": "2026-11-13T01:09:08.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T02:09:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121047679111487904"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1763262737294192640",
+              "start": 3,
+              "username": "AllNewC4_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/IOGW9gl67g",
+              "end": 38,
+              "expanded_url": "https://x.com/AllNewC4_/status/2120794985285251098/photo/1",
+              "media_key": "3_2120794975810056192",
+              "start": 15,
+              "url": "https://t.co/IOGW9gl67g"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121047679111487904",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2120794975810056192"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 546
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120794985285251098",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @AllNewC4_: https://t.co/IOGW9gl67g"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120794975810056192"
+          ]
+        },
+        "author_id": "1763262737294192640",
+        "conversation_id": "2120794985285251098",
+        "created_at": "2026-11-12T08:25:01.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T09:25:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120794985285251098"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/IOGW9gl67g",
+              "end": 23,
+              "expanded_url": "https://x.com/AllNewC4_/status/2120794985285251098/photo/1",
+              "media_key": "3_2120794975810056192",
+              "start": 0,
+              "url": "https://t.co/IOGW9gl67g"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120794985285251098",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2120794975810056192"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 391,
+          "impression_count": 20059,
+          "like_count": 4178,
+          "quote_count": 4,
+          "reply_count": 0,
+          "retweet_count": 546
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/IOGW9gl67g"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2121047679111487904",
+        "name": "AD",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2223,
+          "following_count": 1055,
+          "like_count": 7022,
+          "listed_count": 3,
+          "media_count": 396,
+          "tweet_count": 3751
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-29T17:59:48.000Z",
+        "description": "🚫AI\n\n 🦀",
+        "id": "1763262737294192640",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120854532552876399",
+        "name": "新鲜西",
+        "pinned_tweet_id": "2120854532552876399",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1763262737294192640/1766264246",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1905240762033614848/QoTSJx7G_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1899,
+          "following_count": 1,
+          "like_count": 63,
+          "listed_count": 2,
+          "media_count": 17,
+          "tweet_count": 32
+        },
+        "url": "",
+        "username": "AllNewC4_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

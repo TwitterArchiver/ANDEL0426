@@ -1,0 +1,316 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109743340740808704"
+      ],
+      "media_source_tweet_id": [
+        "2109743346843541868"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2110226542794342824",
+    "created_at": "2026-10-14T04:29:48.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T05:29:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110226542794342824"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1740356929124515840",
+          "start": 3,
+          "username": "Uzooooooooo_"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/QDuxQFVPUP",
+          "end": 41,
+          "expanded_url": "https://x.com/Uzooooooooo_/status/2109743346843541868/photo/1",
+          "media_key": "3_2109743340740808704",
+          "start": 18,
+          "url": "https://t.co/QDuxQFVPUP"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110226542794342824",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2109743340740808704"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 376
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109743346843541868",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Uzooooooooo_: https://t.co/QDuxQFVPUP"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2109743340740808704",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUdQY_gaEAACZ07.jpg",
+        "width": 1446
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109743340740808704"
+          ],
+          "media_source_tweet_id": [
+            "2109743346843541868"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2110226542794342824",
+        "created_at": "2026-10-14T04:29:48.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T05:29:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110226542794342824"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1740356929124515840",
+              "start": 3,
+              "username": "Uzooooooooo_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/QDuxQFVPUP",
+              "end": 41,
+              "expanded_url": "https://x.com/Uzooooooooo_/status/2109743346843541868/photo/1",
+              "media_key": "3_2109743340740808704",
+              "start": 18,
+              "url": "https://t.co/QDuxQFVPUP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110226542794342824",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2109743340740808704"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 376
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109743346843541868",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Uzooooooooo_: https://t.co/QDuxQFVPUP"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109743340740808704"
+          ]
+        },
+        "author_id": "1740356929124515840",
+        "conversation_id": "2109743346843541868",
+        "created_at": "2026-10-12T20:29:45.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T21:29:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109743346843541868"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/QDuxQFVPUP",
+              "end": 23,
+              "expanded_url": "https://x.com/Uzooooooooo_/status/2109743346843541868/photo/1",
+              "media_key": "3_2109743340740808704",
+              "start": 0,
+              "url": "https://t.co/QDuxQFVPUP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109743346843541868",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2109743340740808704"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 222,
+          "impression_count": 18921,
+          "like_count": 3096,
+          "quote_count": 4,
+          "reply_count": 2,
+          "retweet_count": 376
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/QDuxQFVPUP"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n自拍都是高p和本人线下无联系\n亲人@PoisonN8964\n@yaniko3301",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 42,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 66,
+                "start": 55,
+                "username": "yaniko3301"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrkez"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2110226542794342824",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1714,
+          "following_count": 875,
+          "like_count": 5254,
+          "listed_count": 1,
+          "media_count": 259,
+          "tweet_count": 2723
+        },
+        "url": "https://t.co/HuZvfIrkez",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-28T13:00:19.000Z",
+        "description": "絵を描きます",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/101799251",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/101799251",
+                "start": 0,
+                "url": "https://t.co/5B3SM19QDj"
+              }
+            ]
+          }
+        },
+        "id": "1740356929124515840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109992952865100202",
+        "name": "有象",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1740356929124515840/1750888121",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1939386889074606081/cm3YrkkQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17964,
+          "following_count": 234,
+          "like_count": 14115,
+          "listed_count": 127,
+          "media_count": 1084,
+          "tweet_count": 1304
+        },
+        "url": "https://t.co/5B3SM19QDj",
+        "username": "Uzooooooooo_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

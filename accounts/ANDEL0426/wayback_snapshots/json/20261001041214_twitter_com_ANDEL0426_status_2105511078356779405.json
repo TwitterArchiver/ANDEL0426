@@ -1,0 +1,331 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_2105440065430466560"
+      ],
+      "media_source_tweet_id": [
+        "2105440076574699731"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2105511078356779405",
+    "created_at": "2026-10-01T04:12:14.000Z",
+    "display_text_range": [
+      0,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-01T05:12:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2105511078356779405"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "613474927",
+          "start": 3,
+          "username": "PunchingCat"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/txVx4fGRRa",
+          "end": 40,
+          "expanded_url": "https://x.com/PunchingCat/status/2105440076574699731/video/1",
+          "media_key": "7_2105440065430466560",
+          "start": 17,
+          "url": "https://t.co/txVx4fGRRa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105511078356779405",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "7_2105440065430466560"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 289
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105440076574699731",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @PunchingCat: https://t.co/txVx4fGRRa"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 8173,
+        "height": 640,
+        "media_key": "7_2105440065430466560",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2105440065430466560/pu/img/WwPAlJGSuafAy77m.jpg",
+        "public_metrics": {
+          "view_count": 9305
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/2105440065430466560/pu/vid/avc1/320x568/6TwPr27TZrvalKSw.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/2105440065430466560/pu/vid/avc1/360x640/gujqmmMV5nevJPQB.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/2105440065430466560/pu/pl/veh-4gMJ-T-D4wCT.m3u8?tag=12"
+          }
+        ],
+        "width": 360
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_2105440065430466560"
+          ],
+          "media_source_tweet_id": [
+            "2105440076574699731"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2105511078356779405",
+        "created_at": "2026-10-01T04:12:14.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T05:12:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105511078356779405"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "613474927",
+              "start": 3,
+              "username": "PunchingCat"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/txVx4fGRRa",
+              "end": 40,
+              "expanded_url": "https://x.com/PunchingCat/status/2105440076574699731/video/1",
+              "media_key": "7_2105440065430466560",
+              "start": 17,
+              "url": "https://t.co/txVx4fGRRa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105511078356779405",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "7_2105440065430466560"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 289
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105440076574699731",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @PunchingCat: https://t.co/txVx4fGRRa"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_2105440065430466560"
+          ]
+        },
+        "author_id": "613474927",
+        "conversation_id": "2105440076574699731",
+        "created_at": "2026-09-30T23:30:06.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T00:30:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105440076574699731"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/txVx4fGRRa",
+              "end": 23,
+              "expanded_url": "https://x.com/PunchingCat/status/2105440076574699731/video/1",
+              "media_key": "7_2105440065430466560",
+              "start": 0,
+              "url": "https://t.co/txVx4fGRRa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105440076574699731",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "7_2105440065430466560"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 246,
+          "impression_count": 25589,
+          "like_count": 3572,
+          "quote_count": 7,
+          "reply_count": 4,
+          "retweet_count": 289
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/txVx4fGRRa"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜无性别认同｜ftx？？？\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 55,
+                "start": 41,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 113,
+                "start": 103,
+                "username": "adCa00414"
+              },
+              {
+                "end": 128,
+                "start": 118,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2105511078356779405",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102977624972853248/F1ibTcqF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1498,
+          "following_count": 711,
+          "like_count": 4258,
+          "listed_count": 1,
+          "media_count": 202,
+          "tweet_count": 2086
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-06-20T14:15:13.000Z",
+        "description": "random cats from my camera roll to your 𝕏 feed :3 | dm for credit/removal • *i own no content posted*",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "punchingcat.com",
+                "end": 23,
+                "expanded_url": "http://punchingcat.com",
+                "start": 0,
+                "url": "https://t.co/v4U8STUOKB"
+              }
+            ]
+          }
+        },
+        "id": "613474927",
+        "is_identity_verified": false,
+        "location": "litter box",
+        "most_recent_tweet_id": "2105505536909447516",
+        "name": "Punch Cat",
+        "pinned_tweet_id": "1818913609592062046",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/613474927/1728064722",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1828145724963561472/CzV0LTLP_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1297582,
+          "following_count": 137,
+          "like_count": 5293,
+          "listed_count": 2531,
+          "media_count": 125057,
+          "tweet_count": 134987
+        },
+        "url": "https://t.co/v4U8STUOKB",
+        "username": "PunchingCat",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

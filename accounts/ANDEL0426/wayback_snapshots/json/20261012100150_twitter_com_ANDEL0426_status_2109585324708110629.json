@@ -1,0 +1,318 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109287734603124737"
+      ],
+      "media_source_tweet_id": [
+        "2109287740328014217"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2109585324708110629",
+    "created_at": "2026-10-12T10:01:50.000Z",
+    "display_text_range": [
+      0,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T11:01:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109585324708110629"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "4902414444",
+          "start": 3,
+          "username": "rasra25"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/i8Z3nl3GSp",
+          "end": 40,
+          "expanded_url": "https://x.com/rasra25/status/2109287740328014217/photo/1",
+          "media_key": "3_2109287734603124737",
+          "start": 17,
+          "url": "https://t.co/i8Z3nl3GSp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109585324708110629",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2109287734603124737"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 753
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109287740328014217",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @rasra25: ｾｲｯ https://t.co/i8Z3nl3GSp"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2109287734603124737",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUWyBOYbkAEXzu6.jpg",
+        "width": 1365
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109287734603124737"
+          ],
+          "media_source_tweet_id": [
+            "2109287740328014217"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2109585324708110629",
+        "created_at": "2026-10-12T10:01:50.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T11:01:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109585324708110629"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "4902414444",
+              "start": 3,
+              "username": "rasra25"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/i8Z3nl3GSp",
+              "end": 40,
+              "expanded_url": "https://x.com/rasra25/status/2109287740328014217/photo/1",
+              "media_key": "3_2109287734603124737",
+              "start": 17,
+              "url": "https://t.co/i8Z3nl3GSp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109585324708110629",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2109287734603124737"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 753
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109287740328014217",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @rasra25: ｾｲｯ https://t.co/i8Z3nl3GSp"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109287734603124737"
+          ]
+        },
+        "author_id": "4902414444",
+        "conversation_id": "2109287740328014217",
+        "created_at": "2026-10-11T14:19:20.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T15:19:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109287740328014217"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/i8Z3nl3GSp",
+              "end": 27,
+              "expanded_url": "https://x.com/rasra25/status/2109287740328014217/photo/1",
+              "media_key": "3_2109287734603124737",
+              "start": 4,
+              "url": "https://t.co/i8Z3nl3GSp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109287740328014217",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2109287734603124737"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 338,
+          "impression_count": 39948,
+          "like_count": 5354,
+          "quote_count": 3,
+          "reply_count": 0,
+          "retweet_count": 753
+        },
+        "reply_settings": "everyone",
+        "text": "ｾｲｯ https://t.co/i8Z3nl3GSp"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n自拍都是高p和本人线下无联系\n亲人@PoisonN8964\n@yaniko3301",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 42,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 66,
+                "start": 55,
+                "username": "yaniko3301"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2109585324708110629",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1661,
+          "following_count": 860,
+          "like_count": 5143,
+          "listed_count": 1,
+          "media_count": 247,
+          "tweet_count": 2667
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-02-13T15:38:06.000Z",
+        "description": "★AI学習禁止★\n私について→https://t.co/fYweTmUtwg",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "rasra25.fanbox.cc/posts/6865994?…",
+                "end": 38,
+                "expanded_url": "https://rasra25.fanbox.cc/posts/6865994?utm_campaign=manage_post_page&utm_medium=share&utm_source=twitter",
+                "start": 15,
+                "url": "https://t.co/fYweTmUtwg"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "skeb.jp/@rasra25",
+                "end": 23,
+                "expanded_url": "https://skeb.jp/@rasra25",
+                "start": 0,
+                "url": "https://t.co/D7oA7mWnMJ"
+              }
+            ]
+          }
+        },
+        "id": "4902414444",
+        "is_identity_verified": false,
+        "location": "2016.02.14",
+        "most_recent_tweet_id": "2109287740328014217",
+        "name": "煮込らしか",
+        "pinned_tweet_id": "835855079617904642",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/4902414444/1491107161",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/848391033737969665/p-KDZU4d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 153226,
+          "following_count": 30,
+          "like_count": 2296,
+          "listed_count": 1309,
+          "media_count": 2478,
+          "tweet_count": 6295
+        },
+        "url": "https://t.co/D7oA7mWnMJ",
+        "username": "rasra25",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

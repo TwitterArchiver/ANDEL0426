@@ -1,0 +1,343 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117019708159655936"
+      ],
+      "media_source_tweet_id": [
+        "2117019942361112701"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2117264516232941595",
+    "created_at": "2026-11-02T14:36:12.000Z",
+    "display_text_range": [
+      0,
+      54
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T15:36:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117264516232941595"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1705457340227657728",
+          "start": 3,
+          "username": "deburi276"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/n98SaPoY3a",
+          "end": 54,
+          "expanded_url": "https://x.com/deburi276/status/2117019942361112701/photo/1",
+          "media_key": "3_2117019708159655936",
+          "start": 31,
+          "url": "https://t.co/n98SaPoY3a"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117264516232941595",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2117019708159655936"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 145
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117019942361112701",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @deburi276: cirno something https://t.co/n98SaPoY3a"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3363,
+        "media_key": "3_2117019708159655936",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWEqNUdbgAAJ7XM.jpg",
+        "width": 2508
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117019708159655936"
+          ],
+          "media_source_tweet_id": [
+            "2117019942361112701"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2117264516232941595",
+        "created_at": "2026-11-02T14:36:12.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T15:36:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117264516232941595"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1705457340227657728",
+              "start": 3,
+              "username": "deburi276"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/n98SaPoY3a",
+              "end": 54,
+              "expanded_url": "https://x.com/deburi276/status/2117019942361112701/photo/1",
+              "media_key": "3_2117019708159655936",
+              "start": 31,
+              "url": "https://t.co/n98SaPoY3a"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117264516232941595",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2117019708159655936"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 145
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117019942361112701",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @deburi276: cirno something https://t.co/n98SaPoY3a"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117019708159655936"
+          ]
+        },
+        "author_id": "1705457340227657728",
+        "conversation_id": "2117019942361112701",
+        "created_at": "2026-11-01T22:24:21.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T23:24:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117019942361112701"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/n98SaPoY3a",
+              "end": 39,
+              "expanded_url": "https://x.com/deburi276/status/2117019942361112701/photo/1",
+              "media_key": "3_2117019708159655936",
+              "start": 16,
+              "url": "https://t.co/n98SaPoY3a"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117019942361112701",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2117019708159655936"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 123,
+          "impression_count": 8316,
+          "like_count": 1332,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 145
+        },
+        "reply_settings": "everyone",
+        "text": "cirno something https://t.co/n98SaPoY3a"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "我被傻逼惹麻了\n里账@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 22,
+                "start": 10,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2117264516232941595",
+        "name": "AD",
+        "pinned_tweet_id": "2116806777933386195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2117,
+          "following_count": 1062,
+          "like_count": 6852,
+          "listed_count": 1,
+          "media_count": 377,
+          "tweet_count": 3664
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-09-23T05:41:44.000Z",
+        "description": "support me👉https://t.co/xtcvyvkFfR \nCommissions : https://t.co/W6CLa0L1Tj\nhttps://t.co/24UxgWUJB6 \nhttps://t.co/KRvqmDuusu\ndeburi276@gmail.com",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "patreon.com/Deburi",
+                "end": 34,
+                "expanded_url": "https://patreon.com/Deburi",
+                "start": 11,
+                "url": "https://t.co/xtcvyvkFfR"
+              },
+              {
+                "display_url": "vgen.co/Deburi",
+                "end": 73,
+                "expanded_url": "https://vgen.co/Deburi",
+                "start": 50,
+                "url": "https://t.co/W6CLa0L1Tj"
+              },
+              {
+                "display_url": "youtube.com/@deburi276",
+                "end": 97,
+                "expanded_url": "https://www.youtube.com/@deburi276",
+                "start": 74,
+                "url": "https://t.co/24UxgWUJB6"
+              },
+              {
+                "display_url": "payhip.com/Deburi",
+                "end": 122,
+                "expanded_url": "https://payhip.com/Deburi",
+                "start": 99,
+                "url": "https://t.co/KRvqmDuusu"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/en/users/14749…",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/en/users/14749354",
+                "start": 0,
+                "url": "https://t.co/Zc7D1tj4YQ"
+              }
+            ]
+          }
+        },
+        "id": "1705457340227657728",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117108345677246904",
+        "name": "Deburi (commission@VGen🎨)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1705457340227657728/1721331402",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1788296891492704286/uwZ9ylEE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3503,
+          "following_count": 77,
+          "like_count": 2502,
+          "listed_count": 28,
+          "media_count": 121,
+          "tweet_count": 223
+        },
+        "url": "https://t.co/Zc7D1tj4YQ",
+        "username": "deburi276",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

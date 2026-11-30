@@ -1,0 +1,541 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124014691013812224"
+      ],
+      "media_source_tweet_id": [
+        "2124015012385526080"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2124186180233420873",
+    "created_at": "2026-11-21T17:00:25.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T18:00:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124186180233420873"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1711151193274171392",
+          "start": 3,
+          "username": "shuraillusts"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/n1hBRi1LtR",
+          "end": 41,
+          "expanded_url": "https://x.com/shuraillusts/status/2124015012385526080/photo/1",
+          "media_key": "3_2124014691013812224",
+          "start": 18,
+          "url": "https://t.co/n1hBRi1LtR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124186180233420873",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2124014691013812224"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5358
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124015012385526080",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @shuraillusts: https://t.co/n1hBRi1LtR"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 883,
+        "media_key": "3_2124014691013812224",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXoEG6OW4AAmrLT.png",
+        "width": 48
+      },
+      {
+        "height": 883,
+        "media_key": "3_2124014723775541248",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXoEI0RXMAAzMgr.png",
+        "width": 82
+      },
+      {
+        "height": 883,
+        "media_key": "3_2124014746168938496",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXoEKHsXUAAG0vH.png",
+        "width": 82
+      },
+      {
+        "height": 883,
+        "media_key": "3_2124014775315169281",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXoEL0RXgAE1tYd.png",
+        "width": 71
+      },
+      {
+        "height": 883,
+        "media_key": "3_2124014789533773824",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXoEMpPWMAAP2nu.png",
+        "width": 556
+      },
+      {
+        "height": 883,
+        "media_key": "3_2124014818860433409",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXoEOWfXgAE2fME.png",
+        "width": 63
+      },
+      {
+        "height": 883,
+        "media_key": "3_2124014843216691200",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXoEPxOWgAABVWY.png",
+        "width": 62
+      },
+      {
+        "height": 883,
+        "media_key": "3_2124014869389230080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXoERSuXwAAKMjB.png",
+        "width": 62
+      },
+      {
+        "height": 883,
+        "media_key": "3_2124014889710567424",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXoESebWwAAFGpg.png",
+        "width": 62
+      },
+      {
+        "height": 883,
+        "media_key": "3_2124014905724411904",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXoETaFWoAAsgtX.png",
+        "width": 54
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124014691013812224"
+          ],
+          "media_source_tweet_id": [
+            "2124015012385526080"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2124186180233420873",
+        "created_at": "2026-11-21T17:00:25.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T18:00:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124186180233420873"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1711151193274171392",
+              "start": 3,
+              "username": "shuraillusts"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/n1hBRi1LtR",
+              "end": 41,
+              "expanded_url": "https://x.com/shuraillusts/status/2124015012385526080/photo/1",
+              "media_key": "3_2124014691013812224",
+              "start": 18,
+              "url": "https://t.co/n1hBRi1LtR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124186180233420873",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2124014691013812224"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5358
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124015012385526080",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @shuraillusts: https://t.co/n1hBRi1LtR"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124014691013812224",
+            "3_2124014723775541248",
+            "3_2124014746168938496",
+            "3_2124014775315169281",
+            "3_2124014789533773824",
+            "3_2124014818860433409",
+            "3_2124014843216691200",
+            "3_2124014869389230080",
+            "3_2124014889710567424",
+            "3_2124014905724411904"
+          ]
+        },
+        "author_id": "1711151193274171392",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2124015012385526080",
+        "created_at": "2026-11-21T05:40:15.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T06:40:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124015012385526080"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/n1hBRi1LtR",
+              "end": 23,
+              "expanded_url": "https://x.com/shuraillusts/status/2124015012385526080/photo/1",
+              "media_key": "3_2124014691013812224",
+              "start": 0,
+              "url": "https://t.co/n1hBRi1LtR"
+            },
+            {
+              "display_url": "pic.x.com/n1hBRi1LtR",
+              "end": 23,
+              "expanded_url": "https://x.com/shuraillusts/status/2124015012385526080/photo/2",
+              "media_key": "3_2124014723775541248",
+              "start": 0,
+              "url": "https://t.co/n1hBRi1LtR"
+            },
+            {
+              "display_url": "pic.x.com/n1hBRi1LtR",
+              "end": 23,
+              "expanded_url": "https://x.com/shuraillusts/status/2124015012385526080/photo/3",
+              "media_key": "3_2124014746168938496",
+              "start": 0,
+              "url": "https://t.co/n1hBRi1LtR"
+            },
+            {
+              "display_url": "pic.x.com/n1hBRi1LtR",
+              "end": 23,
+              "expanded_url": "https://x.com/shuraillusts/status/2124015012385526080/photo/4",
+              "media_key": "3_2124014775315169281",
+              "start": 0,
+              "url": "https://t.co/n1hBRi1LtR"
+            },
+            {
+              "display_url": "pic.x.com/n1hBRi1LtR",
+              "end": 23,
+              "expanded_url": "https://x.com/shuraillusts/status/2124015012385526080/photo/5",
+              "media_key": "3_2124014789533773824",
+              "start": 0,
+              "url": "https://t.co/n1hBRi1LtR"
+            },
+            {
+              "display_url": "pic.x.com/n1hBRi1LtR",
+              "end": 23,
+              "expanded_url": "https://x.com/shuraillusts/status/2124015012385526080/photo/6",
+              "media_key": "3_2124014818860433409",
+              "start": 0,
+              "url": "https://t.co/n1hBRi1LtR"
+            },
+            {
+              "display_url": "pic.x.com/n1hBRi1LtR",
+              "end": 23,
+              "expanded_url": "https://x.com/shuraillusts/status/2124015012385526080/photo/7",
+              "media_key": "3_2124014843216691200",
+              "start": 0,
+              "url": "https://t.co/n1hBRi1LtR"
+            },
+            {
+              "display_url": "pic.x.com/n1hBRi1LtR",
+              "end": 23,
+              "expanded_url": "https://x.com/shuraillusts/status/2124015012385526080/photo/8",
+              "media_key": "3_2124014869389230080",
+              "start": 0,
+              "url": "https://t.co/n1hBRi1LtR"
+            },
+            {
+              "display_url": "pic.x.com/n1hBRi1LtR",
+              "end": 23,
+              "expanded_url": "https://x.com/shuraillusts/status/2124015012385526080/photo/9",
+              "media_key": "3_2124014889710567424",
+              "start": 0,
+              "url": "https://t.co/n1hBRi1LtR"
+            },
+            {
+              "display_url": "pic.x.com/n1hBRi1LtR",
+              "end": 23,
+              "expanded_url": "https://x.com/shuraillusts/status/2124015012385526080/photo/10",
+              "media_key": "3_2124014905724411904",
+              "start": 0,
+              "url": "https://t.co/n1hBRi1LtR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124015012385526080",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2124014691013812224"
+          },
+          {
+            "media_key": "3_2124014723775541248"
+          },
+          {
+            "media_key": "3_2124014746168938496"
+          },
+          {
+            "media_key": "3_2124014775315169281"
+          },
+          {
+            "media_key": "3_2124014789533773824"
+          },
+          {
+            "media_key": "3_2124014818860433409"
+          },
+          {
+            "media_key": "3_2124014843216691200"
+          },
+          {
+            "media_key": "3_2124014869389230080"
+          },
+          {
+            "media_key": "3_2124014889710567424"
+          },
+          {
+            "media_key": "3_2124014905724411904"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6060,
+          "impression_count": 673470,
+          "like_count": 65639,
+          "quote_count": 75,
+          "reply_count": 45,
+          "retweet_count": 5358
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/n1hBRi1LtR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "一条烟蛆\n性别=猫｜ftx｜4i｜互fo请私信！\n我男友很可爱😼\n里@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 46,
+                "start": 34,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2124186180233420873",
+        "name": "AD",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2288,
+          "following_count": 1071,
+          "like_count": 7366,
+          "listed_count": 1,
+          "media_count": 430,
+          "tweet_count": 3970
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-10-08T22:47:02.000Z",
+        "description": "Sub ▷ @shuraneko\n\nhttps://t.co/FxukZvGt37",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 6,
+                "username": "shuraneko"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "patreon.com/shuraillusts",
+                "end": 41,
+                "expanded_url": "http://patreon.com/shuraillusts",
+                "start": 18,
+                "url": "https://t.co/FxukZvGt37"
+              }
+            ]
+          }
+        },
+        "id": "1711151193274171392",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124015012385526080",
+        "name": "Shura",
+        "pinned_tweet_id": "2124015012385526080",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1711151193274171392/1770306786",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2018110327758454784/9I085rlo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 127098,
+          "following_count": 172,
+          "like_count": 4716,
+          "listed_count": 432,
+          "media_count": 255,
+          "tweet_count": 723
+        },
+        "url": "",
+        "username": "shuraillusts",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

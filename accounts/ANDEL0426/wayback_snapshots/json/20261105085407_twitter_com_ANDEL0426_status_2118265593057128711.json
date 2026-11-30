@@ -1,0 +1,345 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117947274450046976"
+      ],
+      "media_source_tweet_id": [
+        "2117947319371108809"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2118265593057128711",
+    "created_at": "2026-11-05T08:54:07.000Z",
+    "display_text_range": [
+      0,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T09:54:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118265593057128711"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "989169537877594112",
+          "start": 3,
+          "username": "Uwata_h"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/mQbUwG0e42",
+          "end": 40,
+          "expanded_url": "https://x.com/Uwata_h/status/2117947319371108809/photo/1",
+          "media_key": "3_2117947274450046976",
+          "start": 17,
+          "url": "https://t.co/mQbUwG0e42"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118265593057128711",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2117947274450046976"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 716
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117947319371108809",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Uwata_h: 魔理沙 https://t.co/mQbUwG0e42"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3640,
+        "media_key": "3_2117947274450046976",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWR10yKaEAA9Ven.jpg",
+        "width": 2570
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117947274450046976"
+          ],
+          "media_source_tweet_id": [
+            "2117947319371108809"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2118265593057128711",
+        "created_at": "2026-11-05T08:54:07.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T09:54:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118265593057128711"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "989169537877594112",
+              "start": 3,
+              "username": "Uwata_h"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/mQbUwG0e42",
+              "end": 40,
+              "expanded_url": "https://x.com/Uwata_h/status/2117947319371108809/photo/1",
+              "media_key": "3_2117947274450046976",
+              "start": 17,
+              "url": "https://t.co/mQbUwG0e42"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118265593057128711",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2117947274450046976"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 716
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117947319371108809",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Uwata_h: 魔理沙 https://t.co/mQbUwG0e42"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117947274450046976"
+          ]
+        },
+        "author_id": "989169537877594112",
+        "conversation_id": "2117947319371108809",
+        "created_at": "2026-11-04T11:49:25.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T12:49:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117947319371108809"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/mQbUwG0e42",
+              "end": 27,
+              "expanded_url": "https://x.com/Uwata_h/status/2117947319371108809/photo/1",
+              "media_key": "3_2117947274450046976",
+              "start": 4,
+              "url": "https://t.co/mQbUwG0e42"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117947319371108809",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2117947274450046976"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 649,
+          "impression_count": 40125,
+          "like_count": 7902,
+          "quote_count": 2,
+          "reply_count": 6,
+          "retweet_count": 716
+        },
+        "reply_settings": "everyone",
+        "text": "魔理沙 https://t.co/mQbUwG0e42"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2118265593057128711",
+        "name": "AD",
+        "pinned_tweet_id": "2116806777933386195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2153,
+          "following_count": 1061,
+          "like_count": 6913,
+          "listed_count": 1,
+          "media_count": 381,
+          "tweet_count": 3689
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-04-25T15:49:30.000Z",
+        "description": "東方がすき。イラストレーター\nskeb▶https://t.co/qm41mLhWEU\nグッズ通販▶https://t.co/0l4oe3tpqh\nPixivFANBOX▶https://t.co/nIjqZypIH8\nお題箱▶https://t.co/j2fgPQ7k2T",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "skeb.jp/@Uwata_h",
+                "end": 43,
+                "expanded_url": "http://skeb.jp/@Uwata_h",
+                "start": 20,
+                "url": "https://t.co/qm41mLhWEU"
+              },
+              {
+                "display_url": "hisha.booth.pm",
+                "end": 73,
+                "expanded_url": "https://hisha.booth.pm",
+                "start": 50,
+                "url": "https://t.co/0l4oe3tpqh"
+              },
+              {
+                "display_url": "hisha.fanbox.cc",
+                "end": 109,
+                "expanded_url": "http://hisha.fanbox.cc",
+                "start": 86,
+                "url": "https://t.co/nIjqZypIH8"
+              },
+              {
+                "display_url": "odaibako.net/u/Hlsha_",
+                "end": 137,
+                "expanded_url": "https://odaibako.net/u/Hlsha_",
+                "start": 114,
+                "url": "https://t.co/j2fgPQ7k2T"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "melonbooks.co.jp/circle/index.p…",
+                "end": 23,
+                "expanded_url": "https://www.melonbooks.co.jp/circle/index.php?circle_id=112486",
+                "start": 0,
+                "url": "https://t.co/uihd4BzeVx"
+              }
+            ]
+          }
+        },
+        "id": "989169537877594112",
+        "is_identity_verified": false,
+        "location": "お仕事▶︎yatsuhashi18@gmail.com",
+        "most_recent_tweet_id": "2117947319371108809",
+        "name": "飛者@秋例え56ab",
+        "pinned_tweet_id": "2104513996649009541",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/989169537877594112/1738622693",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1987663726330429440/pC0rCLfu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 100300,
+          "following_count": 631,
+          "like_count": 4849,
+          "listed_count": 539,
+          "media_count": 1128,
+          "tweet_count": 10803
+        },
+        "url": "https://t.co/uihd4BzeVx",
+        "username": "Uwata_h",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2111082677722087639",
+    "created_at": "2026-10-16T16:09:27.000Z",
+    "display_text_range": [
+      7,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T17:09:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111127392257560643"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 6,
+          "id": "2067799247349792768",
+          "start": 0,
+          "username": "q1lwm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111127392257560643",
+    "in_reply_to_user_id": "2067799247349792768",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111102046820868483",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@q1lwm 老吴…！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2111082677722087639",
+        "created_at": "2026-10-16T16:09:27.000Z",
+        "display_text_range": [
+          7,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T17:09:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111127392257560643"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 6,
+              "id": "2067799247349792768",
+              "start": 0,
+              "username": "q1lwm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111127392257560643",
+        "in_reply_to_user_id": "2067799247349792768",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111102046820868483",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@q1lwm 老吴…！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2067799247349792768",
+        "conversation_id": "2111082677722087639",
+        "created_at": "2026-10-16T14:28:44.000Z",
+        "display_text_range": [
+          11,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T15:28:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111102046820868483"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1782410129012670464",
+              "start": 0,
+              "username": "ANDEL0426"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111102046820868483",
+        "in_reply_to_user_id": "1782410129012670464",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 15,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111082677722087639",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ANDEL0426 大老吴"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx｜高p\n推=记事本 啥都发\n纯绿聊天🚪50\n里@PoisonN8964\n小烟@yaniko3301",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 53,
+                "start": 41,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 67,
+                "start": 56,
+                "username": "yaniko3301"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrkez"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2111127392257560643",
+        "name": "A(*´꒳`*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1833,
+          "following_count": 959,
+          "like_count": 5683,
+          "listed_count": 1,
+          "media_count": 292,
+          "tweet_count": 3040
+        },
+        "url": "https://t.co/HuZvfIrkez",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-19T02:39:48.000Z",
+        "description": "肥朝第一唐🍬人｜消肿🕰️博主｜love❤️（哈基米🐱 耍起  😋 ） ｜查成分互fo（正常的都会回fo）｜不🚫（🚬 8+1 欧弟 🔪🩸 mtf 可要💊 ）｜不约不谈不下海不出原味（0个人想要）\n偶尔发一些认同的观点/有趣的日常/rsq内容，对我发的帖子感到厌恶/反感的请屏蔽/拉黑我（我不会感到介意）",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/chucaoji",
+                "end": 23,
+                "expanded_url": "https://ngl.link/chucaoji",
+                "start": 0,
+                "url": "https://t.co/G5Df3Tr4t3"
+              }
+            ]
+          }
+        },
+        "id": "2067799247349792768",
+        "is_identity_verified": false,
+        "location": "11.4km",
+        "most_recent_tweet_id": "2111122359579193850",
+        "name": "quan",
+        "pinned_tweet_id": "2105677025545732457",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2067799247349792768/1790412325",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100920993204289536/RK_AH76z_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 555,
+          "following_count": 1290,
+          "like_count": 432,
+          "listed_count": 1,
+          "media_count": 117,
+          "tweet_count": 1022
+        },
+        "url": "https://t.co/G5Df3Tr4t3",
+        "username": "q1lwm",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

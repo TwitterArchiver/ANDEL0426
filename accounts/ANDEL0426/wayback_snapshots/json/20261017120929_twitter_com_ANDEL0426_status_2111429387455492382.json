@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2111420290622513270",
+    "created_at": "2026-10-17T12:09:29.000Z",
+    "display_text_range": [
+      10,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T13:09:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111429387455492382"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2110794893052596224",
+          "start": 0,
+          "username": "yc051026"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111429387455492382",
+    "in_reply_to_user_id": "2110794893052596224",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111428662084170122",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yc051026 我喜欢你呜呜🥺"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2111420290622513270",
+        "created_at": "2026-10-17T12:09:29.000Z",
+        "display_text_range": [
+          10,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T13:09:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111429387455492382"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2110794893052596224",
+              "start": 0,
+              "username": "yc051026"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111429387455492382",
+        "in_reply_to_user_id": "2110794893052596224",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111428662084170122",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yc051026 我喜欢你呜呜🥺"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2110794893052596224",
+        "conversation_id": "2111420290622513270",
+        "created_at": "2026-10-17T12:06:36.000Z",
+        "display_text_range": [
+          11,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T13:06:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111428662084170122"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1782410129012670464",
+              "start": 0,
+              "username": "ANDEL0426"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111428662084170122",
+        "in_reply_to_user_id": "1782410129012670464",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111420290622513270",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ANDEL0426 我也喜欢你呀💖"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx｜高p\n推=记事本 啥都发\n🚪50 过了会获得一个会说话的尼古喵\n里@PoisonN8964\n小烟@yaniko3301",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 64,
+                "start": 52,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 78,
+                "start": 67,
+                "username": "yaniko3301"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2111429387455492382",
+        "name": "A(*´∇｀*)D",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1926,
+          "following_count": 978,
+          "like_count": 5906,
+          "listed_count": 1,
+          "media_count": 306,
+          "tweet_count": 3192
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-15T18:11:33.000Z",
+        "description": "就是想发点照片和碎碎念，来推就是要看些不能看的东西，喜欢可爱女孩子和薄肌长发男，微m倾向。\n可互fo看情况，回礼貌私信，私信太多有可能看不见，没有🚪没有涩涩不要问啦！\n希望得到你的关注💕",
+        "id": "2110794893052596224",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2111428662084170122",
+        "name": "言辞💕",
+        "pinned_tweet_id": "2111153988641145019",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2110794893052596224/1792088891",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110795828852051968/mhOaTfTf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 101,
+          "following_count": 4,
+          "like_count": 96,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 77
+        },
+        "url": "",
+        "username": "yc051026",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

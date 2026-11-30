@@ -1,0 +1,274 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2122011432187560375",
+    "created_at": "2026-11-15T17:02:08.000Z",
+    "display_text_range": [
+      0,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T18:02:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122012286898581817"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2122012286898581817",
+    "in_reply_to_user_id": "1782410129012670464",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122011432187560375",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "以及不要因为我的帖子去找他本人 惹出什么事还有我的责任 很麻烦"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2122011345654845440",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXLmE3MbEAAvQ78.jpg",
+        "width": 942
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2122011345654808576",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXLmE3MagAAmpE_.jpg",
+        "width": 942
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2122011345684160512",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXLmE3TaYAAFjbT.jpg",
+        "width": 942
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2122011345730289665",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXLmE3eaQAEd4qA.jpg",
+        "width": 942
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2122011432187560375",
+        "created_at": "2026-11-15T17:02:08.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T18:02:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122012286898581817"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2122012286898581817",
+        "in_reply_to_user_id": "1782410129012670464",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122011432187560375",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "以及不要因为我的帖子去找他本人 惹出什么事还有我的责任 很麻烦"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122011345654845440",
+            "3_2122011345654808576",
+            "3_2122011345684160512",
+            "3_2122011345730289665"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2122011432187560375",
+        "created_at": "2026-11-15T16:58:45.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T17:58:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122011432187560375"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/UFdGOmeG9X",
+              "end": 23,
+              "expanded_url": "https://x.com/ANDEL0426/status/2122011432187560375/photo/1",
+              "media_key": "3_2122011345654845440",
+              "start": 0,
+              "url": "https://t.co/UFdGOmeG9X"
+            },
+            {
+              "display_url": "pic.x.com/UFdGOmeG9X",
+              "end": 23,
+              "expanded_url": "https://x.com/ANDEL0426/status/2122011432187560375/photo/2",
+              "media_key": "3_2122011345654808576",
+              "start": 0,
+              "url": "https://t.co/UFdGOmeG9X"
+            },
+            {
+              "display_url": "pic.x.com/UFdGOmeG9X",
+              "end": 23,
+              "expanded_url": "https://x.com/ANDEL0426/status/2122011432187560375/photo/3",
+              "media_key": "3_2122011345684160512",
+              "start": 0,
+              "url": "https://t.co/UFdGOmeG9X"
+            },
+            {
+              "display_url": "pic.x.com/UFdGOmeG9X",
+              "end": 23,
+              "expanded_url": "https://x.com/ANDEL0426/status/2122011432187560375/photo/4",
+              "media_key": "3_2122011345730289665",
+              "start": 0,
+              "url": "https://t.co/UFdGOmeG9X"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122011432187560375",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2122011345654845440"
+          },
+          {
+            "media_key": "3_2122011345654808576"
+          },
+          {
+            "media_key": "3_2122011345684160512"
+          },
+          {
+            "media_key": "3_2122011345730289665"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/UFdGOmeG9X"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2122012286898581817",
+        "name": "AD",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2221,
+          "following_count": 1050,
+          "like_count": 7126,
+          "listed_count": 1,
+          "media_count": 408,
+          "tweet_count": 3813
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

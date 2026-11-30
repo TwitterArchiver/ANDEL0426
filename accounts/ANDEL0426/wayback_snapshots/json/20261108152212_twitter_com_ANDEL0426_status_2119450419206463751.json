@@ -1,0 +1,377 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2119258760808185857"
+      ],
+      "media_source_tweet_id": [
+        "2119258905431974044"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2119450419206463751",
+    "created_at": "2026-11-08T15:22:12.000Z",
+    "display_text_range": [
+      0,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T16:22:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119450419206463751"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2061979903084593152",
+          "start": 3,
+          "username": "520yinhuanye"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/1trtzT0jbY",
+          "end": 52,
+          "expanded_url": "https://x.com/520yinhuanye/status/2119258905431974044/video/1",
+          "media_key": "13_2119258760808185857",
+          "start": 29,
+          "url": "https://t.co/1trtzT0jbY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119450419206463751",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2119258760808185857"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 113
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119258905431974044",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @520yinhuanye: 闹吃大战史莱姆🥵🥵🥵 https://t.co/1trtzT0jbY"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 20735,
+        "height": 1080,
+        "media_key": "13_2119258760808185857",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2119258760808185857/img/EAz8k4I18_92GR-r.jpg",
+        "public_metrics": {
+          "view_count": 135704
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119258760808185857/vid/avc1/1280x720/mSUpgCAxHgxef2N4.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119258760808185857/vid/avc1/480x270/a-OFA4SXAe-3jkdS.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119258760808185857/vid/avc1/640x360/9P-3klMBJxku5udA.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119258760808185857/vid/avc1/1920x1080/CEoGcEzXOSESNmKz.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2119258760808185857/pl/rxh6NX94pdJnI2Gc.m3u8?v=cfc"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2119258760808185857"
+          ],
+          "media_source_tweet_id": [
+            "2119258905431974044"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2119450419206463751",
+        "created_at": "2026-11-08T15:22:12.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T16:22:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119450419206463751"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2061979903084593152",
+              "start": 3,
+              "username": "520yinhuanye"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/1trtzT0jbY",
+              "end": 52,
+              "expanded_url": "https://x.com/520yinhuanye/status/2119258905431974044/video/1",
+              "media_key": "13_2119258760808185857",
+              "start": 29,
+              "url": "https://t.co/1trtzT0jbY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119450419206463751",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2119258760808185857"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 113
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119258905431974044",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @520yinhuanye: 闹吃大战史莱姆🥵🥵🥵 https://t.co/1trtzT0jbY"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2119258760808185857"
+          ]
+        },
+        "author_id": "2061979903084593152",
+        "conversation_id": "2119258905431974044",
+        "created_at": "2026-11-08T02:41:11.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T03:41:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119258905431974044"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/1trtzT0jbY",
+              "end": 34,
+              "expanded_url": "https://x.com/520yinhuanye/status/2119258905431974044/video/1",
+              "media_key": "13_2119258760808185857",
+              "start": 11,
+              "url": "https://t.co/1trtzT0jbY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119258905431974044",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2119258760808185857"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 675,
+          "impression_count": 210768,
+          "like_count": 2845,
+          "quote_count": 9,
+          "reply_count": 98,
+          "retweet_count": 113
+        },
+        "reply_settings": "everyone",
+        "text": "闹吃大战史莱姆🥵🥵🥵 https://t.co/1trtzT0jbY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2119450419206463751",
+        "name": "AD",
+        "pinned_tweet_id": "2116806777933386195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2164,
+          "following_count": 1052,
+          "like_count": 6933,
+          "listed_count": 1,
+          "media_count": 385,
+          "tweet_count": 3710
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-03T01:15:44.000Z",
+        "description": "miku一生推 玩音游 主玩phigros/phira不鉴政 互 fo 里推@yehuanyin520\n/mbti entj/匿名提问邮箱https://t.co/jNM1tsof8D\n/术力口重度依赖/永不翻车/",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 51,
+                "start": 38,
+                "username": "yehuanyin520"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/yinhuanye",
+                "end": 92,
+                "expanded_url": "https://ngl.link/yinhuanye",
+                "start": 69,
+                "url": "https://t.co/jNM1tsof8D"
+              }
+            ]
+          }
+        },
+        "id": "2061979903084593152",
+        "is_identity_verified": false,
+        "location": "miku1",
+        "most_recent_tweet_id": "2119442117760254115",
+        "name": "音环夜🍥",
+        "pinned_tweet_id": "2103871678208249913",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2061979903084593152/1788275109",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113602435642257408/G8jTl_hn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2620,
+          "following_count": 1574,
+          "like_count": 1969,
+          "listed_count": 2,
+          "media_count": 243,
+          "tweet_count": 1348
+        },
+        "url": "",
+        "username": "520yinhuanye",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

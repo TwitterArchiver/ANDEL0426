@@ -1,0 +1,301 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2110591725396013196",
+    "created_at": "2026-10-15T12:11:25.000Z",
+    "display_text_range": [
+      9,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T13:11:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110705099433816333"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2062055352762613760",
+          "start": 0,
+          "username": "Kylegpj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110705099433816333",
+    "in_reply_to_user_id": "2062055352762613760",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110623927265554646",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Kylegpj 操操操。！"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 8600,
+        "height": 1280,
+        "media_key": "13_2110623825465606144",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2110623825465606144/img/XyAFqhZgQf9NmwuH.jpg",
+        "public_metrics": {
+          "view_count": 15
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110623825465606144/vid/avc1/320x710/i9EJ3Fir9pLZvPeU.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110623825465606144/vid/avc1/480x1066/ncF_qI4vQBOdjTvS.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110623825465606144/vid/avc1/576x1280/r_80JSb6pj5NU2Fq.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2110623825465606144/pl/PIMsyVIMViRNdviW.m3u8"
+          }
+        ],
+        "width": 576
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2110591725396013196",
+        "created_at": "2026-10-15T12:11:25.000Z",
+        "display_text_range": [
+          9,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T13:11:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110705099433816333"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2062055352762613760",
+              "start": 0,
+              "username": "Kylegpj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110705099433816333",
+        "in_reply_to_user_id": "2062055352762613760",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110623927265554646",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Kylegpj 操操操。！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2110623825465606144"
+          ]
+        },
+        "author_id": "2062055352762613760",
+        "conversation_id": "2110591725396013196",
+        "created_at": "2026-10-15T06:48:52.000Z",
+        "display_text_range": [
+          11,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T07:48:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110623927265554646"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1782410129012670464",
+              "start": 0,
+              "username": "ANDEL0426"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/cbLeeRxTW3",
+              "end": 58,
+              "expanded_url": "https://x.com/Kylegpj/status/2110623927265554646/video/1",
+              "media_key": "13_2110623825465606144",
+              "start": 35,
+              "url": "https://t.co/cbLeeRxTW3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110623927265554646",
+        "in_reply_to_user_id": "1782410129012670464",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2110623825465606144"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 46,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110591725396013196",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ANDEL0426 这个更是重量级\n2024年三月，卒于跟狐狸打架 https://t.co/cbLeeRxTW3"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx｜低精力｜高p\n纯绿聊天🚪50\n里@PoisonN8964\n小烟@yaniko3301",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 47,
+                "start": 35,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 61,
+                "start": 50,
+                "username": "yaniko3301"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2110705099433816333",
+        "name": "A(*´꒳`*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1755,
+          "following_count": 912,
+          "like_count": 5387,
+          "listed_count": 1,
+          "media_count": 270,
+          "tweet_count": 2795
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-03T06:19:30.000Z",
+        "description": "",
+        "id": "2062055352762613760",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2110623927265554646",
+        "name": "Kyle",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2062055352762613760/1780469863",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093259206187155456/nZPcTeek_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10,
+          "following_count": 19,
+          "like_count": 177,
+          "listed_count": 0,
+          "media_count": 18,
+          "tweet_count": 130
+        },
+        "url": "",
+        "username": "Kylegpj",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

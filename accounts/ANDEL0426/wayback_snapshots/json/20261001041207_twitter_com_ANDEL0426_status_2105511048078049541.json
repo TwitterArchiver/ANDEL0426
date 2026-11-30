@@ -1,0 +1,310 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2105289053608517632"
+      ],
+      "media_source_tweet_id": [
+        "2105289186014351796"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2105511048078049541",
+    "created_at": "2026-10-01T04:12:07.000Z",
+    "display_text_range": [
+      0,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-01T05:12:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2105511048078049541"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1499369312686989315",
+          "start": 3,
+          "username": "e_sdss"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/oZ9PqtAGg1",
+          "end": 42,
+          "expanded_url": "https://x.com/e_sdss/status/2105289186014351796/photo/1",
+          "media_key": "3_2105289053608517632",
+          "start": 19,
+          "url": "https://t.co/oZ9PqtAGg1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105511048078049541",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2105289053608517632"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 336
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105289186014351796",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @e_sdss: 92. 純狐 https://t.co/oZ9PqtAGg1"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2105289053608517632",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTd9PW3aoAAKAe9.jpg",
+        "width": 1464
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105289053608517632"
+          ],
+          "media_source_tweet_id": [
+            "2105289186014351796"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2105511048078049541",
+        "created_at": "2026-10-01T04:12:07.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T05:12:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105511048078049541"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1499369312686989315",
+              "start": 3,
+              "username": "e_sdss"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/oZ9PqtAGg1",
+              "end": 42,
+              "expanded_url": "https://x.com/e_sdss/status/2105289186014351796/photo/1",
+              "media_key": "3_2105289053608517632",
+              "start": 19,
+              "url": "https://t.co/oZ9PqtAGg1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105511048078049541",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2105289053608517632"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 336
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105289186014351796",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @e_sdss: 92. 純狐 https://t.co/oZ9PqtAGg1"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105289053608517632"
+          ]
+        },
+        "author_id": "1499369312686989315",
+        "conversation_id": "2105289186014351796",
+        "created_at": "2026-09-30T13:30:30.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-30T14:30:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105289186014351796"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/oZ9PqtAGg1",
+              "end": 30,
+              "expanded_url": "https://x.com/e_sdss/status/2105289186014351796/photo/1",
+              "media_key": "3_2105289053608517632",
+              "start": 7,
+              "url": "https://t.co/oZ9PqtAGg1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105289186014351796",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2105289053608517632"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 397,
+          "impression_count": 19444,
+          "like_count": 3037,
+          "quote_count": 1,
+          "reply_count": 7,
+          "retweet_count": 336
+        },
+        "reply_settings": "everyone",
+        "text": "92. 純狐 https://t.co/oZ9PqtAGg1"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜无性别认同｜ftx？？？\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 55,
+                "start": 41,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 113,
+                "start": 103,
+                "username": "adCa00414"
+              },
+              {
+                "end": 128,
+                "start": 118,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2105511058647781865",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102977624972853248/F1ibTcqF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1498,
+          "following_count": 711,
+          "like_count": 4257,
+          "listed_count": 1,
+          "media_count": 202,
+          "tweet_count": 2085
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-03-03T13:03:41.000Z",
+        "description": "skeb▶︎https://t.co/dNGue67uG7 ご連絡はDMかsumiyamasui@gmail.comまで",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "skeb.jp/@e_sdss",
+                "end": 29,
+                "expanded_url": "http://skeb.jp/@e_sdss",
+                "start": 6,
+                "url": "https://t.co/dNGue67uG7"
+              }
+            ]
+          }
+        },
+        "id": "1499369312686989315",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2105289186014351796",
+        "name": "墨山スイ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1499369312686989315/1782896791",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072245406562656256/7-Jd9b6D_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14225,
+          "following_count": 85,
+          "like_count": 5050,
+          "listed_count": 105,
+          "media_count": 334,
+          "tweet_count": 840
+        },
+        "url": "",
+        "username": "e_sdss",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,271 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2124827114780397581",
+    "created_at": "2026-11-23T13:07:44.000Z",
+    "display_text_range": [
+      7,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T14:07:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124852400846782543"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 6,
+          "id": "2088538608126808064",
+          "start": 0,
+          "username": "2x13d"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124852400846782543",
+    "in_reply_to_user_id": "2088538608126808064",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124836547253927952",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@2x13d 就是呢，人类要完蛋了的意思。"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1260,
+        "media_key": "3_2124836535837007873",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXzvkkxWIAEIfp7.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2124827114780397581",
+        "created_at": "2026-11-23T13:07:44.000Z",
+        "display_text_range": [
+          7,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T14:07:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124852400846782543"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 6,
+              "id": "2088538608126808064",
+              "start": 0,
+              "username": "2x13d"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124852400846782543",
+        "in_reply_to_user_id": "2088538608126808064",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124836547253927952",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@2x13d 就是呢，人类要完蛋了的意思。"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124836535837007873"
+          ]
+        },
+        "author_id": "2088538608126808064",
+        "conversation_id": "2124827114780397581",
+        "created_at": "2026-11-23T12:04:45.000Z",
+        "display_text_range": [
+          11,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T13:04:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124836547253927952"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1782410129012670464",
+              "start": 0,
+              "username": "ANDEL0426"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/mauJTGIM7i",
+              "end": 42,
+              "expanded_url": "https://x.com/2x13d/status/2124836547253927952/photo/1",
+              "media_key": "3_2124836535837007873",
+              "start": 19,
+              "url": "https://t.co/mauJTGIM7i"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124836547253927952",
+        "in_reply_to_user_id": "1782410129012670464",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124836535837007873"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124827114780397581",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ANDEL0426 这是什么意思？ https://t.co/mauJTGIM7i"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "出去\n里@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 4,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2124852400846782543",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2319,
+          "following_count": 1072,
+          "like_count": 7460,
+          "listed_count": 1,
+          "media_count": 436,
+          "tweet_count": 4009
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-15T08:11:48.000Z",
+        "description": "开心快乐每一天都要好好休息好好运动好好吃饭😍",
+        "id": "2088538608126808064",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124852290267836859",
+        "name": "67老师",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2088538608126808064/1786794175",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088539547214700544/0Sf06BXP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9,
+          "following_count": 31,
+          "like_count": 851,
+          "listed_count": 0,
+          "media_count": 308,
+          "tweet_count": 347
+        },
+        "url": "",
+        "username": "2x13d",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

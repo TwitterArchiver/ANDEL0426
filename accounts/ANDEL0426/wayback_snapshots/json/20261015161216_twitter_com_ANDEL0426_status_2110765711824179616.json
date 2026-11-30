@@ -1,0 +1,262 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2110657757766623313",
+    "created_at": "2026-10-15T16:12:16.000Z",
+    "display_text_range": [
+      14,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T17:12:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110765711824179616"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1689961318483431425",
+          "start": 0,
+          "username": "Temps_Isokai"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110765711824179616",
+    "in_reply_to_user_id": "1689961318483431425",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110762080299348262",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Temps_Isokai 激荡！！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2110657757766623313",
+        "created_at": "2026-10-15T16:12:16.000Z",
+        "display_text_range": [
+          14,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T17:12:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110765711824179616"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1689961318483431425",
+              "start": 0,
+              "username": "Temps_Isokai"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110765711824179616",
+        "in_reply_to_user_id": "1689961318483431425",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110762080299348262",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Temps_Isokai 激荡！！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1689961318483431425",
+        "conversation_id": "2110657757766623313",
+        "created_at": "2026-10-15T15:57:50.000Z",
+        "display_text_range": [
+          11,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T16:57:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110762080299348262"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1782410129012670464",
+              "start": 0,
+              "username": "ANDEL0426"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110762080299348262",
+        "in_reply_to_user_id": "1782410129012670464",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110657757766623313",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ANDEL0426 鸡蛋好吃😋"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx｜低精力｜高p\n纯绿聊天🚪50\n里@PoisonN8964\n小烟@yaniko3301",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 47,
+                "start": 35,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 61,
+                "start": 50,
+                "username": "yaniko3301"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2110765711824179616",
+        "name": "A(*´꒳`*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1760,
+          "following_count": 914,
+          "like_count": 5424,
+          "listed_count": 1,
+          "media_count": 273,
+          "tweet_count": 2813
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-11T11:26:12.000Z",
+        "description": "18男/不od不嗑藥/酒精/取向完全包容理解/會想事情/想當南梁/不會畫畫/反戰\n想要交朋友⋯欢迎互fo！！\n⛩️(日本語を勉強してゐる)\n🎴花札は好きだよー\n🎮Minecraft Palworld Blue Archive CSGO\n🗺️Anywhere, ❤️Shanghai.\n📺幸運星 地花（難得追番）",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "lorem.ipsum.dolor.sit.amet.com",
+                "end": 23,
+                "expanded_url": "http://lorem.ipsum.dolor.sit.amet.com",
+                "start": 0,
+                "url": "https://t.co/OcVxfH5SqK"
+              }
+            ]
+          }
+        },
+        "id": "1689961318483431425",
+        "is_identity_verified": false,
+        "location": "幻想乡，博丽神社",
+        "most_recent_tweet_id": "2110763030007206059",
+        "name": "磯海醬！！「🇨🇳🇯🇵🤗」",
+        "pinned_tweet_id": "2109507227761742126",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1689961318483431425/1791198096",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106716238143778816/PD2973GA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 158,
+          "following_count": 247,
+          "like_count": 273,
+          "listed_count": 0,
+          "media_count": 118,
+          "tweet_count": 441
+        },
+        "url": "https://t.co/OcVxfH5SqK",
+        "username": "Temps_Isokai",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2110591725396013196",
+    "created_at": "2026-10-15T22:23:51.000Z",
+    "display_text_range": [
+      14,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T23:23:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110859221952819418"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1966469827414970368",
+          "start": 0,
+          "username": "NAKUUUUU2333"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110859221952819418",
+    "in_reply_to_user_id": "1966469827414970368",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110806183044845772",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@NAKUUUUU2333 太萌了…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1706,
+        "media_key": "3_2110806018116530176",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUsW49OXsAAqlNW.jpg",
+        "width": 1279
+      },
+      {
+        "height": 1706,
+        "media_key": "3_2110806018166820865",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUsW49aXEAEEy18.jpg",
+        "width": 1279
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2110591725396013196",
+        "created_at": "2026-10-15T22:23:51.000Z",
+        "display_text_range": [
+          14,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T23:23:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110859221952819418"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1966469827414970368",
+              "start": 0,
+              "username": "NAKUUUUU2333"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110859221952819418",
+        "in_reply_to_user_id": "1966469827414970368",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110806183044845772",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@NAKUUUUU2333 太萌了…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110806018116530176",
+            "3_2110806018166820865"
+          ]
+        },
+        "author_id": "1966469827414970368",
+        "conversation_id": "2110591725396013196",
+        "created_at": "2026-10-15T18:53:05.000Z",
+        "display_text_range": [
+          11,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T19:53:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110806183044845772"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1782410129012670464",
+              "start": 0,
+              "username": "ANDEL0426"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/nmXv7PwPal",
+              "end": 45,
+              "expanded_url": "https://x.com/NAKUUUUU2333/status/2110806183044845772/photo/1",
+              "media_key": "3_2110806018116530176",
+              "start": 22,
+              "url": "https://t.co/nmXv7PwPal"
+            },
+            {
+              "display_url": "pic.x.com/nmXv7PwPal",
+              "end": 45,
+              "expanded_url": "https://x.com/NAKUUUUU2333/status/2110806183044845772/photo/1",
+              "media_key": "3_2110806018166820865",
+              "start": 22,
+              "url": "https://t.co/nmXv7PwPal"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110806183044845772",
+        "in_reply_to_user_id": "1782410129012670464",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110806018116530176"
+          },
+          {
+            "media_key": "3_2110806018166820865"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110591725396013196",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ANDEL0426 给你看看我的天使小狗 https://t.co/nmXv7PwPal"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx｜高p\n推=记事本 啥都发\n纯绿聊天🚪50\n里@PoisonN8964\n小烟@yaniko3301",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 53,
+                "start": 41,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 67,
+                "start": 56,
+                "username": "yaniko3301"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrkez"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2110859221952819418",
+        "name": "A(*´꒳`*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1773,
+          "following_count": 933,
+          "like_count": 5470,
+          "listed_count": 1,
+          "media_count": 276,
+          "tweet_count": 2902
+        },
+        "url": "https://t.co/HuZvfIrkez",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-12T11:52:18.000Z",
+        "description": "你好这里泣酱！个人视频势小v！14岁天使小猫一枚呀！会说中英双语，正在学习日语哈哈哈 目前用的是公皮 私皮火速订制中！！\n平时喜欢唱歌和打游戏还有画画！大部分游戏属性都是乙女请自行避雷喵\n请多多支持我😆😆😆作品大部分为单人向或乙女向\n同人画作如果没有特意说明就是用的模版www",
+        "id": "1966469827414970368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110806183044845772",
+        "name": "泣酱NAKI",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1966469827414970368/1791751376",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105302100687093760/7H7CKG_w_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11,
+          "following_count": 70,
+          "like_count": 1087,
+          "listed_count": 0,
+          "media_count": 29,
+          "tweet_count": 194
+        },
+        "url": "",
+        "username": "NAKUUUUU2333",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

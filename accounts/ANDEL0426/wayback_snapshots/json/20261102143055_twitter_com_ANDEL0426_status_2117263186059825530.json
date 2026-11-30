@@ -1,0 +1,311 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117181850909343744"
+      ],
+      "media_source_tweet_id": [
+        "2117182486635548964"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2117263186059825530",
+    "created_at": "2026-11-02T14:30:55.000Z",
+    "display_text_range": [
+      0,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T15:30:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117263186059825530"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1839892011828293635",
+          "start": 3,
+          "username": "Settei_shu"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/RrtNUIK0ai",
+          "end": 42,
+          "expanded_url": "https://x.com/Settei_shu/status/2117182486635548964/photo/1",
+          "media_key": "3_2117181850909343744",
+          "start": 19,
+          "url": "https://t.co/RrtNUIK0ai"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117263186059825530",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2117181850909343744"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 285
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117182486635548964",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Settei_shu: 星空 https://t.co/RrtNUIK0ai"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2782,
+        "media_key": "3_2117181850909343744",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWG9rRRbAAAmkVM.jpg",
+        "width": 1869
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117181850909343744"
+          ],
+          "media_source_tweet_id": [
+            "2117182486635548964"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2117263186059825530",
+        "created_at": "2026-11-02T14:30:55.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T15:30:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117263186059825530"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1839892011828293635",
+              "start": 3,
+              "username": "Settei_shu"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/RrtNUIK0ai",
+              "end": 42,
+              "expanded_url": "https://x.com/Settei_shu/status/2117182486635548964/photo/1",
+              "media_key": "3_2117181850909343744",
+              "start": 19,
+              "url": "https://t.co/RrtNUIK0ai"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117263186059825530",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2117181850909343744"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 285
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117182486635548964",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Settei_shu: 星空 https://t.co/RrtNUIK0ai"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117181850909343744"
+          ]
+        },
+        "author_id": "1839892011828293635",
+        "conversation_id": "2117182486635548964",
+        "created_at": "2026-11-02T09:10:14.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T10:10:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117182486635548964"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/RrtNUIK0ai",
+              "end": 26,
+              "expanded_url": "https://x.com/Settei_shu/status/2117182486635548964/photo/1",
+              "media_key": "3_2117181850909343744",
+              "start": 3,
+              "url": "https://t.co/RrtNUIK0ai"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117182486635548964",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2117181850909343744"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 188,
+          "impression_count": 18184,
+          "like_count": 1992,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 285
+        },
+        "reply_settings": "everyone",
+        "text": "星空 https://t.co/RrtNUIK0ai"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "我被傻逼惹麻了\n里账@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 22,
+                "start": 10,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2117263197938041208",
+        "name": "AD",
+        "pinned_tweet_id": "2116806777933386195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2117,
+          "following_count": 1062,
+          "like_count": 6848,
+          "listed_count": 1,
+          "media_count": 377,
+          "tweet_count": 3662
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-28T04:57:04.000Z",
+        "description": "あなたならどうやって先へと進みますか。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/58427257",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/58427257",
+                "start": 0,
+                "url": "https://t.co/tP9GyknNH7"
+              }
+            ]
+          }
+        },
+        "id": "1839892011828293635",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117182486635548964",
+        "name": "せってい",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1839892011828293635/1748737063",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2080415078491582464/rVCVvWSv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13015,
+          "following_count": 33,
+          "like_count": 214,
+          "listed_count": 111,
+          "media_count": 143,
+          "tweet_count": 245
+        },
+        "url": "https://t.co/tP9GyknNH7",
+        "username": "Settei_shu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

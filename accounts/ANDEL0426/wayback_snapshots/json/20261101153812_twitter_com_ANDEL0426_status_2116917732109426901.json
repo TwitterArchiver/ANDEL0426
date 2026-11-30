@@ -1,0 +1,386 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2116816356725387264"
+      ],
+      "media_source_tweet_id": [
+        "2116816460677099521"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2116917732109426901",
+    "created_at": "2026-11-01T15:38:12.000Z",
+    "display_text_range": [
+      0,
+      45
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T16:38:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116917732109426901"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 21,
+          "start": 15,
+          "tag": "蓬莱山輝夜"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2079883829544886272",
+          "start": 3,
+          "username": "chunjiu_i"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/46Y8BSpQtg",
+          "end": 45,
+          "expanded_url": "https://x.com/chunjiu_i/status/2116816460677099521/photo/1",
+          "media_key": "3_2116816356725387264",
+          "start": 22,
+          "url": "https://t.co/46Y8BSpQtg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116917732109426901",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2116816356725387264"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 207
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116816460677099521",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @chunjiu_i: #蓬莱山輝夜 https://t.co/46Y8BSpQtg"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1594,
+        "media_key": "3_2116816356725387264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWBxQtVacAAE8CU.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116816356725387264"
+          ],
+          "media_source_tweet_id": [
+            "2116816460677099521"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2116917732109426901",
+        "created_at": "2026-11-01T15:38:12.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T16:38:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116917732109426901"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 21,
+              "start": 15,
+              "tag": "蓬莱山輝夜"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2079883829544886272",
+              "start": 3,
+              "username": "chunjiu_i"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/46Y8BSpQtg",
+              "end": 45,
+              "expanded_url": "https://x.com/chunjiu_i/status/2116816460677099521/photo/1",
+              "media_key": "3_2116816356725387264",
+              "start": 22,
+              "url": "https://t.co/46Y8BSpQtg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116917732109426901",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2116816356725387264"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 207
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116816460677099521",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @chunjiu_i: #蓬莱山輝夜 https://t.co/46Y8BSpQtg"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116816356725387264"
+          ]
+        },
+        "author_id": "2079883829544886272",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2116816460677099521",
+        "created_at": "2026-11-01T08:55:47.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T09:55:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116816460677099521"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 6,
+              "start": 0,
+              "tag": "蓬莱山輝夜"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/46Y8BSpQtg",
+              "end": 30,
+              "expanded_url": "https://x.com/chunjiu_i/status/2116816460677099521/photo/1",
+              "media_key": "3_2116816356725387264",
+              "start": 7,
+              "url": "https://t.co/46Y8BSpQtg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116816460677099521",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2116816356725387264"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 141,
+          "impression_count": 10846,
+          "like_count": 1397,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 207
+        },
+        "reply_settings": "everyone",
+        "text": "#蓬莱山輝夜 https://t.co/46Y8BSpQtg"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "2010.4｜烟蛆｜互fo｜ftx｜高p\n永远爱男朋友\n🚪100纯绿不➕v\n性别为猫\n里账@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 45,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2116917742951600595",
+        "name": "A(*´∇｀*)D",
+        "pinned_tweet_id": "2111578493209468938",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2115,
+          "following_count": 1061,
+          "like_count": 6835,
+          "listed_count": 1,
+          "media_count": 377,
+          "tweet_count": 3652
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-22T10:59:58.000Z",
+        "description": "Commissions: https://t.co/7pbGZhlxrr\n我是饮春日之酒，颂金缕之诗的侏儒，唯求天天如此日日这般",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "VGen.co/chunjiu",
+                "end": 36,
+                "expanded_url": "http://VGen.co/chunjiu",
+                "start": 13,
+                "url": "https://t.co/7pbGZhlxrr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/40033274",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/40033274",
+                "start": 0,
+                "url": "https://t.co/VzS66nIcck"
+              }
+            ]
+          }
+        },
+        "id": "2079883829544886272",
+        "is_identity_verified": false,
+        "location": "Hong Kong",
+        "most_recent_tweet_id": "2116816460677099521",
+        "name": "春酒",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2079884510955814912/5VQBxQgx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 660,
+          "following_count": 44,
+          "like_count": 293,
+          "listed_count": 1,
+          "media_count": 22,
+          "tweet_count": 48
+        },
+        "url": "https://t.co/VzS66nIcck",
+        "username": "chunjiu_i",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

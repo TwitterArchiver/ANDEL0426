@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2110292648829571255",
+    "created_at": "2026-10-16T06:24:02.000Z",
+    "display_text_range": [
+      12,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T07:24:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110980066499010947"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2066500979802140672",
+          "start": 0,
+          "username": "ravendying"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110980066499010947",
+    "in_reply_to_user_id": "2066500979802140672",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110292648829571255",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ravendying 初中生最司马了我学生时代最痛苦的三年就是初中"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2110292648829571255",
+        "created_at": "2026-10-16T06:24:02.000Z",
+        "display_text_range": [
+          12,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T07:24:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110980066499010947"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2066500979802140672",
+              "start": 0,
+              "username": "ravendying"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110980066499010947",
+        "in_reply_to_user_id": "2066500979802140672",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110292648829571255",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ravendying 初中生最司马了我学生时代最痛苦的三年就是初中"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2066500979802140672",
+        "conversation_id": "2110292648829571255",
+        "created_at": "2026-10-14T08:52:29.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T09:52:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110292648829571255"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2110292648829571255",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 159,
+          "impression_count": 376742,
+          "like_count": 6933,
+          "quote_count": 36,
+          "reply_count": 400,
+          "retweet_count": 213
+        },
+        "reply_settings": "everyone",
+        "text": "未成年人中最恶心的群体就是初中生 如果你上过学你就不会否定我说的话"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx｜高p\n推=记事本 啥都发\n纯绿聊天🚪50\n里@PoisonN8964\n小烟@yaniko3301",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 53,
+                "start": 41,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 67,
+                "start": 56,
+                "username": "yaniko3301"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrkez"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2110980066499010947",
+        "name": "A(*´꒳`*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1779,
+          "following_count": 933,
+          "like_count": 5576,
+          "listed_count": 1,
+          "media_count": 280,
+          "tweet_count": 2951
+        },
+        "url": "https://t.co/HuZvfIrkez",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-15T12:53:34.000Z",
+        "description": "东亚第一猎牛骑士 \n男的 含🍥 mtx \n扩列可以私我",
+        "id": "2066500979802140672",
+        "is_identity_verified": false,
+        "location": "广东·深圳",
+        "most_recent_tweet_id": "2110677498040381839",
+        "name": "猎牛骑士苍鸦酱",
+        "pinned_tweet_id": "2109611257691267507",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2066500979802140672/1781528410",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101944555331579904/8oRZYfjc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 900,
+          "following_count": 78,
+          "like_count": 78,
+          "listed_count": 1,
+          "media_count": 22,
+          "tweet_count": 73
+        },
+        "url": "",
+        "username": "ravendying",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

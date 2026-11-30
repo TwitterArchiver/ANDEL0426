@@ -1,0 +1,324 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2119415590368784384"
+      ],
+      "media_source_tweet_id": [
+        "2119415595372601375"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2119731219864879138",
+    "created_at": "2026-11-09T09:58:00.000Z",
+    "display_text_range": [
+      0,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T10:58:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119731219864879138"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1227220591200964610",
+          "start": 3,
+          "username": "Nacht_musik__"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/XYxtd1C3jX",
+          "end": 48,
+          "expanded_url": "https://x.com/Nacht_musik__/status/2119415595372601375/photo/1",
+          "media_key": "3_2119415590368784384",
+          "start": 25,
+          "url": "https://t.co/XYxtd1C3jX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119731219864879138",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2119415590368784384"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 460
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119415595372601375",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Nacht_musik__: 妖夢ちゃん https://t.co/XYxtd1C3jX"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1832,
+        "media_key": "3_2119415590368784384",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWmtQBNbMAAi51W.jpg",
+        "width": 1191
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119415590368784384"
+          ],
+          "media_source_tweet_id": [
+            "2119415595372601375"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2119731219864879138",
+        "created_at": "2026-11-09T09:58:00.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T10:58:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119731219864879138"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1227220591200964610",
+              "start": 3,
+              "username": "Nacht_musik__"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/XYxtd1C3jX",
+              "end": 48,
+              "expanded_url": "https://x.com/Nacht_musik__/status/2119415595372601375/photo/1",
+              "media_key": "3_2119415590368784384",
+              "start": 25,
+              "url": "https://t.co/XYxtd1C3jX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119731219864879138",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2119415590368784384"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 460
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119415595372601375",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Nacht_musik__: 妖夢ちゃん https://t.co/XYxtd1C3jX"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119415590368784384"
+          ]
+        },
+        "author_id": "1227220591200964610",
+        "conversation_id": "2119415595372601375",
+        "created_at": "2026-11-08T13:03:49.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T14:03:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119415595372601375"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/XYxtd1C3jX",
+              "end": 29,
+              "expanded_url": "https://x.com/Nacht_musik__/status/2119415595372601375/photo/1",
+              "media_key": "3_2119415590368784384",
+              "start": 6,
+              "url": "https://t.co/XYxtd1C3jX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119415595372601375",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2119415590368784384"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 459,
+          "impression_count": 28032,
+          "like_count": 4872,
+          "quote_count": 4,
+          "reply_count": 12,
+          "retweet_count": 460
+        },
+        "reply_settings": "everyone",
+        "text": "妖夢ちゃん https://t.co/XYxtd1C3jX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2119731219864879138",
+        "name": "AD",
+        "pinned_tweet_id": "2116806777933386195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2165,
+          "following_count": 1052,
+          "like_count": 6937,
+          "listed_count": 1,
+          "media_count": 386,
+          "tweet_count": 3713
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-02-11T13:19:31.000Z",
+        "description": "インターネットお絵描きマン/ご依頼はskebかpixivリクエストからお願いします/skeb▶︎ https://t.co/y3Eaa4dxaq",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "skeb.jp/@Nacht_musik__",
+                "end": 72,
+                "expanded_url": "https://skeb.jp/@Nacht_musik__",
+                "start": 49,
+                "url": "https://t.co/y3Eaa4dxaq"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/22022003",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/22022003",
+                "start": 0,
+                "url": "https://t.co/ItuTBtwxEq"
+              }
+            ]
+          }
+        },
+        "id": "1227220591200964610",
+        "is_identity_verified": false,
+        "location": "サークル「らぐな録」",
+        "most_recent_tweet_id": "2119730987995463959",
+        "name": "なはと",
+        "pinned_tweet_id": "2119415595372601375",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1227220591200964610/1793365928",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116155018596556800/HxO8ni2Y_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12590,
+          "following_count": 380,
+          "like_count": 14651,
+          "listed_count": 131,
+          "media_count": 1676,
+          "tweet_count": 47681
+        },
+        "url": "https://t.co/ItuTBtwxEq",
+        "username": "Nacht_musik__",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

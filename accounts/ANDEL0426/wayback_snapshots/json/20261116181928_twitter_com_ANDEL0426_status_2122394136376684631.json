@@ -1,0 +1,313 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2122277849830989824"
+      ],
+      "media_source_tweet_id": [
+        "2122277856491491754"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2122394136376684631",
+    "created_at": "2026-11-16T18:19:28.000Z",
+    "display_text_range": [
+      0,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T19:19:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122394136376684631"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "990781453",
+          "start": 3,
+          "username": "dtvisu"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/wlFpzljzPE",
+          "end": 38,
+          "expanded_url": "https://x.com/dtvisu/status/2122277856491491754/photo/1",
+          "media_key": "3_2122277849830989824",
+          "start": 15,
+          "url": "https://t.co/wlFpzljzPE"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122394136376684631",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2122277849830989824"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 614
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122277856491491754",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @dtvisu: 咲夜 https://t.co/wlFpzljzPE"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3676,
+        "media_key": "3_2122277849830989824",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXPYdcnbIAAQwmB.jpg",
+        "width": 2157
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122277849830989824"
+          ],
+          "media_source_tweet_id": [
+            "2122277856491491754"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2122394136376684631",
+        "created_at": "2026-11-16T18:19:28.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T19:19:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122394136376684631"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "990781453",
+              "start": 3,
+              "username": "dtvisu"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/wlFpzljzPE",
+              "end": 38,
+              "expanded_url": "https://x.com/dtvisu/status/2122277856491491754/photo/1",
+              "media_key": "3_2122277849830989824",
+              "start": 15,
+              "url": "https://t.co/wlFpzljzPE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122394136376684631",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2122277849830989824"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 614
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122277856491491754",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @dtvisu: 咲夜 https://t.co/wlFpzljzPE"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122277849830989824"
+          ]
+        },
+        "author_id": "990781453",
+        "conversation_id": "2122277856491491754",
+        "created_at": "2026-11-16T10:37:25.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T11:37:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122277856491491754"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/wlFpzljzPE",
+              "end": 26,
+              "expanded_url": "https://x.com/dtvisu/status/2122277856491491754/photo/1",
+              "media_key": "3_2122277849830989824",
+              "start": 3,
+              "url": "https://t.co/wlFpzljzPE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122277856491491754",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2122277849830989824"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1109,
+          "impression_count": 39710,
+          "like_count": 7915,
+          "quote_count": 5,
+          "reply_count": 7,
+          "retweet_count": 614
+        },
+        "reply_settings": "everyone",
+        "text": "咲夜 https://t.co/wlFpzljzPE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "烂蛆一条\n里@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 6,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrkez"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2122394136376684631",
+        "name": "AD",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2220,
+          "following_count": 1051,
+          "like_count": 7172,
+          "listed_count": 1,
+          "media_count": 413,
+          "tweet_count": 3836
+        },
+        "url": "https://t.co/HuZvfIrkez",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-12-05T11:49:09.000Z",
+        "description": "鳥成です。主に東方Projectの二次創作をしています。すみっコぐらしも好き。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.me/dtvisu",
+                "end": 23,
+                "expanded_url": "http://pixiv.me/dtvisu",
+                "start": 0,
+                "url": "https://t.co/wOwKZbqRtf"
+              }
+            ]
+          }
+        },
+        "id": "990781453",
+        "is_identity_verified": false,
+        "location": "ちばけんほくせーぶ",
+        "most_recent_tweet_id": "2122277856491491754",
+        "name": "とりなり",
+        "pinned_tweet_id": "2006666707088323015",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990781453/1619192245",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1742704092030607360/evoYSFf1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 31139,
+          "following_count": 52,
+          "like_count": 7516,
+          "listed_count": 327,
+          "media_count": 491,
+          "tweet_count": 2394
+        },
+        "url": "https://t.co/wOwKZbqRtf",
+        "username": "dtvisu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

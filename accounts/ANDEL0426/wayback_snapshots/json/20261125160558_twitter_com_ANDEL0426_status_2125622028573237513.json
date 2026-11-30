@@ -1,0 +1,323 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125507897627160576"
+      ],
+      "media_source_tweet_id": [
+        "2125507904300355768"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2125622028573237513",
+    "created_at": "2026-11-25T16:05:58.000Z",
+    "display_text_range": [
+      0,
+      47
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T17:05:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125622028573237513"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1654709980359192578",
+          "start": 3,
+          "username": "kasu48694643"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/3mMwX6ZLmj",
+          "end": 47,
+          "expanded_url": "https://x.com/kasu48694643/status/2125507904300355768/photo/1",
+          "media_key": "3_2125507897627160576",
+          "start": 24,
+          "url": "https://t.co/3mMwX6ZLmj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125622028573237513",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2125507897627160576"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 162
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125507904300355768",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kasu48694643: 十六夜咲夜 https://t.co/3mMwX6ZLmj"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1518,
+        "media_key": "3_2125507897627160576",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX9SK-VasAAaD4h.jpg",
+        "width": 1075
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125507897627160576"
+          ],
+          "media_source_tweet_id": [
+            "2125507904300355768"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2125622028573237513",
+        "created_at": "2026-11-25T16:05:58.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T17:05:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125622028573237513"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1654709980359192578",
+              "start": 3,
+              "username": "kasu48694643"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/3mMwX6ZLmj",
+              "end": 47,
+              "expanded_url": "https://x.com/kasu48694643/status/2125507904300355768/photo/1",
+              "media_key": "3_2125507897627160576",
+              "start": 24,
+              "url": "https://t.co/3mMwX6ZLmj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125622028573237513",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2125507897627160576"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 162
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125507904300355768",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kasu48694643: 十六夜咲夜 https://t.co/3mMwX6ZLmj"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125507897627160576"
+          ]
+        },
+        "author_id": "1654709980359192578",
+        "conversation_id": "2125507904300355768",
+        "created_at": "2026-11-25T08:32:29.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T09:32:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125507904300355768"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/3mMwX6ZLmj",
+              "end": 29,
+              "expanded_url": "https://x.com/kasu48694643/status/2125507904300355768/photo/1",
+              "media_key": "3_2125507897627160576",
+              "start": 6,
+              "url": "https://t.co/3mMwX6ZLmj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125507904300355768",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2125507897627160576"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 125,
+          "impression_count": 6080,
+          "like_count": 1213,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 162
+        },
+        "reply_settings": "everyone",
+        "text": "十六夜咲夜 https://t.co/3mMwX6ZLmj"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2125622028573237513",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2331,
+          "following_count": 1094,
+          "like_count": 7578,
+          "listed_count": 2,
+          "media_count": 444,
+          "tweet_count": 4068
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-05-06T04:50:14.000Z",
+        "description": "お仕事依頼用Gmail→ kasu48694643@gmail.com\nTikTok→https://t.co/uTClYHILMQ⭐️TikTokでもイラスト投稿中",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "tiktok.com/@user793578525…",
+                "end": 66,
+                "expanded_url": "https://www.tiktok.com/@user79357852516827?_t=ZS-90XNqQMmHNQ&_r=1",
+                "start": 43,
+                "url": "https://t.co/uTClYHILMQ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/93665631",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/93665631",
+                "start": 0,
+                "url": "https://t.co/CDCAxK3Hzw"
+              }
+            ]
+          }
+        },
+        "id": "1654709980359192578",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125588501135769779",
+        "name": "かすおかすと∞",
+        "pinned_tweet_id": "2119209921334145394",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1654709980359192578/1786983420",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1959634694569590785/QAiRmYSj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7924,
+          "following_count": 427,
+          "like_count": 73393,
+          "listed_count": 48,
+          "media_count": 1018,
+          "tweet_count": 4164
+        },
+        "url": "https://t.co/CDCAxK3Hzw",
+        "username": "kasu48694643",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

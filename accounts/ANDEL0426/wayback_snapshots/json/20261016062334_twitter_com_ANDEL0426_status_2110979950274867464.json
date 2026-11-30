@@ -1,0 +1,331 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2110838667841601536"
+      ],
+      "media_source_tweet_id": [
+        "2110838673348673626"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2110979950274867464",
+    "created_at": "2026-10-16T06:23:34.000Z",
+    "display_text_range": [
+      0,
+      62
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T07:23:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110979950274867464"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1769917154592481280",
+          "start": 3,
+          "username": "koipatche_fern"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/pn6SGG39RE",
+          "end": 62,
+          "expanded_url": "https://x.com/koipatche_fern/status/2110838673348673626/photo/1",
+          "media_key": "3_2110838667841601536",
+          "start": 39,
+          "url": "https://t.co/pn6SGG39RE"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110979950274867464",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2110838667841601536"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 31
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110838673348673626",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @koipatche_fern: おはようございますヽ(｡･ω･｡)ﾉ https://t.co/pn6SGG39RE"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1824,
+        "media_key": "3_2110838667841601536",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUs0la7bgAAuWU9.jpg",
+        "width": 1104
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110838667841601536"
+          ],
+          "media_source_tweet_id": [
+            "2110838673348673626"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2110979950274867464",
+        "created_at": "2026-10-16T06:23:34.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T07:23:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110979950274867464"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1769917154592481280",
+              "start": 3,
+              "username": "koipatche_fern"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/pn6SGG39RE",
+              "end": 62,
+              "expanded_url": "https://x.com/koipatche_fern/status/2110838673348673626/photo/1",
+              "media_key": "3_2110838667841601536",
+              "start": 39,
+              "url": "https://t.co/pn6SGG39RE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110979950274867464",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2110838667841601536"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 31
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110838673348673626",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @koipatche_fern: おはようございますヽ(｡･ω･｡)ﾉ https://t.co/pn6SGG39RE"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110838667841601536"
+          ]
+        },
+        "author_id": "1769917154592481280",
+        "conversation_id": "2110838673348673626",
+        "created_at": "2026-10-15T21:02:11.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T22:02:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110838673348673626"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/pn6SGG39RE",
+              "end": 42,
+              "expanded_url": "https://x.com/koipatche_fern/status/2110838673348673626/photo/1",
+              "media_key": "3_2110838667841601536",
+              "start": 19,
+              "url": "https://t.co/pn6SGG39RE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110838673348673626",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2110838667841601536"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 37,
+          "impression_count": 3597,
+          "like_count": 478,
+          "quote_count": 0,
+          "reply_count": 43,
+          "retweet_count": 31
+        },
+        "reply_settings": "everyone",
+        "text": "おはようございますヽ(｡･ω･｡)ﾉ https://t.co/pn6SGG39RE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx｜高p\n推=记事本 啥都发\n纯绿聊天🚪50\n里@PoisonN8964\n小烟@yaniko3301",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 53,
+                "start": 41,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 67,
+                "start": 56,
+                "username": "yaniko3301"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrkez"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2110979950274867464",
+        "name": "A(*´꒳`*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1779,
+          "following_count": 933,
+          "like_count": 5576,
+          "listed_count": 1,
+          "media_count": 280,
+          "tweet_count": 2950
+        },
+        "url": "https://t.co/HuZvfIrkez",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-03-19T02:42:27.000Z",
+        "description": "東方と葬送のフリーレンが好きです🤗 東方はパチュリーちゃん・幽々子様・こいしちゃん推しで、葬送のフリーレンはフェルンちゃん推しです☺️ なおスパムと出会い系垢等は気付き次第即ブロックします🙅‍♀️ 相方⇒@yukina_irasutoさん アイコン＆ヘッダー⇒ @koiri514 さん",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 117,
+                "start": 102,
+                "username": "yukina_irasuto"
+              },
+              {
+                "end": 140,
+                "start": 131,
+                "username": "koiri514"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "bsky.app/profile/koipat…",
+                "end": 23,
+                "expanded_url": "https://bsky.app/profile/koipatche.bsky.social",
+                "start": 0,
+                "url": "https://t.co/yxkgQ59lIm"
+              }
+            ]
+          }
+        },
+        "id": "1769917154592481280",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110979132599529723",
+        "name": "こいパチェ",
+        "pinned_tweet_id": "2110329888540676308",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1769917154592481280/1789115719",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109087461100167169/VHYBkY4C_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5094,
+          "following_count": 4491,
+          "like_count": 94608,
+          "listed_count": 11,
+          "media_count": 4387,
+          "tweet_count": 71856
+        },
+        "url": "https://t.co/yxkgQ59lIm",
+        "username": "koipatche_fern",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

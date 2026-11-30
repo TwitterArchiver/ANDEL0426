@@ -1,0 +1,449 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120517429285838848"
+      ],
+      "media_source_tweet_id": [
+        "2120849097921831059"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1390782787301494785",
+          "name": "Touhou Project"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1390782787301494785",
+          "name": "Touhou Project"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1403427158953922560",
+          "name": "Shooting games"
+        }
+      }
+    ],
+    "conversation_id": "2121180990186070525",
+    "created_at": "2026-11-13T09:58:52.000Z",
+    "display_text_range": [
+      0,
+      53
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T10:58:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121180990186070525"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 29,
+          "start": 19,
+          "tag": "東方Project"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1855585810051219456",
+          "start": 3,
+          "username": "thitora_"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/mseFrcKsVA",
+          "end": 53,
+          "expanded_url": "https://x.com/thitora_/status/2120849097921831059/photo/1",
+          "media_key": "3_2120517429285838848",
+          "start": 30,
+          "url": "https://t.co/mseFrcKsVA"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121180990186070525",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2120517429285838848"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 253
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120849097921831059",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @thitora_: 博麗霊夢\n#東方Project https://t.co/mseFrcKsVA"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2120517429285838848",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW2XXfCbYAANmvN.jpg",
+        "width": 1712
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120517429285838848"
+          ],
+          "media_source_tweet_id": [
+            "2120849097921831059"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1390782787301494785",
+              "name": "Touhou Project"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1390782787301494785",
+              "name": "Touhou Project"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1403427158953922560",
+              "name": "Shooting games"
+            }
+          }
+        ],
+        "conversation_id": "2121180990186070525",
+        "created_at": "2026-11-13T09:58:52.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T10:58:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121180990186070525"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 29,
+              "start": 19,
+              "tag": "東方Project"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1855585810051219456",
+              "start": 3,
+              "username": "thitora_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/mseFrcKsVA",
+              "end": 53,
+              "expanded_url": "https://x.com/thitora_/status/2120849097921831059/photo/1",
+              "media_key": "3_2120517429285838848",
+              "start": 30,
+              "url": "https://t.co/mseFrcKsVA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121180990186070525",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2120517429285838848"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 253
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120849097921831059",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @thitora_: 博麗霊夢\n#東方Project https://t.co/mseFrcKsVA"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120517429285838848"
+          ]
+        },
+        "author_id": "1855585810051219456",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1390782787301494785",
+              "name": "Touhou Project"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1390782787301494785",
+              "name": "Touhou Project"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1403427158953922560",
+              "name": "Shooting games"
+            }
+          }
+        ],
+        "conversation_id": "2120849097921831059",
+        "created_at": "2026-11-12T12:00:03.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T13:00:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120849097921831059"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 15,
+              "start": 5,
+              "tag": "東方Project"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/mseFrcKsVA",
+              "end": 39,
+              "expanded_url": "https://x.com/thitora_/status/2120849097921831059/photo/1",
+              "media_key": "3_2120517429285838848",
+              "start": 16,
+              "url": "https://t.co/mseFrcKsVA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120849097921831059",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2120517429285838848"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 253,
+          "impression_count": 15808,
+          "like_count": 3399,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 253
+        },
+        "reply_settings": "everyone",
+        "text": "博麗霊夢\n#東方Project https://t.co/mseFrcKsVA"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2121180990186070525",
+        "name": "AD",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2228,
+          "following_count": 1055,
+          "like_count": 7041,
+          "listed_count": 1,
+          "media_count": 399,
+          "tweet_count": 3760
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-11-10T12:18:36.000Z",
+        "description": "illustrator/雑多/無断使用 無断転載❌ Vgen:https://t.co/X6RWcj5U4p ✉️: thitora00@gmail.com",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "vgen.co/thitora_",
+                "end": 54,
+                "expanded_url": "https://vgen.co/thitora_",
+                "start": 31,
+                "url": "https://t.co/X6RWcj5U4p"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/thitora",
+                "end": 23,
+                "expanded_url": "https://lit.link/thitora",
+                "start": 0,
+                "url": "https://t.co/PVfe0Rk0tl"
+              }
+            ]
+          }
+        },
+        "id": "1855585810051219456",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120849097921831059",
+        "name": "てぃとら",
+        "pinned_tweet_id": "2076887531384349009",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1855585810051219456/1793767844",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1945822434269282304/as_Eyhos_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3196,
+          "following_count": 329,
+          "like_count": 636,
+          "listed_count": 19,
+          "media_count": 140,
+          "tweet_count": 178
+        },
+        "url": "https://t.co/PVfe0Rk0tl",
+        "username": "thitora_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

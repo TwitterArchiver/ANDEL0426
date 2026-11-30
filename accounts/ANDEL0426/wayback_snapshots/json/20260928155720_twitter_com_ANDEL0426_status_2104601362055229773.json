@@ -1,0 +1,242 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2104538518534128017",
+    "created_at": "2026-09-28T15:57:20.000Z",
+    "display_text_range": [
+      13,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-28T16:57:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2104601362055229773"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1828948945000644608",
+          "start": 0,
+          "username": "AChan573520"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2104601362055229773",
+    "in_reply_to_user_id": "1828948945000644608",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2104599302647771308",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AChan573520 没舞舞舞劲大"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2104538518534128017",
+        "created_at": "2026-09-28T15:57:20.000Z",
+        "display_text_range": [
+          13,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-28T16:57:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2104601362055229773"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1828948945000644608",
+              "start": 0,
+              "username": "AChan573520"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104601362055229773",
+        "in_reply_to_user_id": "1828948945000644608",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2104599302647771308",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AChan573520 没舞舞舞劲大"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1828948945000644608",
+        "conversation_id": "2104538518534128017",
+        "created_at": "2026-09-28T15:49:09.000Z",
+        "display_text_range": [
+          11,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-28T16:49:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2104599302647771308"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1782410129012670464",
+              "start": 0,
+              "username": "ANDEL0426"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104599302647771308",
+        "in_reply_to_user_id": "1782410129012670464",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2104538518534128017",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ANDEL0426 舞神劲大（x"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜中推烟蛆｜互fo｜无性别认同\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 36,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 108,
+                "start": 98,
+                "username": "adCa00414"
+              },
+              {
+                "end": 123,
+                "start": 113,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2104601362055229773",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102977624972853248/F1ibTcqF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1478,
+          "following_count": 658,
+          "like_count": 3968,
+          "listed_count": 1,
+          "media_count": 188,
+          "tweet_count": 1917
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-29T00:13:39.000Z",
+        "description": "From where ,to nowhere. //这里是聿白水，你可以叫我白水喵//碎碎念和小日常//神经多样性人士//非跨但友跨🍥//欢迎互fo喵🥳",
+        "id": "1828948945000644608",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2104599406159024169",
+        "name": "聿白水_Official",
+        "pinned_tweet_id": "2027823960990327216",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1828948945000644608/1762351124",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1830095600697950209/KHh7TLJU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 39,
+          "following_count": 115,
+          "like_count": 1057,
+          "listed_count": 0,
+          "media_count": 48,
+          "tweet_count": 688
+        },
+        "url": "",
+        "username": "AChan573520",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

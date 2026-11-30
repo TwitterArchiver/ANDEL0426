@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111106658818748416",
+        "3_2111106658814562304"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2111106670281855372",
+    "created_at": "2026-10-16T14:47:07.000Z",
+    "display_text_range": [
+      0,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T15:47:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111106670281855372"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/w2FfSQefKP",
+          "end": 57,
+          "expanded_url": "https://x.com/ANDEL0426/status/2111106670281855372/photo/1",
+          "media_key": "3_2111106658818748416",
+          "start": 34,
+          "url": "https://t.co/w2FfSQefKP"
+        },
+        {
+          "display_url": "pic.x.com/w2FfSQefKP",
+          "end": 57,
+          "expanded_url": "https://x.com/ANDEL0426/status/2111106670281855372/photo/1",
+          "media_key": "3_2111106658814562304",
+          "start": 34,
+          "url": "https://t.co/w2FfSQefKP"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111106670281855372",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2111106658818748416"
+      },
+      {
+        "media_key": "3_2111106658814562304"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "感谢我朋友送的威士忌😁已严肃调自由古巴\n哦对这傻逼依旧忘不了伏特加 https://t.co/w2FfSQefKP"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2111106658818748416",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUwoUjHacAAg4Sh.jpg",
+        "width": 944
+      },
+      {
+        "height": 1560,
+        "media_key": "3_2111106658814562304",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUwoUjGakAAfKrU.jpg",
+        "width": 719
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111106658818748416",
+            "3_2111106658814562304"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2111106670281855372",
+        "created_at": "2026-10-16T14:47:07.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T15:47:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111106670281855372"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/w2FfSQefKP",
+              "end": 57,
+              "expanded_url": "https://x.com/ANDEL0426/status/2111106670281855372/photo/1",
+              "media_key": "3_2111106658818748416",
+              "start": 34,
+              "url": "https://t.co/w2FfSQefKP"
+            },
+            {
+              "display_url": "pic.x.com/w2FfSQefKP",
+              "end": 57,
+              "expanded_url": "https://x.com/ANDEL0426/status/2111106670281855372/photo/1",
+              "media_key": "3_2111106658814562304",
+              "start": 34,
+              "url": "https://t.co/w2FfSQefKP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111106670281855372",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111106658818748416"
+          },
+          {
+            "media_key": "3_2111106658814562304"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "感谢我朋友送的威士忌😁已严肃调自由古巴\n哦对这傻逼依旧忘不了伏特加 https://t.co/w2FfSQefKP"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx｜高p\n推=记事本 啥都发\n纯绿聊天🚪50\n里@PoisonN8964\n小烟@yaniko3301",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 53,
+                "start": 41,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 67,
+                "start": 56,
+                "username": "yaniko3301"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrkez"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2111106670281855372",
+        "name": "A(*´꒳`*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1823,
+          "following_count": 952,
+          "like_count": 5656,
+          "listed_count": 1,
+          "media_count": 290,
+          "tweet_count": 3018
+        },
+        "url": "https://t.co/HuZvfIrkez",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

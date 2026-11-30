@@ -1,0 +1,244 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2116426360004792433",
+    "created_at": "2026-10-31T07:08:25.000Z",
+    "display_text_range": [
+      10,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T08:08:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116427054325633360"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2110794893052596224",
+          "start": 0,
+          "username": "yc051026"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116427054325633360",
+    "in_reply_to_user_id": "2110794893052596224",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116426612300546295",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yc051026 我他妈笑爆了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2116426360004792433",
+        "created_at": "2026-10-31T07:08:25.000Z",
+        "display_text_range": [
+          10,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T08:08:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116427054325633360"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2110794893052596224",
+              "start": 0,
+              "username": "yc051026"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116427054325633360",
+        "in_reply_to_user_id": "2110794893052596224",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116426612300546295",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yc051026 我他妈笑爆了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2110794893052596224",
+        "conversation_id": "2116426360004792433",
+        "created_at": "2026-10-31T07:06:40.000Z",
+        "display_text_range": [
+          11,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T08:06:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116426612300546295"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1782410129012670464",
+              "start": 0,
+              "username": "ANDEL0426"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116426612300546295",
+        "in_reply_to_user_id": "1782410129012670464",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116426360004792433",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ANDEL0426 这种摔炮扔起来最响了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "2010.4｜烟蛆｜互fo｜ftx｜高p\n永远爱男朋友\n🚪100纯绿不➕v\n性别为猫\n里账@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 45,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2116427054325633360",
+        "name": "A(*´∇｀*)D",
+        "pinned_tweet_id": "2111578493209468938",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2115,
+          "following_count": 1058,
+          "like_count": 6794,
+          "listed_count": 1,
+          "media_count": 371,
+          "tweet_count": 3622
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-15T18:11:33.000Z",
+        "description": "就是想发点照片和碎碎念，带给大家快乐的话我会很开心，喜欢可爱的小女孩和薄肌长发帅哥，微m倾向。\n喜欢我请给我打钱呀，可互fo看情况，回礼貌私信，私信太多有可能看不见，没有🚪没有涩涩不要问啦！\n希望得到你的关注💕",
+        "id": "2110794893052596224",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2116426612300546295",
+        "name": "言辞💕",
+        "pinned_tweet_id": "2116249760428696004",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2110794893052596224/1792088891",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116253552582770688/bbh7KXUe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 282,
+          "following_count": 9,
+          "like_count": 486,
+          "listed_count": 1,
+          "media_count": 124,
+          "tweet_count": 569
+        },
+        "url": "",
+        "username": "yc051026",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

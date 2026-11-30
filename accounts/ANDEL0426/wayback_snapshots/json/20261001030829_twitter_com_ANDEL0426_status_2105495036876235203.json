@@ -1,0 +1,364 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2105285848925356033"
+      ],
+      "media_source_tweet_id": [
+        "2105285857418809437"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2105495036876235203",
+    "created_at": "2026-10-01T03:08:29.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-01T04:08:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2105495036876235203"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1827305374766264322",
+          "start": 3,
+          "username": "NyuMuji_ppp"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/jX4pLzkpTO",
+          "end": 44,
+          "expanded_url": "https://x.com/NyuMuji_ppp/status/2105285857418809437/photo/1",
+          "media_key": "3_2105285848925356033",
+          "start": 21,
+          "url": "https://t.co/jX4pLzkpTO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105495036876235203",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2105285848925356033"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 139
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105285857418809437",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @NyuMuji_ppp: レミ咲 https://t.co/jX4pLzkpTO"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2105285848925356033",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTd6U0faQAE9Hgk.jpg",
+        "width": 1451
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105285848925356033"
+          ],
+          "media_source_tweet_id": [
+            "2105285857418809437"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2105495036876235203",
+        "created_at": "2026-10-01T03:08:29.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T04:08:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105495036876235203"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1827305374766264322",
+              "start": 3,
+              "username": "NyuMuji_ppp"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/jX4pLzkpTO",
+              "end": 44,
+              "expanded_url": "https://x.com/NyuMuji_ppp/status/2105285857418809437/photo/1",
+              "media_key": "3_2105285848925356033",
+              "start": 21,
+              "url": "https://t.co/jX4pLzkpTO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105495036876235203",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2105285848925356033"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 139
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105285857418809437",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @NyuMuji_ppp: レミ咲 https://t.co/jX4pLzkpTO"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105285848925356033"
+          ]
+        },
+        "author_id": "1827305374766264322",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2105285857418809437",
+        "created_at": "2026-09-30T13:17:17.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-30T14:17:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105285857418809437"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/jX4pLzkpTO",
+              "end": 27,
+              "expanded_url": "https://x.com/NyuMuji_ppp/status/2105285857418809437/photo/1",
+              "media_key": "3_2105285848925356033",
+              "start": 4,
+              "url": "https://t.co/jX4pLzkpTO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105285857418809437",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2105285848925356033"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 111,
+          "impression_count": 5644,
+          "like_count": 1071,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 139
+        },
+        "reply_settings": "everyone",
+        "text": "レミ咲 https://t.co/jX4pLzkpTO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜无性别认同｜ftx？？？\n日本語下手desu 好兄弟@yoruheartpath\n自拍都是高p和本人线下无联系\n纯绿墙外🚪30｜墙内v🚪150解锁好友位300解锁聊天\n2.0 @adCa00414 3.0 @hamisa414（都死了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 55,
+                "start": 41,
+                "username": "yoruheartpath"
+              },
+              {
+                "end": 113,
+                "start": 103,
+                "username": "adCa00414"
+              },
+              {
+                "end": 128,
+                "start": 118,
+                "username": "hamisa414"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "尚兴市",
+        "most_recent_tweet_id": "2105495036876235203",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102977624972853248/F1ibTcqF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1491,
+          "following_count": 699,
+          "like_count": 4220,
+          "listed_count": 1,
+          "media_count": 202,
+          "tweet_count": 2055
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-24T11:23:07.000Z",
+        "description": "紅魔郷大好き人間 ﾏﾛ→ https://t.co/JBw31m3o5T",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "marshmallow-qa.com/q8vmuopmqo4hl8…",
+                "end": 36,
+                "expanded_url": "https://marshmallow-qa.com/q8vmuopmqo4hl8b?t=nWA1L9&utm_medium=url_text&utm_source=promotion",
+                "start": 13,
+                "url": "https://t.co/JBw31m3o5T"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "skeb.jp/@NyuMuji_ppp",
+                "end": 23,
+                "expanded_url": "https://skeb.jp/@NyuMuji_ppp",
+                "start": 0,
+                "url": "https://t.co/v9jGke3aER"
+              }
+            ]
+          }
+        },
+        "id": "1827305374766264322",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2105331867432161356",
+        "name": "にゅむぢ@紅楼夢E-05b",
+        "pinned_tweet_id": "2092976324046680127",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1827305374766264322/1778107978",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1981381856550420480/2GcebemA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1841,
+          "following_count": 37,
+          "like_count": 1245,
+          "listed_count": 17,
+          "media_count": 110,
+          "tweet_count": 279
+        },
+        "url": "https://t.co/v9jGke3aER",
+        "username": "NyuMuji_ppp",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

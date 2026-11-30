@@ -1,0 +1,236 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2109948434635763827",
+    "created_at": "2026-10-14T02:05:33.000Z",
+    "display_text_range": [
+      8,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T03:05:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110190242766671943"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2098856158765416449",
+          "start": 0,
+          "username": "J2Ning"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110190242766671943",
+    "in_reply_to_user_id": "2098856158765416449",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110066683985699031",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@J2Ning 别这么说别这么说"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2109948434635763827",
+        "created_at": "2026-10-14T02:05:33.000Z",
+        "display_text_range": [
+          8,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T03:05:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110190242766671943"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2098856158765416449",
+              "start": 0,
+              "username": "J2Ning"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110190242766671943",
+        "in_reply_to_user_id": "2098856158765416449",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110066683985699031",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@J2Ning 别这么说别这么说"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2098856158765416449",
+        "conversation_id": "2109948434635763827",
+        "created_at": "2026-10-13T17:54:35.000Z",
+        "display_text_range": [
+          11,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T18:54:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110066683985699031"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1782410129012670464",
+              "start": 0,
+              "username": "ANDEL0426"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110066683985699031",
+        "in_reply_to_user_id": "1782410129012670464",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1387,
+          "like_count": 16,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109948434635763827",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ANDEL0426 盘点那些二次元蛆看不起sdsnt的瞬间。两波神人的究极对决"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n自拍都是高p和本人线下无联系\n亲人@PoisonN8964\n@yaniko3301",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 42,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 66,
+                "start": 55,
+                "username": "yaniko3301"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2110190242766671943",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1700,
+          "following_count": 871,
+          "like_count": 5248,
+          "listed_count": 1,
+          "media_count": 257,
+          "tweet_count": 2714
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-12T19:29:05.000Z",
+        "description": "嗯嗯对关我屁屁",
+        "id": "2098856158765416449",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110066799232565633",
+        "name": "Ning",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2098856158765416449/1790796107",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105377461848743936/m8IHfl1s_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1,
+          "following_count": 4,
+          "like_count": 255,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 213
+        },
+        "url": "",
+        "username": "J2Ning",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

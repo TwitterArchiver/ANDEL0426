@@ -1,0 +1,320 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117018222474252288"
+      ],
+      "media_source_tweet_id": [
+        "2117018302971334746"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2117263306570490084",
+    "created_at": "2026-11-02T14:31:23.000Z",
+    "display_text_range": [
+      0,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T15:31:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117263306570490084"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1554464931214688261",
+          "start": 3,
+          "username": "oekakiDaiSuki_i"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/E1uCU36Ncv",
+          "end": 48,
+          "expanded_url": "https://x.com/oekakiDaiSuki_i/status/2117018302971334746/photo/1",
+          "media_key": "3_2117018222474252288",
+          "start": 25,
+          "url": "https://t.co/E1uCU36Ncv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117263306570490084",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2117018222474252288"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 341
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117018302971334746",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @oekakiDaiSuki_i: 四季様 https://t.co/E1uCU36Ncv"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1500,
+        "media_key": "3_2117018222474252288",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWEo212bUAA6OCX.jpg",
+        "width": 1061
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117018222474252288"
+          ],
+          "media_source_tweet_id": [
+            "2117018302971334746"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2117263306570490084",
+        "created_at": "2026-11-02T14:31:23.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T15:31:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117263306570490084"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1554464931214688261",
+              "start": 3,
+              "username": "oekakiDaiSuki_i"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/E1uCU36Ncv",
+              "end": 48,
+              "expanded_url": "https://x.com/oekakiDaiSuki_i/status/2117018302971334746/photo/1",
+              "media_key": "3_2117018222474252288",
+              "start": 25,
+              "url": "https://t.co/E1uCU36Ncv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117263306570490084",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2117018222474252288"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 341
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117018302971334746",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @oekakiDaiSuki_i: 四季様 https://t.co/E1uCU36Ncv"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117018222474252288"
+          ]
+        },
+        "author_id": "1554464931214688261",
+        "conversation_id": "2117018302971334746",
+        "created_at": "2026-11-01T22:17:50.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T23:17:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117018302971334746"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/E1uCU36Ncv",
+              "end": 27,
+              "expanded_url": "https://x.com/oekakiDaiSuki_i/status/2117018302971334746/photo/1",
+              "media_key": "3_2117018222474252288",
+              "start": 4,
+              "url": "https://t.co/E1uCU36Ncv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117018302971334746",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2117018222474252288"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 236,
+          "impression_count": 16728,
+          "like_count": 2374,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 341
+        },
+        "reply_settings": "everyone",
+        "text": "四季様 https://t.co/E1uCU36Ncv"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "我被傻逼惹麻了\n里账@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 22,
+                "start": 10,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2117263306570490084",
+        "name": "AD",
+        "pinned_tweet_id": "2116806777933386195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2117,
+          "following_count": 1062,
+          "like_count": 6850,
+          "listed_count": 1,
+          "media_count": 377,
+          "tweet_count": 3663
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-02T13:52:00.000Z",
+        "description": "再開中\n本アカ：@asuka5150_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 8,
+                "username": "asuka5150_"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/319018",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/319018",
+                "start": 0,
+                "url": "https://t.co/d0lkn1fQYF"
+              }
+            ]
+          }
+        },
+        "id": "1554464931214688261",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117018302971334746",
+        "name": "飛鳥士郎2",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554464931214688261/1741774887",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2034851070254751745/VOGbtJ3c_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5684,
+          "following_count": 110,
+          "like_count": 1054,
+          "listed_count": 44,
+          "media_count": 186,
+          "tweet_count": 1984
+        },
+        "url": "https://t.co/d0lkn1fQYF",
+        "username": "oekakiDaiSuki_i",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

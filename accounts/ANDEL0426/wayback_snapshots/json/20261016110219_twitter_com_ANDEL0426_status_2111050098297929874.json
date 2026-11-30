@@ -1,0 +1,311 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111050083777286145",
+        "3_2111050083781525504",
+        "3_2111050083794141184",
+        "3_2111050083735322624"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2111050098297929874",
+    "created_at": "2026-10-16T11:02:19.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T12:02:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111050098297929874"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/0qIuQ4rc8J",
+          "end": 28,
+          "expanded_url": "https://x.com/ANDEL0426/status/2111050098297929874/photo/1",
+          "media_key": "3_2111050083777286145",
+          "start": 5,
+          "url": "https://t.co/0qIuQ4rc8J"
+        },
+        {
+          "display_url": "pic.x.com/0qIuQ4rc8J",
+          "end": 28,
+          "expanded_url": "https://x.com/ANDEL0426/status/2111050098297929874/photo/1",
+          "media_key": "3_2111050083781525504",
+          "start": 5,
+          "url": "https://t.co/0qIuQ4rc8J"
+        },
+        {
+          "display_url": "pic.x.com/0qIuQ4rc8J",
+          "end": 28,
+          "expanded_url": "https://x.com/ANDEL0426/status/2111050098297929874/photo/1",
+          "media_key": "3_2111050083794141184",
+          "start": 5,
+          "url": "https://t.co/0qIuQ4rc8J"
+        },
+        {
+          "display_url": "pic.x.com/0qIuQ4rc8J",
+          "end": 28,
+          "expanded_url": "https://x.com/ANDEL0426/status/2111050098297929874/photo/1",
+          "media_key": "3_2111050083735322624",
+          "start": 5,
+          "url": "https://t.co/0qIuQ4rc8J"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111050098297929874",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2111050083777286145"
+      },
+      {
+        "media_key": "3_2111050083781525504"
+      },
+      {
+        "media_key": "3_2111050083794141184"
+      },
+      {
+        "media_key": "3_2111050083735322624"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "呃这么强 https://t.co/0qIuQ4rc8J"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2111050083777286145",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUv03cqakAEY_FF.jpg",
+        "width": 944
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2111050083781525504",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUv03crbQAAzVbV.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2111050083794141184",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUv03cubwAAOlwI.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2111050083735322624",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUv03cgaQAAWsIN.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111050083777286145",
+            "3_2111050083781525504",
+            "3_2111050083794141184",
+            "3_2111050083735322624"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2111050098297929874",
+        "created_at": "2026-10-16T11:02:19.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T12:02:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111050098297929874"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/0qIuQ4rc8J",
+              "end": 28,
+              "expanded_url": "https://x.com/ANDEL0426/status/2111050098297929874/photo/1",
+              "media_key": "3_2111050083777286145",
+              "start": 5,
+              "url": "https://t.co/0qIuQ4rc8J"
+            },
+            {
+              "display_url": "pic.x.com/0qIuQ4rc8J",
+              "end": 28,
+              "expanded_url": "https://x.com/ANDEL0426/status/2111050098297929874/photo/1",
+              "media_key": "3_2111050083781525504",
+              "start": 5,
+              "url": "https://t.co/0qIuQ4rc8J"
+            },
+            {
+              "display_url": "pic.x.com/0qIuQ4rc8J",
+              "end": 28,
+              "expanded_url": "https://x.com/ANDEL0426/status/2111050098297929874/photo/1",
+              "media_key": "3_2111050083794141184",
+              "start": 5,
+              "url": "https://t.co/0qIuQ4rc8J"
+            },
+            {
+              "display_url": "pic.x.com/0qIuQ4rc8J",
+              "end": 28,
+              "expanded_url": "https://x.com/ANDEL0426/status/2111050098297929874/photo/1",
+              "media_key": "3_2111050083735322624",
+              "start": 5,
+              "url": "https://t.co/0qIuQ4rc8J"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111050098297929874",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111050083777286145"
+          },
+          {
+            "media_key": "3_2111050083781525504"
+          },
+          {
+            "media_key": "3_2111050083794141184"
+          },
+          {
+            "media_key": "3_2111050083735322624"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "呃这么强 https://t.co/0qIuQ4rc8J"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx｜高p\n推=记事本 啥都发\n纯绿聊天🚪50\n里@PoisonN8964\n小烟@yaniko3301",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 53,
+                "start": 41,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 67,
+                "start": 56,
+                "username": "yaniko3301"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrkez"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2111050098297929874",
+        "name": "A(*´꒳`*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1801,
+          "following_count": 936,
+          "like_count": 5618,
+          "listed_count": 1,
+          "media_count": 284,
+          "tweet_count": 2981
+        },
+        "url": "https://t.co/HuZvfIrkez",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

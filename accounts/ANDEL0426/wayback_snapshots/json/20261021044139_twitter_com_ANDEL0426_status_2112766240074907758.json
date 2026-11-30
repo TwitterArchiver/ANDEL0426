@@ -1,0 +1,278 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112766230319058946",
+        "3_2112766230297989120",
+        "3_2112766230293807104",
+        "3_2112766230335750144"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2112766240074907758",
+    "created_at": "2026-10-21T04:41:39.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T05:41:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112766240074907758"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/YZ6ENzJ3kp",
+          "end": 28,
+          "expanded_url": "https://x.com/ANDEL0426/status/2112766240074907758/photo/1",
+          "media_key": "3_2112766230319058946",
+          "start": 5,
+          "url": "https://t.co/YZ6ENzJ3kp"
+        },
+        {
+          "display_url": "pic.x.com/YZ6ENzJ3kp",
+          "end": 28,
+          "expanded_url": "https://x.com/ANDEL0426/status/2112766240074907758/photo/1",
+          "media_key": "3_2112766230297989120",
+          "start": 5,
+          "url": "https://t.co/YZ6ENzJ3kp"
+        },
+        {
+          "display_url": "pic.x.com/YZ6ENzJ3kp",
+          "end": 28,
+          "expanded_url": "https://x.com/ANDEL0426/status/2112766240074907758/photo/1",
+          "media_key": "3_2112766230293807104",
+          "start": 5,
+          "url": "https://t.co/YZ6ENzJ3kp"
+        },
+        {
+          "display_url": "pic.x.com/YZ6ENzJ3kp",
+          "end": 28,
+          "expanded_url": "https://x.com/ANDEL0426/status/2112766240074907758/photo/1",
+          "media_key": "3_2112766230335750144",
+          "start": 5,
+          "url": "https://t.co/YZ6ENzJ3kp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112766240074907758",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2112766230319058946"
+      },
+      {
+        "media_key": "3_2112766230297989120"
+      },
+      {
+        "media_key": "3_2112766230293807104"
+      },
+      {
+        "media_key": "3_2112766230335750144"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "来了来了 https://t.co/YZ6ENzJ3kp"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1534,
+        "media_key": "3_2112766230319058946",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVINsUub0AIdjkP.jpg",
+        "width": 1206
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2112766230297989120",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVINsUpaUAAoExM.jpg",
+        "width": 942
+      },
+      {
+        "height": 1367,
+        "media_key": "3_2112766230293807104",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVINsUoagAAq7wS.jpg",
+        "width": 1206
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2112766230335750144",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVINsUyagAAOOIB.jpg",
+        "width": 942
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112766230319058946",
+            "3_2112766230297989120",
+            "3_2112766230293807104",
+            "3_2112766230335750144"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2112766240074907758",
+        "created_at": "2026-10-21T04:41:39.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T05:41:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112766240074907758"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/YZ6ENzJ3kp",
+              "end": 28,
+              "expanded_url": "https://x.com/ANDEL0426/status/2112766240074907758/photo/1",
+              "media_key": "3_2112766230319058946",
+              "start": 5,
+              "url": "https://t.co/YZ6ENzJ3kp"
+            },
+            {
+              "display_url": "pic.x.com/YZ6ENzJ3kp",
+              "end": 28,
+              "expanded_url": "https://x.com/ANDEL0426/status/2112766240074907758/photo/1",
+              "media_key": "3_2112766230297989120",
+              "start": 5,
+              "url": "https://t.co/YZ6ENzJ3kp"
+            },
+            {
+              "display_url": "pic.x.com/YZ6ENzJ3kp",
+              "end": 28,
+              "expanded_url": "https://x.com/ANDEL0426/status/2112766240074907758/photo/1",
+              "media_key": "3_2112766230293807104",
+              "start": 5,
+              "url": "https://t.co/YZ6ENzJ3kp"
+            },
+            {
+              "display_url": "pic.x.com/YZ6ENzJ3kp",
+              "end": 28,
+              "expanded_url": "https://x.com/ANDEL0426/status/2112766240074907758/photo/1",
+              "media_key": "3_2112766230335750144",
+              "start": 5,
+              "url": "https://t.co/YZ6ENzJ3kp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112766240074907758",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2112766230319058946"
+          },
+          {
+            "media_key": "3_2112766230297989120"
+          },
+          {
+            "media_key": "3_2112766230293807104"
+          },
+          {
+            "media_key": "3_2112766230335750144"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "来了来了 https://t.co/YZ6ENzJ3kp"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "2010.4｜烟蛆｜互fo｜ftx｜高p\n推=记事本 啥都发\n非单 永远爱对象\n🚪50 没有v 过了给你唱尼古喵喵op\n小烟@yaniko3301",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 73,
+                "start": 62,
+                "username": "yaniko3301"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrkez"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2112766240074907758",
+        "name": "A(*´∇｀*)D",
+        "pinned_tweet_id": "2111578493209468938",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2072,
+          "following_count": 1030,
+          "like_count": 6299,
+          "listed_count": 1,
+          "media_count": 331,
+          "tweet_count": 3372
+        },
+        "url": "https://t.co/HuZvfIrkez",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

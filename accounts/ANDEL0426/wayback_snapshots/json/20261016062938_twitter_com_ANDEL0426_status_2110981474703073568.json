@@ -1,0 +1,211 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2110981450703196160"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2110981474703073568",
+    "created_at": "2026-10-16T06:29:38.000Z",
+    "display_text_range": [
+      0,
+      1
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T07:29:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2110981474703073568"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/42BncX4P6S",
+          "end": 25,
+          "expanded_url": "https://x.com/ANDEL0426/status/2110981474703073568/video/1",
+          "media_key": "13_2110981450703196160",
+          "start": 2,
+          "url": "https://t.co/42BncX4P6S"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110981474703073568",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2110981450703196160"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "， https://t.co/42BncX4P6S"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 5233,
+        "height": 1280,
+        "media_key": "13_2110981450703196160",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2110981450703196160/img/eZPEvF0HLBzsYzzZ.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110981450703196160/vid/avc1/320x694/CPtLtYIOGuquACoF.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110981450703196160/vid/avc1/480x1040/fDUVxJcsuQVE7ZNk.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110981450703196160/vid/avc1/590x1280/UHTYVwkmdH6GACSN.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2110981450703196160/pl/5ncjLmmV9eqXJdLi.m3u8"
+          }
+        ],
+        "width": 590
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2110981450703196160"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2110981474703073568",
+        "created_at": "2026-10-16T06:29:38.000Z",
+        "display_text_range": [
+          0,
+          1
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T07:29:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110981474703073568"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/42BncX4P6S",
+              "end": 25,
+              "expanded_url": "https://x.com/ANDEL0426/status/2110981474703073568/video/1",
+              "media_key": "13_2110981450703196160",
+              "start": 2,
+              "url": "https://t.co/42BncX4P6S"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110981474703073568",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2110981450703196160"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "， https://t.co/42BncX4P6S"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx｜高p\n推=记事本 啥都发\n纯绿聊天🚪50\n里@PoisonN8964\n小烟@yaniko3301",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 53,
+                "start": 41,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 67,
+                "start": 56,
+                "username": "yaniko3301"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrkez"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2110981474703073568",
+        "name": "A(*´꒳`*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1779,
+          "following_count": 933,
+          "like_count": 5578,
+          "listed_count": 1,
+          "media_count": 281,
+          "tweet_count": 2955
+        },
+        "url": "https://t.co/HuZvfIrkez",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

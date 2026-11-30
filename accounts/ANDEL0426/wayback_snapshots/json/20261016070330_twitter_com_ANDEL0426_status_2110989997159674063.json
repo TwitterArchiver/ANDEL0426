@@ -1,0 +1,289 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2110777666899173490",
+    "created_at": "2026-10-16T07:03:30.000Z",
+    "display_text_range": [
+      24,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T08:03:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110989997159674063"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2102355772441296896",
+          "start": 0,
+          "username": "GylieHyasm"
+        },
+        {
+          "end": 23,
+          "id": "2020885231210012673",
+          "start": 12,
+          "username": "jake060922"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110989997159674063",
+    "in_reply_to_user_id": "2102355772441296896",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110989181220684139",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@GylieHyasm @jake060922 进个高中生都算天才"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2110777666899173490",
+        "created_at": "2026-10-16T07:03:30.000Z",
+        "display_text_range": [
+          24,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T08:03:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110989997159674063"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2102355772441296896",
+              "start": 0,
+              "username": "GylieHyasm"
+            },
+            {
+              "end": 23,
+              "id": "2020885231210012673",
+              "start": 12,
+              "username": "jake060922"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110989997159674063",
+        "in_reply_to_user_id": "2102355772441296896",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110989181220684139",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@GylieHyasm @jake060922 进个高中生都算天才"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2102355772441296896",
+        "conversation_id": "2110777666899173490",
+        "created_at": "2026-10-16T07:00:15.000Z",
+        "display_text_range": [
+          23,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T08:00:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110989181220684139"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2020885231210012673",
+              "start": 0,
+              "username": "jake060922"
+            },
+            {
+              "end": 22,
+              "id": "1782410129012670464",
+              "start": 12,
+              "username": "ANDEL0426"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110989181220684139",
+        "in_reply_to_user_id": "2020885231210012673",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110781829913760227",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@jake060922 @ANDEL0426 有脑子谁会踏入这个圈子，都是初中，中专，辍学等等，目前没有看到高知"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx｜高p\n推=记事本 啥都发\n纯绿聊天🚪50\n里@PoisonN8964\n小烟@yaniko3301",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 53,
+                "start": 41,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 67,
+                "start": 56,
+                "username": "yaniko3301"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrkez"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2110989997159674063",
+        "name": "A(*´꒳`*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1781,
+          "following_count": 933,
+          "like_count": 5592,
+          "listed_count": 1,
+          "media_count": 282,
+          "tweet_count": 2962
+        },
+        "url": "https://t.co/HuZvfIrkez",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-22T11:16:39.000Z",
+        "description": "纯乐乐",
+        "id": "2102355772441296896",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110989181220684139",
+        "name": "独语斜阑",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2102355772441296896/1790083538",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102388762382618624/S22Mi3aG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3,
+          "following_count": 25,
+          "like_count": 930,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 108
+        },
+        "url": "",
+        "username": "GylieHyasm",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-09T15:39:30.000Z",
+        "description": "",
+        "id": "2020885231210012673",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110784984613294510",
+        "name": "一个疯子",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2020885231210012673/1791981047",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110347583831126016/oR6ZB8M4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2,
+          "following_count": 16,
+          "like_count": 16,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 21
+        },
+        "url": "",
+        "username": "jake060922",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

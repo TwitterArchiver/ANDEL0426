@@ -1,0 +1,653 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2121100883618566566",
+    "created_at": "2026-11-14T00:08:07.000Z",
+    "display_text_range": [
+      9,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T01:08:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121394711084806634"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1729424462846803968",
+          "start": 0,
+          "username": "Aoniwa_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121394711084806634",
+    "in_reply_to_user_id": "1729424462846803968",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121328866216272105",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Aoniwa_ 卧操。！"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1258,
+        "media_key": "3_2121328708061650944",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXB5OH_aYAAMnUU.jpg",
+        "width": 1280
+      },
+      {
+        "height": 1706,
+        "media_key": "3_2121328717553364992",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXB5OrWacAArZ6a.jpg",
+        "width": 1280
+      },
+      {
+        "height": 682,
+        "media_key": "3_2121328725644193792",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXB5PJfasAANibu.jpg",
+        "width": 1280
+      },
+      {
+        "height": 684,
+        "media_key": "3_2121328732900319232",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXB5PkhaYAABkX3.jpg",
+        "width": 548
+      },
+      {
+        "height": 1058,
+        "media_key": "3_2121328739443519488",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXB5P85bsAAjM68.jpg",
+        "width": 1170
+      },
+      {
+        "height": 299,
+        "media_key": "3_2121328746699628544",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXB5QX7bIAA5EXi.jpg",
+        "width": 300
+      },
+      {
+        "height": 905,
+        "media_key": "3_2121328752424849408",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXB5QtQbEAAbR7y.jpg",
+        "width": 884
+      },
+      {
+        "height": 854,
+        "media_key": "3_2121328759496478720",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXB5RHmbkAA93ja.jpg",
+        "width": 878
+      },
+      {
+        "height": 264,
+        "media_key": "3_2121328768753217536",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXB5RqFaMAACXCu.jpg",
+        "width": 300
+      },
+      {
+        "height": 1106,
+        "media_key": "3_2121328774956609536",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXB5SBMacAA0NpV.jpg",
+        "width": 1080
+      },
+      {
+        "height": 287,
+        "media_key": "3_2121328783924068352",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXB5SimbAAA8EH_.jpg",
+        "width": 300
+      },
+      {
+        "height": 1279,
+        "media_key": "3_2121328789934469120",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXB5S4_acAAfKgr.jpg",
+        "width": 1280
+      },
+      {
+        "height": 753,
+        "media_key": "3_2121328802932592640",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXB5TpaaEAA_gUI.jpg",
+        "width": 1206
+      },
+      {
+        "height": 1068,
+        "media_key": "3_2121328811149271040",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXB5UIBaoAAUJop.jpg",
+        "width": 1280
+      },
+      {
+        "height": 405,
+        "media_key": "3_2121328819986649090",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXB5Uo8aUAIMnj-.jpg",
+        "width": 405
+      },
+      {
+        "height": 640,
+        "media_key": "3_2121328827347636224",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXB5VEXaEAACP_E.jpg",
+        "width": 640
+      },
+      {
+        "height": 496,
+        "media_key": "3_2121328834662506497",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXB5VfnaIAEah9q.jpg",
+        "width": 378
+      },
+      {
+        "height": 300,
+        "media_key": "3_2121328841914564608",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXB5V6obwAA4135.jpg",
+        "width": 296
+      },
+      {
+        "height": 922,
+        "media_key": "3_2121328848168259584",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXB5WR7bkAAYaZM.jpg",
+        "width": 886
+      },
+      {
+        "height": 1383,
+        "media_key": "3_2121328857467019265",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXB5W0kbYAEDuUa.jpg",
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2121100883618566566",
+        "created_at": "2026-11-14T00:08:07.000Z",
+        "display_text_range": [
+          9,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T01:08:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121394711084806634"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1729424462846803968",
+              "start": 0,
+              "username": "Aoniwa_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121394711084806634",
+        "in_reply_to_user_id": "1729424462846803968",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121328866216272105",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Aoniwa_ 卧操。！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121328708061650944",
+            "3_2121328717553364992",
+            "3_2121328725644193792",
+            "3_2121328732900319232",
+            "3_2121328739443519488",
+            "3_2121328746699628544",
+            "3_2121328752424849408",
+            "3_2121328759496478720",
+            "3_2121328768753217536",
+            "3_2121328774956609536",
+            "3_2121328783924068352",
+            "3_2121328789934469120",
+            "3_2121328802932592640",
+            "3_2121328811149271040",
+            "3_2121328819986649090",
+            "3_2121328827347636224",
+            "3_2121328834662506497",
+            "3_2121328841914564608",
+            "3_2121328848168259584",
+            "3_2121328857467019265"
+          ]
+        },
+        "author_id": "1729424462846803968",
+        "conversation_id": "2121100883618566566",
+        "created_at": "2026-11-13T19:46:28.000Z",
+        "display_text_range": [
+          10,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T20:46:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121328866216272105"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1782410129012670464",
+              "start": 0,
+              "username": "ANDEL0426"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/xwI0MzGqJe",
+              "end": 34,
+              "expanded_url": "https://x.com/Aoniwa_/status/2121328866216272105/photo/1",
+              "media_key": "3_2121328708061650944",
+              "start": 11,
+              "url": "https://t.co/xwI0MzGqJe"
+            },
+            {
+              "display_url": "pic.x.com/xwI0MzGqJe",
+              "end": 34,
+              "expanded_url": "https://x.com/Aoniwa_/status/2121328866216272105/photo/2",
+              "media_key": "3_2121328717553364992",
+              "start": 11,
+              "url": "https://t.co/xwI0MzGqJe"
+            },
+            {
+              "display_url": "pic.x.com/xwI0MzGqJe",
+              "end": 34,
+              "expanded_url": "https://x.com/Aoniwa_/status/2121328866216272105/photo/3",
+              "media_key": "3_2121328725644193792",
+              "start": 11,
+              "url": "https://t.co/xwI0MzGqJe"
+            },
+            {
+              "display_url": "pic.x.com/xwI0MzGqJe",
+              "end": 34,
+              "expanded_url": "https://x.com/Aoniwa_/status/2121328866216272105/photo/4",
+              "media_key": "3_2121328732900319232",
+              "start": 11,
+              "url": "https://t.co/xwI0MzGqJe"
+            },
+            {
+              "display_url": "pic.x.com/xwI0MzGqJe",
+              "end": 34,
+              "expanded_url": "https://x.com/Aoniwa_/status/2121328866216272105/photo/5",
+              "media_key": "3_2121328739443519488",
+              "start": 11,
+              "url": "https://t.co/xwI0MzGqJe"
+            },
+            {
+              "display_url": "pic.x.com/xwI0MzGqJe",
+              "end": 34,
+              "expanded_url": "https://x.com/Aoniwa_/status/2121328866216272105/photo/6",
+              "media_key": "3_2121328746699628544",
+              "start": 11,
+              "url": "https://t.co/xwI0MzGqJe"
+            },
+            {
+              "display_url": "pic.x.com/xwI0MzGqJe",
+              "end": 34,
+              "expanded_url": "https://x.com/Aoniwa_/status/2121328866216272105/photo/7",
+              "media_key": "3_2121328752424849408",
+              "start": 11,
+              "url": "https://t.co/xwI0MzGqJe"
+            },
+            {
+              "display_url": "pic.x.com/xwI0MzGqJe",
+              "end": 34,
+              "expanded_url": "https://x.com/Aoniwa_/status/2121328866216272105/photo/8",
+              "media_key": "3_2121328759496478720",
+              "start": 11,
+              "url": "https://t.co/xwI0MzGqJe"
+            },
+            {
+              "display_url": "pic.x.com/xwI0MzGqJe",
+              "end": 34,
+              "expanded_url": "https://x.com/Aoniwa_/status/2121328866216272105/photo/9",
+              "media_key": "3_2121328768753217536",
+              "start": 11,
+              "url": "https://t.co/xwI0MzGqJe"
+            },
+            {
+              "display_url": "pic.x.com/xwI0MzGqJe",
+              "end": 34,
+              "expanded_url": "https://x.com/Aoniwa_/status/2121328866216272105/photo/10",
+              "media_key": "3_2121328774956609536",
+              "start": 11,
+              "url": "https://t.co/xwI0MzGqJe"
+            },
+            {
+              "display_url": "pic.x.com/xwI0MzGqJe",
+              "end": 34,
+              "expanded_url": "https://x.com/Aoniwa_/status/2121328866216272105/photo/11",
+              "media_key": "3_2121328783924068352",
+              "start": 11,
+              "url": "https://t.co/xwI0MzGqJe"
+            },
+            {
+              "display_url": "pic.x.com/xwI0MzGqJe",
+              "end": 34,
+              "expanded_url": "https://x.com/Aoniwa_/status/2121328866216272105/photo/12",
+              "media_key": "3_2121328789934469120",
+              "start": 11,
+              "url": "https://t.co/xwI0MzGqJe"
+            },
+            {
+              "display_url": "pic.x.com/xwI0MzGqJe",
+              "end": 34,
+              "expanded_url": "https://x.com/Aoniwa_/status/2121328866216272105/photo/13",
+              "media_key": "3_2121328802932592640",
+              "start": 11,
+              "url": "https://t.co/xwI0MzGqJe"
+            },
+            {
+              "display_url": "pic.x.com/xwI0MzGqJe",
+              "end": 34,
+              "expanded_url": "https://x.com/Aoniwa_/status/2121328866216272105/photo/14",
+              "media_key": "3_2121328811149271040",
+              "start": 11,
+              "url": "https://t.co/xwI0MzGqJe"
+            },
+            {
+              "display_url": "pic.x.com/xwI0MzGqJe",
+              "end": 34,
+              "expanded_url": "https://x.com/Aoniwa_/status/2121328866216272105/photo/15",
+              "media_key": "3_2121328819986649090",
+              "start": 11,
+              "url": "https://t.co/xwI0MzGqJe"
+            },
+            {
+              "display_url": "pic.x.com/xwI0MzGqJe",
+              "end": 34,
+              "expanded_url": "https://x.com/Aoniwa_/status/2121328866216272105/photo/16",
+              "media_key": "3_2121328827347636224",
+              "start": 11,
+              "url": "https://t.co/xwI0MzGqJe"
+            },
+            {
+              "display_url": "pic.x.com/xwI0MzGqJe",
+              "end": 34,
+              "expanded_url": "https://x.com/Aoniwa_/status/2121328866216272105/photo/17",
+              "media_key": "3_2121328834662506497",
+              "start": 11,
+              "url": "https://t.co/xwI0MzGqJe"
+            },
+            {
+              "display_url": "pic.x.com/xwI0MzGqJe",
+              "end": 34,
+              "expanded_url": "https://x.com/Aoniwa_/status/2121328866216272105/photo/18",
+              "media_key": "3_2121328841914564608",
+              "start": 11,
+              "url": "https://t.co/xwI0MzGqJe"
+            },
+            {
+              "display_url": "pic.x.com/xwI0MzGqJe",
+              "end": 34,
+              "expanded_url": "https://x.com/Aoniwa_/status/2121328866216272105/photo/19",
+              "media_key": "3_2121328848168259584",
+              "start": 11,
+              "url": "https://t.co/xwI0MzGqJe"
+            },
+            {
+              "display_url": "pic.x.com/xwI0MzGqJe",
+              "end": 34,
+              "expanded_url": "https://x.com/Aoniwa_/status/2121328866216272105/photo/20",
+              "media_key": "3_2121328857467019265",
+              "start": 11,
+              "url": "https://t.co/xwI0MzGqJe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121328866216272105",
+        "in_reply_to_user_id": "1782410129012670464",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2121328708061650944"
+          },
+          {
+            "media_key": "3_2121328717553364992"
+          },
+          {
+            "media_key": "3_2121328725644193792"
+          },
+          {
+            "media_key": "3_2121328732900319232"
+          },
+          {
+            "media_key": "3_2121328739443519488"
+          },
+          {
+            "media_key": "3_2121328746699628544"
+          },
+          {
+            "media_key": "3_2121328752424849408"
+          },
+          {
+            "media_key": "3_2121328759496478720"
+          },
+          {
+            "media_key": "3_2121328768753217536"
+          },
+          {
+            "media_key": "3_2121328774956609536"
+          },
+          {
+            "media_key": "3_2121328783924068352"
+          },
+          {
+            "media_key": "3_2121328789934469120"
+          },
+          {
+            "media_key": "3_2121328802932592640"
+          },
+          {
+            "media_key": "3_2121328811149271040"
+          },
+          {
+            "media_key": "3_2121328819986649090"
+          },
+          {
+            "media_key": "3_2121328827347636224"
+          },
+          {
+            "media_key": "3_2121328834662506497"
+          },
+          {
+            "media_key": "3_2121328841914564608"
+          },
+          {
+            "media_key": "3_2121328848168259584"
+          },
+          {
+            "media_key": "3_2121328857467019265"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121100883618566566",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ANDEL0426 https://t.co/xwI0MzGqJe"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2121394711084806634",
+        "name": "AD",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2223,
+          "following_count": 1054,
+          "like_count": 7052,
+          "listed_count": 1,
+          "media_count": 400,
+          "tweet_count": 3767
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-11-28T08:58:28.000Z",
+        "description": "苦逼建筑生\n尝试在推卖专辑，有感兴趣的可以私聊或者咸🐟看品相\n其他问题直接问得了，只要别是片哥月抛什么就行",
+        "id": "1729424462846803968",
+        "is_identity_verified": false,
+        "location": "🛏️",
+        "most_recent_tweet_id": "2121328866216272105",
+        "name": "Aoniwa",
+        "pinned_tweet_id": "2115486960290820349",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1729424462846803968/1701162386",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082874623629393920/ZWwahR4Z_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 18,
+          "following_count": 303,
+          "like_count": 786,
+          "listed_count": 0,
+          "media_count": 285,
+          "tweet_count": 969
+        },
+        "url": "",
+        "username": "Aoniwa_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

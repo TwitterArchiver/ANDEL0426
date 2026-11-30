@@ -1,0 +1,271 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2123804564940005802",
+    "created_at": "2026-11-21T10:35:34.000Z",
+    "display_text_range": [
+      15,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T11:35:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124089330633466152"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2026596460536705024",
+          "start": 0,
+          "username": "D1zz1ngZephyr"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124089330633466152",
+    "in_reply_to_user_id": "2026596460536705024",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123804564940005802",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@D1zz1ngZephyr 来"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1494,
+        "media_key": "3_2123804554982793216",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXlE_YgbIAA8AGb.jpg",
+        "width": 1320
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2123804564940005802",
+        "created_at": "2026-11-21T10:35:34.000Z",
+        "display_text_range": [
+          15,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T11:35:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124089330633466152"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2026596460536705024",
+              "start": 0,
+              "username": "D1zz1ngZephyr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124089330633466152",
+        "in_reply_to_user_id": "2026596460536705024",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123804564940005802",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@D1zz1ngZephyr 来"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123804554982793216"
+          ]
+        },
+        "author_id": "2026596460536705024",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2123804564940005802",
+        "created_at": "2026-11-20T15:44:01.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T16:44:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123804564940005802"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/rzbOU6T0cz",
+              "end": 51,
+              "expanded_url": "https://x.com/D1zz1ngZephyr/status/2123804564940005802/photo/1",
+              "media_key": "3_2123804554982793216",
+              "start": 28,
+              "url": "https://t.co/rzbOU6T0cz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123804564940005802",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123804554982793216"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 4786,
+          "like_count": 199,
+          "quote_count": 1,
+          "reply_count": 40,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "我，我，我10fo了！！\n雖然很少但也是一小步，對吧！ https://t.co/rzbOU6T0cz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "烂蛆一条\n里@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 6,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrkez"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2124089330633466152",
+        "name": "AD",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2282,
+          "following_count": 1054,
+          "like_count": 7318,
+          "listed_count": 1,
+          "media_count": 424,
+          "tweet_count": 3942
+        },
+        "url": "https://t.co/HuZvfIrkez",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-25T09:54:38.000Z",
+        "description": "19/isfj/🇨🇳\nChinese/English/Japanese🆗\nSwitch👉 SW-3514-8406-8023\nI like 👉Cyberpunk 2077/Hoshino Ai\nAnimation and games.",
+        "id": "2026596460536705024",
+        "is_identity_verified": false,
+        "location": "China",
+        "most_recent_tweet_id": "2124065927788687374",
+        "name": "Zephyr",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026596460536705024/1794357264",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120314113524191232/S6CbCAPS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 137,
+          "following_count": 139,
+          "like_count": 1499,
+          "listed_count": 0,
+          "media_count": 48,
+          "tweet_count": 330
+        },
+        "url": "",
+        "username": "D1zz1ngZephyr",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

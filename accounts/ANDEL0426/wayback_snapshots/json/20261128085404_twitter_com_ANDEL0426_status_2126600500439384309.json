@@ -1,0 +1,438 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126465699807961088"
+      ],
+      "media_source_tweet_id": [
+        "2126466110006689946"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1390782787301494785",
+          "name": "Touhou Project"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1390782787301494785",
+          "name": "Touhou Project"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1403427158953922560",
+          "name": "Shooting games"
+        }
+      }
+    ],
+    "conversation_id": "2126600500439384309",
+    "created_at": "2026-11-28T08:54:04.000Z",
+    "display_text_range": [
+      0,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T09:54:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126600500439384309"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 27,
+          "start": 17,
+          "tag": "東方Project"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1370409106159202317",
+          "start": 3,
+          "username": "bollzzalguy"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/rIAUNfSWay",
+          "end": 51,
+          "expanded_url": "https://x.com/bollzzalguy/status/2126466110006689946/photo/1",
+          "media_key": "3_2126465699807961088",
+          "start": 28,
+          "url": "https://t.co/rIAUNfSWay"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126600500439384309",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2126465699807961088"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 663
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126466110006689946",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @bollzzalguy: #東方Project https://t.co/rIAUNfSWay"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2250,
+        "media_key": "3_2126465699807961088",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYK5SZgbIAAaUQk.jpg",
+        "width": 1500
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126465699807961088"
+          ],
+          "media_source_tweet_id": [
+            "2126466110006689946"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1390782787301494785",
+              "name": "Touhou Project"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1390782787301494785",
+              "name": "Touhou Project"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1403427158953922560",
+              "name": "Shooting games"
+            }
+          }
+        ],
+        "conversation_id": "2126600500439384309",
+        "created_at": "2026-11-28T08:54:04.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T09:54:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126600500439384309"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 27,
+              "start": 17,
+              "tag": "東方Project"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1370409106159202317",
+              "start": 3,
+              "username": "bollzzalguy"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/rIAUNfSWay",
+              "end": 51,
+              "expanded_url": "https://x.com/bollzzalguy/status/2126466110006689946/photo/1",
+              "media_key": "3_2126465699807961088",
+              "start": 28,
+              "url": "https://t.co/rIAUNfSWay"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126600500439384309",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2126465699807961088"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 663
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126466110006689946",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @bollzzalguy: #東方Project https://t.co/rIAUNfSWay"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126465699807961088"
+          ]
+        },
+        "author_id": "1370409106159202317",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1390782787301494785",
+              "name": "Touhou Project"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1390782787301494785",
+              "name": "Touhou Project"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1403427158953922560",
+              "name": "Shooting games"
+            }
+          }
+        ],
+        "conversation_id": "2126466110006689946",
+        "created_at": "2026-11-28T00:00:03.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T01:00:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126466110006689946"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 10,
+              "start": 0,
+              "tag": "東方Project"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/rIAUNfSWay",
+              "end": 34,
+              "expanded_url": "https://x.com/bollzzalguy/status/2126466110006689946/photo/1",
+              "media_key": "3_2126465699807961088",
+              "start": 11,
+              "url": "https://t.co/rIAUNfSWay"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126466110006689946",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2126465699807961088"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1751,
+          "impression_count": 30861,
+          "like_count": 7323,
+          "quote_count": 4,
+          "reply_count": 4,
+          "retweet_count": 663
+        },
+        "reply_settings": "everyone",
+        "text": "#東方Project https://t.co/rIAUNfSWay"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2126600500439384309",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2343,
+          "following_count": 1096,
+          "like_count": 7731,
+          "listed_count": 2,
+          "media_count": 454,
+          "tweet_count": 4166
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-03-12T16:19:32.000Z",
+        "description": "▪︎Illustration (Mainly Touhou)\n▪︎No Requests / No Commissions\n▪︎​Influenced by よまいり先生(古河おどろ)",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/117065019",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/117065019",
+                "start": 0,
+                "url": "https://t.co/lplbyvuIXp"
+              }
+            ]
+          }
+        },
+        "id": "1370409106159202317",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126466110006689946",
+        "name": "밥도둑-(짜장마스터)/zazangmaster",
+        "pinned_tweet_id": "2063466528046284839",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1370409106159202317/1657281688",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1937746792499814400/axwaVWw-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 16695,
+          "following_count": 37,
+          "like_count": 184,
+          "listed_count": 95,
+          "media_count": 224,
+          "tweet_count": 244
+        },
+        "url": "https://t.co/lplbyvuIXp",
+        "username": "bollzzalguy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

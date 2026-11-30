@@ -1,0 +1,394 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117207897113522176"
+      ],
+      "media_source_tweet_id": [
+        "2117208766815072280"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "This entity tracks all conversations that mention dinner.",
+          "id": "1006588737344507905",
+          "name": "Dinner"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "This entity tracks all conversations that mention dinner.",
+          "id": "1006588737344507905",
+          "name": "Dinner"
+        }
+      }
+    ],
+    "conversation_id": "2117265918049079531",
+    "created_at": "2026-11-02T14:41:46.000Z",
+    "display_text_range": [
+      0,
+      45
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T15:41:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117265918049079531"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1521319326221217792",
+          "start": 3,
+          "username": "W178_"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/cRmiu8tAhb",
+          "end": 45,
+          "expanded_url": "https://x.com/W178_/status/2117208766815072280/photo/1",
+          "media_key": "3_2117207897113522176",
+          "start": 22,
+          "url": "https://t.co/cRmiu8tAhb"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117265918049079531",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "alt_text": "【月軍 玉兎防衛隊 固形食枯渇または現地食料調達が不可能と判断した場合における最終手段の説明】\n\n①全玉兎隊共通 最終食料確保の内容について\nその場で食料となる玉兎を班ごとに隊長が判断する。この時隊長の命令に従わなかったり、反抗する行為は軍紀違反行為とし、いかなる場合も身を捧げなければならない。\n事前に食料志願者として申し出る場合、神聖な愛月心と勇気ある行動を評し、食料志願者の心臓か脳またはその両方を取り除き、月の都に捧げる。これはとても名誉なことであり、最も正しい決断である。\n\n②食料として選ばれるに値する適切な玉兎優先順位の詳細\n玉兎隊では、主に｢前線玉兎｣｢後衛玉兎｣に区別される。見分け方について、一般的に耳が立っていれば前線向き。横に垂れていれば後衛向きとされる。\n現状 前線玉兎は自爆突撃などの兵器として温存、育成する必要があるため、支援指揮を得意とする後衛玉兎の中でも最も能力が低く 隊に属する価値の無い玉兎が食料として採用される。\n戦果を成さない玉兎であっても、仲間に身を捧げ貢献することが可能。無駄なく活用できるこのシステムに抗議する馬鹿は存在しない。\n\n③兎肉を欲するあまりに仲間内で相殺する事案が多発している件について\n月軍では、いかなる場合であっても仲間内で争う行為は禁止である。\nもし事実が発覚した場合、月軍所属軍人としての基本的な権限を破棄。最も残酷な方法で浄化する\n\n④兎肉の調理・摂取方法 神聖な月の地に配慮し、臓器を散らかさずに慎重に素早く解体。各班の指示に従い平等に食すこと。兎肉の味を調味料などで加工する事は禁じられている。一度食せば永久に、仲間の味を忘れてはならない。但し煮る焼く行為は許可する。また、兎肉を食す際、後ろを振り返る行動は神の無礼に値するため、決して行ってはならない。\n摂取行為が完了した場合、速やかに浄化作業を実行する。これにより魂は親愛なる我ら故郷 月に還る。",
+        "media_key": "3_2117207897113522176"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 101
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117208766815072280",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @W178_: 今日の夕飯はお鍋かな https://t.co/cRmiu8tAhb"
+  },
+  "includes": {
+    "media": [
+      {
+        "alt_text": "【月軍 玉兎防衛隊 固形食枯渇または現地食料調達が不可能と判断した場合における最終手段の説明】\n\n①全玉兎隊共通 最終食料確保の内容について\nその場で食料となる玉兎を班ごとに隊長が判断する。この時隊長の命令に従わなかったり、反抗する行為は軍紀違反行為とし、いかなる場合も身を捧げなければならない。\n事前に食料志願者として申し出る場合、神聖な愛月心と勇気ある行動を評し、食料志願者の心臓か脳またはその両方を取り除き、月の都に捧げる。これはとても名誉なことであり、最も正しい決断である。\n\n②食料として選ばれるに値する適切な玉兎優先順位の詳細\n玉兎隊では、主に｢前線玉兎｣｢後衛玉兎｣に区別される。見分け方について、一般的に耳が立っていれば前線向き。横に垂れていれば後衛向きとされる。\n現状 前線玉兎は自爆突撃などの兵器として温存、育成する必要があるため、支援指揮を得意とする後衛玉兎の中でも最も能力が低く 隊に属する価値の無い玉兎が食料として採用される。\n戦果を成さない玉兎であっても、仲間に身を捧げ貢献することが可能。無駄なく活用できるこのシステムに抗議する馬鹿は存在しない。\n\n③兎肉を欲するあまりに仲間内で相殺する事案が多発している件について\n月軍では、いかなる場合であっても仲間内で争う行為は禁止である。\nもし事実が発覚した場合、月軍所属軍人としての基本的な権限を破棄。最も残酷な方法で浄化する\n\n④兎肉の調理・摂取方法 神聖な月の地に配慮し、臓器を散らかさずに慎重に素早く解体。各班の指示に従い平等に食すこと。兎肉の味を調味料などで加工する事は禁じられている。一度食せば永久に、仲間の味を忘れてはならない。但し煮る焼く行為は許可する。また、兎肉を食す際、後ろを振り返る行動は神の無礼に値するため、決して行ってはならない。\n摂取行為が完了した場合、速やかに浄化作業を実行する。これにより魂は親愛なる我ら故郷 月に還る。",
+        "height": 3496,
+        "media_key": "3_2117207897113522176",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWHVXW8acAAZoIA.jpg",
+        "width": 2779
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117207897113522176"
+          ],
+          "media_source_tweet_id": [
+            "2117208766815072280"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "This entity tracks all conversations that mention dinner.",
+              "id": "1006588737344507905",
+              "name": "Dinner"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity tracks all conversations that mention dinner.",
+              "id": "1006588737344507905",
+              "name": "Dinner"
+            }
+          }
+        ],
+        "conversation_id": "2117265918049079531",
+        "created_at": "2026-11-02T14:41:46.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T15:41:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117265918049079531"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1521319326221217792",
+              "start": 3,
+              "username": "W178_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/cRmiu8tAhb",
+              "end": 45,
+              "expanded_url": "https://x.com/W178_/status/2117208766815072280/photo/1",
+              "media_key": "3_2117207897113522176",
+              "start": 22,
+              "url": "https://t.co/cRmiu8tAhb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117265918049079531",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "alt_text": "【月軍 玉兎防衛隊 固形食枯渇または現地食料調達が不可能と判断した場合における最終手段の説明】\n\n①全玉兎隊共通 最終食料確保の内容について\nその場で食料となる玉兎を班ごとに隊長が判断する。この時隊長の命令に従わなかったり、反抗する行為は軍紀違反行為とし、いかなる場合も身を捧げなければならない。\n事前に食料志願者として申し出る場合、神聖な愛月心と勇気ある行動を評し、食料志願者の心臓か脳またはその両方を取り除き、月の都に捧げる。これはとても名誉なことであり、最も正しい決断である。\n\n②食料として選ばれるに値する適切な玉兎優先順位の詳細\n玉兎隊では、主に｢前線玉兎｣｢後衛玉兎｣に区別される。見分け方について、一般的に耳が立っていれば前線向き。横に垂れていれば後衛向きとされる。\n現状 前線玉兎は自爆突撃などの兵器として温存、育成する必要があるため、支援指揮を得意とする後衛玉兎の中でも最も能力が低く 隊に属する価値の無い玉兎が食料として採用される。\n戦果を成さない玉兎であっても、仲間に身を捧げ貢献することが可能。無駄なく活用できるこのシステムに抗議する馬鹿は存在しない。\n\n③兎肉を欲するあまりに仲間内で相殺する事案が多発している件について\n月軍では、いかなる場合であっても仲間内で争う行為は禁止である。\nもし事実が発覚した場合、月軍所属軍人としての基本的な権限を破棄。最も残酷な方法で浄化する\n\n④兎肉の調理・摂取方法 神聖な月の地に配慮し、臓器を散らかさずに慎重に素早く解体。各班の指示に従い平等に食すこと。兎肉の味を調味料などで加工する事は禁じられている。一度食せば永久に、仲間の味を忘れてはならない。但し煮る焼く行為は許可する。また、兎肉を食す際、後ろを振り返る行動は神の無礼に値するため、決して行ってはならない。\n摂取行為が完了した場合、速やかに浄化作業を実行する。これにより魂は親愛なる我ら故郷 月に還る。",
+            "media_key": "3_2117207897113522176"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 101
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117208766815072280",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @W178_: 今日の夕飯はお鍋かな https://t.co/cRmiu8tAhb"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117207897113522176"
+          ]
+        },
+        "author_id": "1521319326221217792",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "This entity tracks all conversations that mention dinner.",
+              "id": "1006588737344507905",
+              "name": "Dinner"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity tracks all conversations that mention dinner.",
+              "id": "1006588737344507905",
+              "name": "Dinner"
+            }
+          }
+        ],
+        "conversation_id": "2117208766815072280",
+        "created_at": "2026-11-02T10:54:40.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T11:54:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117208766815072280"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/cRmiu8tAhb",
+              "end": 34,
+              "expanded_url": "https://x.com/W178_/status/2117208766815072280/photo/1",
+              "media_key": "3_2117207897113522176",
+              "start": 11,
+              "url": "https://t.co/cRmiu8tAhb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117208766815072280",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "alt_text": "【月軍 玉兎防衛隊 固形食枯渇または現地食料調達が不可能と判断した場合における最終手段の説明】\n\n①全玉兎隊共通 最終食料確保の内容について\nその場で食料となる玉兎を班ごとに隊長が判断する。この時隊長の命令に従わなかったり、反抗する行為は軍紀違反行為とし、いかなる場合も身を捧げなければならない。\n事前に食料志願者として申し出る場合、神聖な愛月心と勇気ある行動を評し、食料志願者の心臓か脳またはその両方を取り除き、月の都に捧げる。これはとても名誉なことであり、最も正しい決断である。\n\n②食料として選ばれるに値する適切な玉兎優先順位の詳細\n玉兎隊では、主に｢前線玉兎｣｢後衛玉兎｣に区別される。見分け方について、一般的に耳が立っていれば前線向き。横に垂れていれば後衛向きとされる。\n現状 前線玉兎は自爆突撃などの兵器として温存、育成する必要があるため、支援指揮を得意とする後衛玉兎の中でも最も能力が低く 隊に属する価値の無い玉兎が食料として採用される。\n戦果を成さない玉兎であっても、仲間に身を捧げ貢献することが可能。無駄なく活用できるこのシステムに抗議する馬鹿は存在しない。\n\n③兎肉を欲するあまりに仲間内で相殺する事案が多発している件について\n月軍では、いかなる場合であっても仲間内で争う行為は禁止である。\nもし事実が発覚した場合、月軍所属軍人としての基本的な権限を破棄。最も残酷な方法で浄化する\n\n④兎肉の調理・摂取方法 神聖な月の地に配慮し、臓器を散らかさずに慎重に素早く解体。各班の指示に従い平等に食すこと。兎肉の味を調味料などで加工する事は禁じられている。一度食せば永久に、仲間の味を忘れてはならない。但し煮る焼く行為は許可する。また、兎肉を食す際、後ろを振り返る行動は神の無礼に値するため、決して行ってはならない。\n摂取行為が完了した場合、速やかに浄化作業を実行する。これにより魂は親愛なる我ら故郷 月に還る。",
+            "media_key": "3_2117207897113522176"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 215,
+          "impression_count": 6624,
+          "like_count": 995,
+          "quote_count": 3,
+          "reply_count": 3,
+          "retweet_count": 101
+        },
+        "reply_settings": "everyone",
+        "text": "今日の夕飯はお鍋かな https://t.co/cRmiu8tAhb"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "我被傻逼惹麻了\n里账@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 22,
+                "start": 10,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2117265918049079531",
+        "name": "AD",
+        "pinned_tweet_id": "2116806777933386195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2117,
+          "following_count": 1062,
+          "like_count": 6861,
+          "listed_count": 1,
+          "media_count": 377,
+          "tweet_count": 3670
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-05-03T02:43:09.000Z",
+        "description": "",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "skeb.jp/@w178",
+                "end": 23,
+                "expanded_url": "https://skeb.jp/@w178",
+                "start": 0,
+                "url": "https://t.co/pMuCAQ35lU"
+              }
+            ]
+          }
+        },
+        "id": "1521319326221217792",
+        "is_identity_verified": false,
+        "location": "w178maguro@gmail.com",
+        "most_recent_tweet_id": "2117208766815072280",
+        "name": "わーっ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1521319326221217792/1729656300",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1784550659649634304/l6yrLOtk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 20394,
+          "following_count": 17,
+          "like_count": 4136,
+          "listed_count": 99,
+          "media_count": 425,
+          "tweet_count": 1447
+        },
+        "url": "https://t.co/pMuCAQ35lU",
+        "username": "W178_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

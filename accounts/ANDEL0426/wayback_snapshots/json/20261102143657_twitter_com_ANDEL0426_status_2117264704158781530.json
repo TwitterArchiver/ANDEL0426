@@ -1,0 +1,310 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117191206623211520"
+      ],
+      "media_source_tweet_id": [
+        "2117191225019449391"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2117264704158781530",
+    "created_at": "2026-11-02T14:36:57.000Z",
+    "display_text_range": [
+      0,
+      53
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T15:36:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117264704158781530"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1975397513227354113",
+          "start": 3,
+          "username": "Hina_kamiyama11"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/SaVDnRnJzn",
+          "end": 53,
+          "expanded_url": "https://x.com/Hina_kamiyama11/status/2117191225019449391/photo/1",
+          "media_key": "3_2117191206623211520",
+          "start": 30,
+          "url": "https://t.co/SaVDnRnJzn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117264704158781530",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2117191206623211520"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 43
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117191225019449391",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Hina_kamiyama11: 突然感觉库存好少 https://t.co/SaVDnRnJzn"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2592,
+        "media_key": "3_2117191206623211520",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWHGL2BbcAANMYo.jpg",
+        "width": 3456
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117191206623211520"
+          ],
+          "media_source_tweet_id": [
+            "2117191225019449391"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2117264704158781530",
+        "created_at": "2026-11-02T14:36:57.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T15:36:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117264704158781530"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1975397513227354113",
+              "start": 3,
+              "username": "Hina_kamiyama11"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/SaVDnRnJzn",
+              "end": 53,
+              "expanded_url": "https://x.com/Hina_kamiyama11/status/2117191225019449391/photo/1",
+              "media_key": "3_2117191206623211520",
+              "start": 30,
+              "url": "https://t.co/SaVDnRnJzn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117264704158781530",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117191206623211520"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 43
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117191225019449391",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Hina_kamiyama11: 突然感觉库存好少 https://t.co/SaVDnRnJzn"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117191206623211520"
+          ]
+        },
+        "author_id": "1975397513227354113",
+        "conversation_id": "2117191225019449391",
+        "created_at": "2026-11-02T09:44:58.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T10:44:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117191225019449391"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/SaVDnRnJzn",
+              "end": 32,
+              "expanded_url": "https://x.com/Hina_kamiyama11/status/2117191225019449391/photo/1",
+              "media_key": "3_2117191206623211520",
+              "start": 9,
+              "url": "https://t.co/SaVDnRnJzn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117191225019449391",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117191206623211520"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 290,
+          "impression_count": 19276,
+          "like_count": 1751,
+          "quote_count": 1,
+          "reply_count": 19,
+          "retweet_count": 43
+        },
+        "reply_settings": "everyone",
+        "text": "突然感觉库存好少 https://t.co/SaVDnRnJzn"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "我被傻逼惹麻了\n里账@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 22,
+                "start": 10,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2117264718842974266",
+        "name": "AD",
+        "pinned_tweet_id": "2116806777933386195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2117,
+          "following_count": 1062,
+          "like_count": 6857,
+          "listed_count": 1,
+          "media_count": 377,
+          "tweet_count": 3667
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-07T03:07:42.000Z",
+        "description": "平常心\n备用机 @0ff_Lakbi",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 8,
+                "username": "0ff_Lakbi"
+              }
+            ]
+          }
+        },
+        "id": "1975397513227354113",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117194766307987581",
+        "name": "hina",
+        "pinned_tweet_id": "2090666626069016806",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1975397513227354113/1773282562",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2077211353870426112/gcEU-3VK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15309,
+          "following_count": 1395,
+          "like_count": 21405,
+          "listed_count": 49,
+          "media_count": 235,
+          "tweet_count": 3938
+        },
+        "url": "",
+        "username": "Hina_kamiyama11",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

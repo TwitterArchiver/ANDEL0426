@@ -1,0 +1,326 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2116740989079650304"
+      ],
+      "media_source_tweet_id": [
+        "2116741000416948602"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2117264718842974266",
+    "created_at": "2026-11-02T14:37:00.000Z",
+    "display_text_range": [
+      0,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T15:37:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117264718842974266"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1911220262751899648",
+          "start": 3,
+          "username": "genshi_neki"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/JGCEdsXKUj",
+          "end": 40,
+          "expanded_url": "https://x.com/genshi_neki/status/2116741000416948602/photo/1",
+          "media_key": "3_2116740989079650304",
+          "start": 17,
+          "url": "https://t.co/JGCEdsXKUj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117264718842974266",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2116740989079650304"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 319
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116741000416948602",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @genshi_neki: https://t.co/JGCEdsXKUj"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2116740989079650304",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWAstu-aAAA_Z9b.jpg",
+        "width": 1454
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116740989079650304"
+          ],
+          "media_source_tweet_id": [
+            "2116741000416948602"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2117264718842974266",
+        "created_at": "2026-11-02T14:37:00.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T15:37:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117264718842974266"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1911220262751899648",
+              "start": 3,
+              "username": "genshi_neki"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/JGCEdsXKUj",
+              "end": 40,
+              "expanded_url": "https://x.com/genshi_neki/status/2116741000416948602/photo/1",
+              "media_key": "3_2116740989079650304",
+              "start": 17,
+              "url": "https://t.co/JGCEdsXKUj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117264718842974266",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2116740989079650304"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 319
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116741000416948602",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @genshi_neki: https://t.co/JGCEdsXKUj"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116740989079650304"
+          ]
+        },
+        "author_id": "1911220262751899648",
+        "conversation_id": "2116741000416948602",
+        "created_at": "2026-11-01T03:55:56.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T04:55:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116741000416948602"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/JGCEdsXKUj",
+              "end": 23,
+              "expanded_url": "https://x.com/genshi_neki/status/2116741000416948602/photo/1",
+              "media_key": "3_2116740989079650304",
+              "start": 0,
+              "url": "https://t.co/JGCEdsXKUj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116741000416948602",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2116740989079650304"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 641,
+          "impression_count": 38714,
+          "like_count": 4928,
+          "quote_count": 2,
+          "reply_count": 0,
+          "retweet_count": 319
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/JGCEdsXKUj"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "我被傻逼惹麻了\n里账@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 22,
+                "start": 10,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2117264718842974266",
+        "name": "AD",
+        "pinned_tweet_id": "2116806777933386195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2117,
+          "following_count": 1062,
+          "like_count": 6857,
+          "listed_count": 1,
+          "media_count": 377,
+          "tweet_count": 3667
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-13T00:50:03.000Z",
+        "description": "ぎゃんちゅーねきです。\n🎨skeb ▷▶ https://t.co/nEiBDUm9qE\n🟥YouTube ▷▶︎ https://t.co/AlDhndmrhl\nサブアカウント(@ragi_konata)",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 102,
+                "start": 90,
+                "username": "ragi_konata"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "skeb.jp/@genshi_neki",
+                "end": 44,
+                "expanded_url": "https://skeb.jp/@genshi_neki",
+                "start": 21,
+                "url": "https://t.co/nEiBDUm9qE"
+              },
+              {
+                "display_url": "youtube.com/@genshi_neki?s…",
+                "end": 81,
+                "expanded_url": "https://youtube.com/@genshi_neki?si=bsBBADwt6tWp9IeH",
+                "start": 58,
+                "url": "https://t.co/AlDhndmrhl"
+              }
+            ]
+          }
+        },
+        "id": "1911220262751899648",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116885860922917285",
+        "name": "ぎゃんちゅ💸ゆっくり",
+        "pinned_tweet_id": "2102705858857849205",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1911220262751899648/1793029445",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099786101435305984/jYCF5-ln_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9911,
+          "following_count": 572,
+          "like_count": 7802,
+          "listed_count": 30,
+          "media_count": 71,
+          "tweet_count": 2049
+        },
+        "url": "",
+        "username": "genshi_neki",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

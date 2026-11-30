@@ -1,0 +1,297 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2117212745938423817",
+    "created_at": "2026-11-02T12:18:23.000Z",
+    "display_text_range": [
+      8,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T13:18:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117229836460839144"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2104095699289923584",
+          "start": 0,
+          "username": "FNXEOO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117229836460839144",
+    "in_reply_to_user_id": "2104095699289923584",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117212745938423817",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@FNXEOO 他咋了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2373,
+        "media_key": "3_2117212715643265024",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWHZv1XbYAA-4a1.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2373,
+        "media_key": "3_2117212727538282497",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWHZwhra8AEqUzb.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2373,
+        "media_key": "3_2117212738565079040",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWHZxKwagAAWI24.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2117212745938423817",
+        "created_at": "2026-11-02T12:18:23.000Z",
+        "display_text_range": [
+          8,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T13:18:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117229836460839144"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2104095699289923584",
+              "start": 0,
+              "username": "FNXEOO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117229836460839144",
+        "in_reply_to_user_id": "2104095699289923584",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117212745938423817",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@FNXEOO 他咋了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117212715643265024",
+            "3_2117212727538282497",
+            "3_2117212738565079040"
+          ]
+        },
+        "author_id": "2104095699289923584",
+        "conversation_id": "2117212745938423817",
+        "created_at": "2026-11-02T11:10:29.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T12:10:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117212745938423817"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/JMlPiEEdjL",
+              "end": 163,
+              "expanded_url": "https://x.com/FNXEOO/status/2117212745938423817/photo/1",
+              "media_key": "3_2117212715643265024",
+              "start": 140,
+              "url": "https://t.co/JMlPiEEdjL"
+            },
+            {
+              "display_url": "pic.x.com/JMlPiEEdjL",
+              "end": 163,
+              "expanded_url": "https://x.com/FNXEOO/status/2117212745938423817/photo/1",
+              "media_key": "3_2117212727538282497",
+              "start": 140,
+              "url": "https://t.co/JMlPiEEdjL"
+            },
+            {
+              "display_url": "pic.x.com/JMlPiEEdjL",
+              "end": 163,
+              "expanded_url": "https://x.com/FNXEOO/status/2117212745938423817/photo/1",
+              "media_key": "3_2117212738565079040",
+              "start": 140,
+              "url": "https://t.co/JMlPiEEdjL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117212745938423817",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117212715643265024"
+          },
+          {
+            "media_key": "3_2117212727538282497"
+          },
+          {
+            "media_key": "3_2117212738565079040"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 282,
+          "like_count": 10,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "真好玩，我今天一直在想你主页发了什么坏话，跟你斗真有趣૮₍ᵔ⤙ᵔ ₎ა\n回家看到这些我又能跟你隔空对话了。~\n喔喔，唉……我不评价，我就发出来让我互关乐一下，包括某个同类，我的大号锁了，不知道某人能不能看到这些，太搞笑了\n害，别隔空喊话了，你直接像搞我这样搞她我还能继续陪你玩玩 https://t.co/JMlPiEEdjL"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "2010.4｜烟蛆｜ftx\n永远爱男朋友\n性别为猫\n里账@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 28,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2117229836460839144",
+        "name": "A(*´∇｀*)D",
+        "pinned_tweet_id": "2116806777933386195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2118,
+          "following_count": 1063,
+          "like_count": 6842,
+          "listed_count": 1,
+          "media_count": 376,
+          "tweet_count": 3657
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-27T06:31:02.000Z",
+        "description": "穆穆3.0",
+        "id": "2104095699289923584",
+        "is_identity_verified": false,
+        "location": "Your heart♡",
+        "most_recent_tweet_id": "2117221931674161564",
+        "name": "fnxeoo",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2104095699289923584/1790491677",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105395619720560640/ctuJBO_s_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 106,
+          "following_count": 133,
+          "like_count": 704,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 204
+        },
+        "url": "",
+        "username": "FNXEOO",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

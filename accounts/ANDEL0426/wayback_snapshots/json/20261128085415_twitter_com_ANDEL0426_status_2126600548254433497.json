@@ -1,0 +1,459 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2047835488032280576"
+      ],
+      "media_source_tweet_id": [
+        "2047835498161557516"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "description": "Drawing and sketching",
+          "id": "847869251595542528",
+          "name": "Drawing & illustration"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Drawing and sketching",
+          "id": "847869251595542528",
+          "name": "Drawing & illustration"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Visual Arts",
+          "id": "1046577790353428480",
+          "name": "Visual arts"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1265660441822281728",
+          "name": "Art"
+        }
+      }
+    ],
+    "conversation_id": "2126600548254433497",
+    "created_at": "2026-11-28T08:54:15.000Z",
+    "display_text_range": [
+      0,
+      45
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T09:54:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126600548254433497"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1370409106159202317",
+          "start": 3,
+          "username": "bollzzalguy"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/jjMw66rxtR",
+          "end": 45,
+          "expanded_url": "https://x.com/bollzzalguy/status/2047835498161557516/photo/1",
+          "media_key": "3_2047835488032280576",
+          "start": 22,
+          "url": "https://t.co/jjMw66rxtR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126600548254433497",
+    "lang": "de",
+    "media_metadata": [
+      {
+        "media_key": "3_2047835488032280576"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 528
+    },
+    "referenced_tweets": [
+      {
+        "id": "2047835498161557516",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @bollzzalguy: rkgk https://t.co/jjMw66rxtR"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1500,
+        "media_key": "3_2047835488032280576",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HGtfhsaaUAAYNcc.jpg",
+        "width": 1000
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2047835488032280576"
+          ],
+          "media_source_tweet_id": [
+            "2047835498161557516"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Visual Arts",
+              "id": "1046577790353428480",
+              "name": "Visual arts"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265660441822281728",
+              "name": "Art"
+            }
+          }
+        ],
+        "conversation_id": "2126600548254433497",
+        "created_at": "2026-11-28T08:54:15.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T09:54:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126600548254433497"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1370409106159202317",
+              "start": 3,
+              "username": "bollzzalguy"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/jjMw66rxtR",
+              "end": 45,
+              "expanded_url": "https://x.com/bollzzalguy/status/2047835498161557516/photo/1",
+              "media_key": "3_2047835488032280576",
+              "start": 22,
+              "url": "https://t.co/jjMw66rxtR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126600548254433497",
+        "lang": "de",
+        "media_metadata": [
+          {
+            "media_key": "3_2047835488032280576"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 528
+        },
+        "referenced_tweets": [
+          {
+            "id": "2047835498161557516",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @bollzzalguy: rkgk https://t.co/jjMw66rxtR"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2047835488032280576"
+          ]
+        },
+        "author_id": "1370409106159202317",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Visual Arts",
+              "id": "1046577790353428480",
+              "name": "Visual arts"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265660441822281728",
+              "name": "Art"
+            }
+          }
+        ],
+        "conversation_id": "2047835498161557516",
+        "created_at": "2026-04-25T00:30:04.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-04-25T01:30:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2047835498161557516"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/jjMw66rxtR",
+              "end": 28,
+              "expanded_url": "https://x.com/bollzzalguy/status/2047835498161557516/photo/1",
+              "media_key": "3_2047835488032280576",
+              "start": 5,
+              "url": "https://t.co/jjMw66rxtR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2047835498161557516",
+        "lang": "de",
+        "media_metadata": [
+          {
+            "media_key": "3_2047835488032280576"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 385,
+          "impression_count": 37031,
+          "like_count": 3873,
+          "quote_count": 2,
+          "reply_count": 1,
+          "retweet_count": 528
+        },
+        "reply_settings": "everyone",
+        "text": "rkgk https://t.co/jjMw66rxtR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2126600548254433497",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2343,
+          "following_count": 1096,
+          "like_count": 7732,
+          "listed_count": 2,
+          "media_count": 454,
+          "tweet_count": 4167
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-03-12T16:19:32.000Z",
+        "description": "▪︎Illustration (Mainly Touhou)\n▪︎No Requests / No Commissions\n▪︎​Influenced by よまいり先生(古河おどろ)",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/117065019",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/117065019",
+                "start": 0,
+                "url": "https://t.co/lplbyvuIXp"
+              }
+            ]
+          }
+        },
+        "id": "1370409106159202317",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126466110006689946",
+        "name": "밥도둑-(짜장마스터)/zazangmaster",
+        "pinned_tweet_id": "2063466528046284839",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1370409106159202317/1657281688",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1937746792499814400/axwaVWw-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 16695,
+          "following_count": 37,
+          "like_count": 184,
+          "listed_count": 95,
+          "media_count": 224,
+          "tweet_count": 244
+        },
+        "url": "https://t.co/lplbyvuIXp",
+        "username": "bollzzalguy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

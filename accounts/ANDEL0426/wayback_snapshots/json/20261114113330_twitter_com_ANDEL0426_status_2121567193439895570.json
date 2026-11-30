@@ -1,0 +1,244 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2121503284737507837",
+    "created_at": "2026-11-14T11:33:30.000Z",
+    "display_text_range": [
+      15,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T12:33:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121567193439895570"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2113023691852591104",
+          "start": 0,
+          "username": "MIMIsama_8964"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121567193439895570",
+    "in_reply_to_user_id": "2113023691852591104",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121525080526409916",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MIMIsama_8964 说了一句看看你们电脑里的vrc就被踢出去了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2121503284737507837",
+        "created_at": "2026-11-14T11:33:30.000Z",
+        "display_text_range": [
+          15,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T12:33:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121567193439895570"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2113023691852591104",
+              "start": 0,
+              "username": "MIMIsama_8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121567193439895570",
+        "in_reply_to_user_id": "2113023691852591104",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121525080526409916",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MIMIsama_8964 说了一句看看你们电脑里的vrc就被踢出去了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2113023691852591104",
+        "conversation_id": "2121503284737507837",
+        "created_at": "2026-11-14T08:46:09.000Z",
+        "display_text_range": [
+          11,
+          96
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T09:46:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121525080526409916"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1782410129012670464",
+              "start": 0,
+              "username": "ANDEL0426"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121525080526409916",
+        "in_reply_to_user_id": "1782410129012670464",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 313,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121503284737507837",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ANDEL0426 能被vrc接纳且留下后为此花费几千购买设备的多少是有点说法的👍在一个随时换皮换号转生的游戏里很多人投入的居然都是真情实感，我觉得那些带人erp的来和这些人一比简直就弱爆了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2121567193439895570",
+        "name": "AD",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2224,
+          "following_count": 1055,
+          "like_count": 7053,
+          "listed_count": 1,
+          "media_count": 403,
+          "tweet_count": 3776
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-21T21:45:42.000Z",
+        "description": "都是随便瞎几把发的，lgbtia+全友好\n雷傻逼和粉红/isfp    纯黄推请别fo我\nMIMI UP 碎碎念/测评神必物质\n已地狱归来，目前有钱测评很多物质\n有什么想看的物质可以私信我\n哦对了",
+        "id": "2113023691852591104",
+        "is_identity_verified": false,
+        "location": "宛平南路600号",
+        "most_recent_tweet_id": "2121545349521395763",
+        "name": "米哥，梦想哭了。",
+        "pinned_tweet_id": "2118991614492422226",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2113023691852591104/1793800984",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113032953794334720/xCobtvqR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 335,
+          "following_count": 82,
+          "like_count": 488,
+          "listed_count": 0,
+          "media_count": 36,
+          "tweet_count": 402
+        },
+        "url": "",
+        "username": "MIMIsama_8964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,298 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120462590006706176"
+      ],
+      "media_source_tweet_id": [
+        "2120462600035287154"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2120756841487716379",
+    "created_at": "2026-11-12T05:53:27.000Z",
+    "display_text_range": [
+      0,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T06:53:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120756841487716379"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2015843198388838400",
+          "start": 3,
+          "username": "Ryucha_V"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/afL3zdTnuJ",
+          "end": 37,
+          "expanded_url": "https://x.com/Ryucha_V/status/2120462600035287154/photo/1",
+          "media_key": "3_2120462590006706176",
+          "start": 14,
+          "url": "https://t.co/afL3zdTnuJ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120756841487716379",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2120462590006706176"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 260
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120462600035287154",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Ryucha_V: https://t.co/afL3zdTnuJ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3000,
+        "media_key": "3_2120462590006706176",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW1lfazawAAZIiV.jpg",
+        "width": 2000
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120462590006706176"
+          ],
+          "media_source_tweet_id": [
+            "2120462600035287154"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2120756841487716379",
+        "created_at": "2026-11-12T05:53:27.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T06:53:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120756841487716379"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2015843198388838400",
+              "start": 3,
+              "username": "Ryucha_V"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/afL3zdTnuJ",
+              "end": 37,
+              "expanded_url": "https://x.com/Ryucha_V/status/2120462600035287154/photo/1",
+              "media_key": "3_2120462590006706176",
+              "start": 14,
+              "url": "https://t.co/afL3zdTnuJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120756841487716379",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2120462590006706176"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 260
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120462600035287154",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Ryucha_V: https://t.co/afL3zdTnuJ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120462590006706176"
+          ]
+        },
+        "author_id": "2015843198388838400",
+        "conversation_id": "2120462600035287154",
+        "created_at": "2026-11-11T10:24:14.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T11:24:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120462600035287154"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/afL3zdTnuJ",
+              "end": 23,
+              "expanded_url": "https://x.com/Ryucha_V/status/2120462600035287154/photo/1",
+              "media_key": "3_2120462590006706176",
+              "start": 0,
+              "url": "https://t.co/afL3zdTnuJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120462600035287154",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2120462590006706176"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 255,
+          "impression_count": 15995,
+          "like_count": 3110,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 260
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/afL3zdTnuJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2120756841487716379",
+        "name": "AD",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2202,
+          "following_count": 1054,
+          "like_count": 6980,
+          "listed_count": 1,
+          "media_count": 394,
+          "tweet_count": 3740
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-26T17:44:38.000Z",
+        "description": "",
+        "id": "2015843198388838400",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120526068952314250",
+        "name": "Ryucha",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2015843198388838400/1776619148",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2048317745473982464/qPBaegL3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 397,
+          "following_count": 415,
+          "like_count": 1946,
+          "listed_count": 5,
+          "media_count": 15,
+          "tweet_count": 24
+        },
+        "url": "",
+        "username": "Ryucha_V",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,455 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121574440282796033"
+      ],
+      "media_source_tweet_id": [
+        "2121574636752359561"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1390782787301494785",
+          "name": "Touhou Project"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1390782787301494785",
+          "name": "Touhou Project"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1403427158953922560",
+          "name": "Shooting games"
+        }
+      }
+    ],
+    "conversation_id": "2122011888427110686",
+    "created_at": "2026-11-15T17:00:33.000Z",
+    "display_text_range": [
+      0,
+      62
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T18:00:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122011888427110686"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 38,
+          "start": 28,
+          "tag": "東方Project"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2108456273058598912",
+          "start": 3,
+          "username": "baiteru_art"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/r3qg6GvUZQ",
+          "end": 62,
+          "expanded_url": "https://x.com/baiteru_art/status/2121574636752359561/photo/1",
+          "media_key": "3_2121574440282796033",
+          "start": 39,
+          "url": "https://t.co/r3qg6GvUZQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122011888427110686",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2121574440282796033"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 275
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121574636752359561",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @baiteru_art: 優曇華院イナバ　再載　＃東方Project https://t.co/r3qg6GvUZQ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4093,
+        "media_key": "3_2121574440282796033",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXFYtn2asAE_Zlf.jpg",
+        "width": 2894
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121574440282796033"
+          ],
+          "media_source_tweet_id": [
+            "2121574636752359561"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1390782787301494785",
+              "name": "Touhou Project"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1390782787301494785",
+              "name": "Touhou Project"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1403427158953922560",
+              "name": "Shooting games"
+            }
+          }
+        ],
+        "conversation_id": "2122011888427110686",
+        "created_at": "2026-11-15T17:00:33.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T18:00:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122011888427110686"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 38,
+              "start": 28,
+              "tag": "東方Project"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2108456273058598912",
+              "start": 3,
+              "username": "baiteru_art"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/r3qg6GvUZQ",
+              "end": 62,
+              "expanded_url": "https://x.com/baiteru_art/status/2121574636752359561/photo/1",
+              "media_key": "3_2121574440282796033",
+              "start": 39,
+              "url": "https://t.co/r3qg6GvUZQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122011888427110686",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2121574440282796033"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 275
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121574636752359561",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @baiteru_art: 優曇華院イナバ　再載　＃東方Project https://t.co/r3qg6GvUZQ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121574440282796033"
+          ]
+        },
+        "author_id": "2108456273058598912",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1390782787301494785",
+              "name": "Touhou Project"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1390782787301494785",
+              "name": "Touhou Project"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1403427158953922560",
+              "name": "Shooting games"
+            }
+          }
+        ],
+        "conversation_id": "2121574636752359561",
+        "created_at": "2026-11-14T12:03:05.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T13:03:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121574636752359561"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 21,
+              "start": 11,
+              "tag": "東方Project"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/r3qg6GvUZQ",
+              "end": 45,
+              "expanded_url": "https://x.com/baiteru_art/status/2121574636752359561/photo/1",
+              "media_key": "3_2121574440282796033",
+              "start": 22,
+              "url": "https://t.co/r3qg6GvUZQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121574636752359561",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2121574440282796033"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 699,
+          "impression_count": 23104,
+          "like_count": 4304,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 275
+        },
+        "reply_settings": "everyone",
+        "text": "優曇華院イナバ　再載　＃東方Project https://t.co/r3qg6GvUZQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2122011888427110686",
+        "name": "AD",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2221,
+          "following_count": 1050,
+          "like_count": 7124,
+          "listed_count": 1,
+          "media_count": 408,
+          "tweet_count": 3810
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-09T07:16:24.000Z",
+        "description": "17 / 東方Project中心に絵を描いてます\n初心者ですが頑張ります 無断利用❌\n【Skeb】https://t.co/y1UGLAme1x \n【FunBox】https://t.co/HrNxdzOqcg",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "skeb.jp/@baiteru",
+                "end": 72,
+                "expanded_url": "https://skeb.jp/@baiteru",
+                "start": 49,
+                "url": "https://t.co/y1UGLAme1x"
+              },
+              {
+                "display_url": "baiteru-art.fanbox.cc",
+                "end": 105,
+                "expanded_url": "https://baiteru-art.fanbox.cc/",
+                "start": 82,
+                "url": "https://t.co/HrNxdzOqcg"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/130081629",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/130081629",
+                "start": 0,
+                "url": "https://t.co/wjJvRicsMU"
+              }
+            ]
+          }
+        },
+        "id": "2108456273058598912",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121574636752359561",
+        "name": "ばいてる/baiteru",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2108456273058598912/1794377939",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108467744610082816/ilzc3n8E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 619,
+          "following_count": 30,
+          "like_count": 317,
+          "listed_count": 3,
+          "media_count": 16,
+          "tweet_count": 34
+        },
+        "url": "https://t.co/wjJvRicsMU",
+        "username": "baiteru_art",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

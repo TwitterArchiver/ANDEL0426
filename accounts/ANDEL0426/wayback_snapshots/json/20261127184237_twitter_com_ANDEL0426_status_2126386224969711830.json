@@ -1,0 +1,343 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2126386224969711830",
+    "created_at": "2026-11-27T18:42:37.000Z",
+    "display_text_range": [
+      0,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T19:42:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126386224969711830"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/snow_bnuuyy/st…",
+          "end": 35,
+          "expanded_url": "https://twitter.com/snow_bnuuyy/status/2126330431733682525",
+          "start": 12,
+          "url": "https://t.co/WMerc66Eli"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126386224969711830",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126330431733682525",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "哦哦这个好好玩啊都来玩 https://t.co/WMerc66Eli"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 62793,
+        "height": 902,
+        "media_key": "13_2126330314817421312",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2126330314817421312/img/-P-4_7EcsqMPuCh_.jpg",
+        "public_metrics": {
+          "view_count": 124900
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126330314817421312/vid/avc1/320x400/MUhx8KYqPy3bdBfp.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126330314817421312/vid/avc1/480x600/oIO3rq9jx9HHLTrD.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126330314817421312/vid/avc1/720x902/vhvNndYZOcyoCoib.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2126330314817421312/pl/JG8Odlm4m1HDzB-Z.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2126386224969711830",
+        "created_at": "2026-11-27T18:42:37.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T19:42:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126386224969711830"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/snow_bnuuyy/st…",
+              "end": 35,
+              "expanded_url": "https://twitter.com/snow_bnuuyy/status/2126330431733682525",
+              "start": 12,
+              "url": "https://t.co/WMerc66Eli"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126386224969711830",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126330431733682525",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "哦哦这个好好玩啊都来玩 https://t.co/WMerc66Eli"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2126330314817421312"
+          ]
+        },
+        "author_id": "2045509934868013056",
+        "conversation_id": "2126330431733682525",
+        "created_at": "2026-11-27T15:00:54.000Z",
+        "display_text_range": [
+          0,
+          67
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T16:00:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126330431733682525"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "モフモフのたれ耳うさぎを、ただ撫でるだけ。おでこや背中を撫でると、たれ耳がぷらんと揺れて、体がもっちり沈みます。撫で続けると、うさぎはだんだんとろけて目をつむります。カメラを回して、好きな角度から撫でられます。スコアも目標もありません。 #うさぎ #たれ耳 #癒し",
+              "display_url": "gamerush.jp/g/8NmEOSd",
+              "end": 67,
+              "expanded_url": "https://gamerush.jp/g/8NmEOSd",
+              "images": [
+                {
+                  "height": 1024,
+                  "url": "https://pbs.twimg.com/news_img/2125908673797185536/PRVzRWlg?format=jpg&name=orig",
+                  "width": 1024
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2125908673797185536/PRVzRWlg?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 44,
+              "status": 200,
+              "title": "たれ耳うさぎのこと撫でて！｜無料ブラウザゲーム GameRush",
+              "unwound_url": "https://gamerush.jp/g/8NmEOSd",
+              "url": "https://t.co/iT76a3fPQA"
+            },
+            {
+              "display_url": "pic.x.com/SOf1RqykmI",
+              "end": 91,
+              "expanded_url": "https://x.com/Snow_Bnuuyy/status/2126330431733682525/video/1",
+              "media_key": "13_2126330314817421312",
+              "start": 68,
+              "url": "https://t.co/SOf1RqykmI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126330431733682525",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2126330314817421312"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3632,
+          "impression_count": 343467,
+          "like_count": 12629,
+          "quote_count": 328,
+          "reply_count": 85,
+          "retweet_count": 1862
+        },
+        "reply_settings": "everyone",
+        "text": "Game where you can clean the muddy bunny 🥹🥹\nhttps://t.co/iT76a3fPQA https://t.co/SOf1RqykmI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2126386224969711830",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2336,
+          "following_count": 1094,
+          "like_count": 7669,
+          "listed_count": 2,
+          "media_count": 449,
+          "tweet_count": 4123
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-18T14:29:24.000Z",
+        "description": "I love bunnies and chrollo 🐰🩷🕷\n❄️ https://t.co/PcxlX72rUy ❄️\n#bunnytwt\nlooking for mooties \n@xdwronixhd",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 70,
+                "start": 61,
+                "tag": "bunnytwt"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 103,
+                "start": 92,
+                "username": "xdwronixhd"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "dailybunny.org",
+                "end": 57,
+                "expanded_url": "https://dailybunny.org/",
+                "start": 34,
+                "url": "https://t.co/PcxlX72rUy"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "hannibnuuy.straw.page",
+                "end": 23,
+                "expanded_url": "https://hannibnuuy.straw.page",
+                "start": 0,
+                "url": "https://t.co/LkI9TH75I9"
+              }
+            ]
+          }
+        },
+        "id": "2045509934868013056",
+        "is_identity_verified": false,
+        "location": "16 | she/her | 🇩🇪 /| ifb!!",
+        "most_recent_tweet_id": "2126356604186464526",
+        "name": "☆ Jolly Hanni ☆",
+        "pinned_tweet_id": "2105391375441092829",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2045509934868013056/1780342915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120956788778381312/_0iVISGm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1267,
+          "following_count": 1159,
+          "like_count": 15593,
+          "listed_count": 12,
+          "media_count": 1633,
+          "tweet_count": 6164
+        },
+        "url": "https://t.co/LkI9TH75I9",
+        "username": "Snow_Bnuuyy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

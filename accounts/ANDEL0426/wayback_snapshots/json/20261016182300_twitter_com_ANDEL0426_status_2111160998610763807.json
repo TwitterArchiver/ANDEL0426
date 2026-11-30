@@ -1,0 +1,297 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2111158580896526496",
+    "created_at": "2026-10-16T18:23:00.000Z",
+    "display_text_range": [
+      22,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T19:23:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111160998610763807"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2062055352762613760",
+          "start": 0,
+          "username": "Kylegpj"
+        },
+        {
+          "end": 21,
+          "id": "2083477847797362688",
+          "start": 9,
+          "username": "PoisonN8964"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111160998610763807",
+    "in_reply_to_user_id": "2062055352762613760",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111159250286514548",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Kylegpj @PoisonN8964 会"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2111158580896526496",
+        "created_at": "2026-10-16T18:23:00.000Z",
+        "display_text_range": [
+          22,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T19:23:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111160998610763807"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2062055352762613760",
+              "start": 0,
+              "username": "Kylegpj"
+            },
+            {
+              "end": 21,
+              "id": "2083477847797362688",
+              "start": 9,
+              "username": "PoisonN8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111160998610763807",
+        "in_reply_to_user_id": "2062055352762613760",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111159250286514548",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Kylegpj @PoisonN8964 会"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2062055352762613760",
+        "conversation_id": "2111158580896526496",
+        "created_at": "2026-10-16T18:16:03.000Z",
+        "display_text_range": [
+          13,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T19:16:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111159250286514548"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2083477847797362688",
+              "start": 0,
+              "username": "PoisonN8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111159250286514548",
+        "in_reply_to_user_id": "2083477847797362688",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111158580896526496",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PoisonN8964 你自己会接受吧？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx｜高p\n推=记事本 啥都发\n🚪50 过了会获得一个会说话的尼古喵\n里@PoisonN8964\n小烟@yaniko3301",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 64,
+                "start": 52,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 78,
+                "start": 67,
+                "username": "yaniko3301"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2111160998610763807",
+        "name": "A(*´꒳`*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1848,
+          "following_count": 964,
+          "like_count": 5730,
+          "listed_count": 1,
+          "media_count": 293,
+          "tweet_count": 3070
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-03T06:19:30.000Z",
+        "description": "关山难越谁悲失足之人，萍水相逢尽是他人之妻。",
+        "id": "2062055352762613760",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2111159975448056101",
+        "name": "Kyle",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2062055352762613760/1780469863",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093259206187155456/nZPcTeek_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12,
+          "following_count": 20,
+          "like_count": 185,
+          "listed_count": 0,
+          "media_count": 21,
+          "tweet_count": 159
+        },
+        "url": "",
+        "username": "Kylegpj",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-01T09:01:29.000Z",
+        "description": "本垢@ANDEL0426",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 12,
+                "start": 2,
+                "username": "ANDEL0426"
+              }
+            ]
+          }
+        },
+        "id": "2083477847797362688",
+        "is_identity_verified": false,
+        "location": "一直痛苦下去吧",
+        "most_recent_tweet_id": "2109241946267058442",
+        "name": "PoisoN",
+        "pinned_tweet_id": "2089180053561278594",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2083477847797362688/1791996613",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107033220961509376/BPUwetiD_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 595,
+          "following_count": 162,
+          "like_count": 1155,
+          "listed_count": 0,
+          "media_count": 140,
+          "tweet_count": 835
+        },
+        "url": "",
+        "username": "PoisonN8964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

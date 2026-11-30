@@ -1,0 +1,182 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124162667581784064"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2124162680336658789",
+    "created_at": "2026-11-21T15:27:02.000Z",
+    "display_text_range": [
+      0,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T16:27:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124162680336658789"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/4lDkiU4IED",
+          "end": 39,
+          "expanded_url": "https://x.com/ANDEL0426/status/2124162680336658789/photo/1",
+          "media_key": "3_2124162667581784064",
+          "start": 16,
+          "url": "https://t.co/4lDkiU4IED"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124162680336658789",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2124162667581784064"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "好小子会点 三首全是我不会的😾 https://t.co/4lDkiU4IED"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2124162667581784064",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXqKsR5bwAA7sF-.jpg",
+        "width": 774
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124162667581784064"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2124162680336658789",
+        "created_at": "2026-11-21T15:27:02.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T16:27:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124162680336658789"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/4lDkiU4IED",
+              "end": 39,
+              "expanded_url": "https://x.com/ANDEL0426/status/2124162680336658789/photo/1",
+              "media_key": "3_2124162667581784064",
+              "start": 16,
+              "url": "https://t.co/4lDkiU4IED"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124162680336658789",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124162667581784064"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "好小子会点 三首全是我不会的😾 https://t.co/4lDkiU4IED"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "一条烟蛆\n性别=猫｜ftx｜4i｜互fo请私信！\n我男友很可爱😼\n里@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 46,
+                "start": 34,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2124162680336658789",
+        "name": "AD",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2286,
+          "following_count": 1070,
+          "like_count": 7345,
+          "listed_count": 1,
+          "media_count": 427,
+          "tweet_count": 3959
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

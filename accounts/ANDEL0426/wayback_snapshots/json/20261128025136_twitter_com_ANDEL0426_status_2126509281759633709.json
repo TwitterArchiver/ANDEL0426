@@ -1,0 +1,271 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2126482238451933399",
+    "created_at": "2026-11-28T02:51:36.000Z",
+    "display_text_range": [
+      10,
+      71
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T03:51:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126509281759633709"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2122330699290279936",
+          "start": 0,
+          "username": "rqpx23Li"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126509281759633709",
+    "in_reply_to_user_id": "2122330699290279936",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126486747534209096",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@rqpx23Li 这位大妈我并不知道你咋了，我有说过我是男的吗\n莫非你就是我口中的那种生理女🤓那恭喜你你被我骂到了并且成功破防，快谢谢我喵😽"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 493,
+        "media_key": "3_2126486740315820032",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYLMbHgaUAArv0q.jpg",
+        "width": 1179
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2126482238451933399",
+        "created_at": "2026-11-28T02:51:36.000Z",
+        "display_text_range": [
+          10,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T03:51:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126509281759633709"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2122330699290279936",
+              "start": 0,
+              "username": "rqpx23Li"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126509281759633709",
+        "in_reply_to_user_id": "2122330699290279936",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126486747534209096",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@rqpx23Li 这位大妈我并不知道你咋了，我有说过我是男的吗\n莫非你就是我口中的那种生理女🤓那恭喜你你被我骂到了并且成功破防，快谢谢我喵😽"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126486740315820032"
+          ]
+        },
+        "author_id": "2122330699290279936",
+        "conversation_id": "2126482238451933399",
+        "created_at": "2026-11-28T01:22:03.000Z",
+        "display_text_range": [
+          11,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T02:22:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126486747534209096"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1782410129012670464",
+              "start": 0,
+              "username": "ANDEL0426"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/MoBNQlziuT",
+              "end": 76,
+              "expanded_url": "https://x.com/rqpx23Li/status/2126486747534209096/photo/1",
+              "media_key": "3_2126486740315820032",
+              "start": 53,
+              "url": "https://t.co/MoBNQlziuT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126486747534209096",
+        "in_reply_to_user_id": "1782410129012670464",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126486740315820032"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 38,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126482238451933399",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ANDEL0426 没b的天残党能不能别那么多b事儿lol，互撕不够玩上挂人摇人这套了，回旋镖搞不搞笑 https://t.co/MoBNQlziuT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2126509281759633709",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2338,
+          "following_count": 1094,
+          "like_count": 7697,
+          "listed_count": 2,
+          "media_count": 453,
+          "tweet_count": 4145
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-16T14:08:52.000Z",
+        "description": "",
+        "id": "2122330699290279936",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126502924377592104",
+        "name": "Li",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122331411323772928/2--936Wg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 5,
+          "like_count": 6,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 45
+        },
+        "url": "",
+        "username": "rqpx23Li",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

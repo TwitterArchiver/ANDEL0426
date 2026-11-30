@@ -1,0 +1,331 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125157895868395520"
+      ],
+      "media_source_tweet_id": [
+        "2125158296101503164"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2125452299992719696",
+    "created_at": "2026-11-25T04:51:31.000Z",
+    "display_text_range": [
+      0,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T05:51:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125452299992719696"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "89205387",
+          "start": 3,
+          "username": "mzkzmm"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/1gGxydyx0N",
+          "end": 42,
+          "expanded_url": "https://x.com/mzkzmm/status/2125158296101503164/photo/1",
+          "media_key": "3_2125157895868395520",
+          "start": 19,
+          "url": "https://t.co/1gGxydyx0N"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125452299992719696",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2125157895868395520"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 882
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125158296101503164",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @mzkzmm: あやややや🍪 https://t.co/1gGxydyx0N"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1840,
+        "media_key": "3_2125157895868395520",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX4T2MLaMAAkfvt.jpg",
+        "width": 1329
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125157895868395520"
+          ],
+          "media_source_tweet_id": [
+            "2125158296101503164"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2125452299992719696",
+        "created_at": "2026-11-25T04:51:31.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T05:51:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125452299992719696"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "89205387",
+              "start": 3,
+              "username": "mzkzmm"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/1gGxydyx0N",
+              "end": 42,
+              "expanded_url": "https://x.com/mzkzmm/status/2125158296101503164/photo/1",
+              "media_key": "3_2125157895868395520",
+              "start": 19,
+              "url": "https://t.co/1gGxydyx0N"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125452299992719696",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2125157895868395520"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 882
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125158296101503164",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @mzkzmm: あやややや🍪 https://t.co/1gGxydyx0N"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125157895868395520"
+          ]
+        },
+        "author_id": "89205387",
+        "conversation_id": "2125158296101503164",
+        "created_at": "2026-11-24T09:23:15.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T10:23:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125158296101503164"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/1gGxydyx0N",
+              "end": 30,
+              "expanded_url": "https://x.com/mzkzmm/status/2125158296101503164/photo/1",
+              "media_key": "3_2125157895868395520",
+              "start": 7,
+              "url": "https://t.co/1gGxydyx0N"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125158296101503164",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2125157895868395520"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 651,
+          "impression_count": 44335,
+          "like_count": 5892,
+          "quote_count": 2,
+          "reply_count": 14,
+          "retweet_count": 882
+        },
+        "reply_settings": "everyone",
+        "text": "あやややや🍪 https://t.co/1gGxydyx0N"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2125452299992719696",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2324,
+          "following_count": 1077,
+          "like_count": 7530,
+          "listed_count": 1,
+          "media_count": 440,
+          "tweet_count": 4039
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-11-11T15:13:35.000Z",
+        "description": "絵とか漫画描いたり。 依頼等は→mzkzmm@gmail.com\n◆連載中：コミカライズ版「けもみみ巫女の異世界神社再興記」\n◆発売中：コミカライズ版「ダンジョン・ファーム」1～4巻\n◇すけぶhttps://t.co/JB7GGYyaIb ◇https://t.co/U3tdhNFeoo",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "skeb.jp/@mzkzmm",
+                "end": 119,
+                "expanded_url": "http://skeb.jp/@mzkzmm",
+                "start": 96,
+                "url": "https://t.co/JB7GGYyaIb"
+              },
+              {
+                "display_url": "mzkzmm.fanbox.cc",
+                "end": 144,
+                "expanded_url": "http://mzkzmm.fanbox.cc",
+                "start": 121,
+                "url": "https://t.co/U3tdhNFeoo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/member.php?id=…",
+                "end": 23,
+                "expanded_url": "http://www.pixiv.net/member.php?id=143555",
+                "start": 0,
+                "url": "https://t.co/COv2hNszEj"
+              }
+            ]
+          }
+        },
+        "id": "89205387",
+        "is_identity_verified": false,
+        "location": "🌊",
+        "most_recent_tweet_id": "2125427250493637079",
+        "name": "もずくず",
+        "pinned_tweet_id": "2124428686518866355",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/89205387/1638184933",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1591957394866814976/cOyPxlqY_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 55635,
+          "following_count": 1004,
+          "like_count": 7615,
+          "listed_count": 606,
+          "media_count": 5775,
+          "tweet_count": 91611
+        },
+        "url": "https://t.co/COv2hNszEj",
+        "username": "mzkzmm",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

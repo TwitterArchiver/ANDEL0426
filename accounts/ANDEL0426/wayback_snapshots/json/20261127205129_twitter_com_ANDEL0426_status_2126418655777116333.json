@@ -1,0 +1,240 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2126199023665328214",
+    "created_at": "2026-11-27T20:51:29.000Z",
+    "display_text_range": [
+      13,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T21:51:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126418655777116333"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2107740648761663488",
+          "start": 0,
+          "username": "Manatsusora"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126418655777116333",
+    "in_reply_to_user_id": "2107740648761663488",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126199023665328214",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Manatsusora 没有鸡鸡…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2126199023665328214",
+        "created_at": "2026-11-27T20:51:29.000Z",
+        "display_text_range": [
+          13,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T21:51:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126418655777116333"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2107740648761663488",
+              "start": 0,
+              "username": "Manatsusora"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126418655777116333",
+        "in_reply_to_user_id": "2107740648761663488",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126199023665328214",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Manatsusora 没有鸡鸡…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2107740648761663488",
+        "conversation_id": "2126199023665328214",
+        "created_at": "2026-11-27T06:18:44.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T07:18:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126199023665328214"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126199023665328214",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 485,
+          "like_count": 24,
+          "quote_count": 0,
+          "reply_count": 12,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "人生很短  鸡鸡很长"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2126418655777116333",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2336,
+          "following_count": 1094,
+          "like_count": 7677,
+          "listed_count": 2,
+          "media_count": 449,
+          "tweet_count": 4124
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-07T07:52:31.000Z",
+        "description": "愛して、愛さないで",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@%E7%9C%9F%E5%…",
+                "end": 23,
+                "expanded_url": "https://www.youtube.com/@%E7%9C%9F%E5%A4%8F%E7%A9%BA%E3%81%BE%E3%81%AA%E3%81%A4%E3%81%9D%E3%82%89",
+                "start": 0,
+                "url": "https://t.co/4ofC56cto3"
+              }
+            ]
+          }
+        },
+        "id": "2107740648761663488",
+        "is_identity_verified": false,
+        "location": "超级地球麦拉芬蒙河人权审讯中心",
+        "most_recent_tweet_id": "2126326074460221607",
+        "name": "Manatsusora",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2107740648761663488/1793458025",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107741419880230912/zyKPnmXF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 256,
+          "following_count": 413,
+          "like_count": 11595,
+          "listed_count": 0,
+          "media_count": 202,
+          "tweet_count": 5443
+        },
+        "url": "https://t.co/4ofC56cto3",
+        "username": "Manatsusora",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

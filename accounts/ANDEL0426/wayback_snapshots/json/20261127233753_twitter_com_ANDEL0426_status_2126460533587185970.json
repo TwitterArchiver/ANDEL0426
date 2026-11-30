@@ -1,0 +1,274 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126460522531004416"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2126460533587185970",
+    "created_at": "2026-11-27T23:37:53.000Z",
+    "display_text_range": [
+      0,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T00:37:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126460533587185970"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/UwmUdGVdjs",
+          "end": 39,
+          "expanded_url": "https://x.com/ANDEL0426/status/2126460533587185970/photo/1",
+          "media_key": "3_2126460522531004416",
+          "start": 16,
+          "url": "https://t.co/UwmUdGVdjs"
+        },
+        {
+          "display_url": "x.com/andel0426/stat…",
+          "end": 63,
+          "expanded_url": "https://twitter.com/andel0426/status/2126459709867893119",
+          "start": 40,
+          "url": "https://t.co/myUVqBaSyC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126460533587185970",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2126460522531004416"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126459709867893119",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "忘记穿秋裤了\n这个天成功感冒。 https://t.co/UwmUdGVdjs https://t.co/myUVqBaSyC"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2126460522531004416",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYK0lCpaIAA8D32.jpg",
+        "width": 942
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126460522531004416"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2126460533587185970",
+        "created_at": "2026-11-27T23:37:53.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T00:37:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126460533587185970"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/UwmUdGVdjs",
+              "end": 39,
+              "expanded_url": "https://x.com/ANDEL0426/status/2126460533587185970/photo/1",
+              "media_key": "3_2126460522531004416",
+              "start": 16,
+              "url": "https://t.co/UwmUdGVdjs"
+            },
+            {
+              "display_url": "x.com/andel0426/stat…",
+              "end": 63,
+              "expanded_url": "https://twitter.com/andel0426/status/2126459709867893119",
+              "start": 40,
+              "url": "https://t.co/myUVqBaSyC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126460533587185970",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126460522531004416"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126459709867893119",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "忘记穿秋裤了\n这个天成功感冒。 https://t.co/UwmUdGVdjs https://t.co/myUVqBaSyC"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2126459709867893119",
+        "created_at": "2026-11-27T23:34:37.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T00:34:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126459709867893119"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126459709867893119",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我快成神了，5:40睡觉6:40起床洗澡+收拾东西，7:10出门7:20到高铁站"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2126460533587185970",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2336,
+          "following_count": 1094,
+          "like_count": 7680,
+          "listed_count": 2,
+          "media_count": 450,
+          "tweet_count": 4129
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

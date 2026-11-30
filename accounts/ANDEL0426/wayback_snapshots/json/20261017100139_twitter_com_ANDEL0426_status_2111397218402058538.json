@@ -1,0 +1,261 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2111175900624826771",
+    "created_at": "2026-10-17T10:01:39.000Z",
+    "display_text_range": [
+      11,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T11:01:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111397218402058538"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1657032762203807744",
+          "start": 0,
+          "username": "RuYiya520"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111397218402058538",
+    "in_reply_to_user_id": "1657032762203807744",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111364348086206734",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@RuYiya520 啊呀呀"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2111175900624826771",
+        "created_at": "2026-10-17T10:01:39.000Z",
+        "display_text_range": [
+          11,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T11:01:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111397218402058538"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1657032762203807744",
+              "start": 0,
+              "username": "RuYiya520"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111397218402058538",
+        "in_reply_to_user_id": "1657032762203807744",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111364348086206734",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@RuYiya520 啊呀呀"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1657032762203807744",
+        "conversation_id": "2111175900624826771",
+        "created_at": "2026-10-17T07:51:02.000Z",
+        "display_text_range": [
+          11,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T08:51:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111364348086206734"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1782410129012670464",
+              "start": 0,
+              "username": "ANDEL0426"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111364348086206734",
+        "in_reply_to_user_id": "1782410129012670464",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111175900624826771",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ANDEL0426 腿上伤口可爱捏(*≧ω≦)"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx｜高p\n推=记事本 啥都发\n🚪50 过了会获得一个会说话的尼古喵\n里@PoisonN8964\n小烟@yaniko3301",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 64,
+                "start": 52,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 78,
+                "start": 67,
+                "username": "yaniko3301"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2111397218402058538",
+        "name": "A(*´꒳`*)D",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1920,
+          "following_count": 977,
+          "like_count": 5882,
+          "listed_count": 1,
+          "media_count": 302,
+          "tweet_count": 3171
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-05-12T14:40:41.000Z",
+        "description": "cn如意！还在上高中，平时接触cos圈比较多主页偶尔会有血图🩸老师们注意‼️。平时我也挺开放的，✨如果你心情难过或者无聊都可以来找我聊天✨（直接私信就好看到会回的（除了黄色以外❌））我这个人很好相处的，请老师们多多互fo🧀，扩列直接私信我就好啦💦⭐️🌟✨💦💦💦💦💦💦",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ruyi520.com",
+                "end": 23,
+                "expanded_url": "http://www.ruyi520.com",
+                "start": 0,
+                "url": "https://t.co/snARxgxO6I"
+              }
+            ]
+          }
+        },
+        "id": "1657032762203807744",
+        "is_identity_verified": false,
+        "location": "China",
+        "most_recent_tweet_id": "2111364348086206734",
+        "name": "如 懿",
+        "pinned_tweet_id": "2069019348208083208",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1657032762203807744/1687954224",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1746586319558750208/PBrzoHKP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 86,
+          "following_count": 1062,
+          "like_count": 12096,
+          "listed_count": 3,
+          "media_count": 112,
+          "tweet_count": 727
+        },
+        "url": "https://t.co/snARxgxO6I",
+        "username": "RuYiya520",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,299 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125971612529020928"
+      ],
+      "media_source_tweet_id": [
+        "2125972119628681584"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2126258421825757204",
+    "created_at": "2026-11-27T10:14:46.000Z",
+    "display_text_range": [
+      0,
+      47
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T11:14:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126258421825757204"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1990734142934560769",
+          "start": 3,
+          "username": "byakuyaart0"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/l8YMZctRYs",
+          "end": 47,
+          "expanded_url": "https://x.com/byakuyaart0/status/2125972119628681584/photo/1",
+          "media_key": "3_2125971612529020928",
+          "start": 24,
+          "url": "https://t.co/l8YMZctRYs"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126258421825757204",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2125971612529020928"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 44
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125972119628681584",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @byakuyaart0: 笑顔かわいい https://t.co/l8YMZctRYs"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1336,
+        "media_key": "3_2125971612529020928",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYD36u9bUAA-7Eo.jpg",
+        "width": 1560
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125971612529020928"
+          ],
+          "media_source_tweet_id": [
+            "2125972119628681584"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2126258421825757204",
+        "created_at": "2026-11-27T10:14:46.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T11:14:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126258421825757204"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1990734142934560769",
+              "start": 3,
+              "username": "byakuyaart0"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/l8YMZctRYs",
+              "end": 47,
+              "expanded_url": "https://x.com/byakuyaart0/status/2125972119628681584/photo/1",
+              "media_key": "3_2125971612529020928",
+              "start": 24,
+              "url": "https://t.co/l8YMZctRYs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126258421825757204",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2125971612529020928"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 44
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125972119628681584",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @byakuyaart0: 笑顔かわいい https://t.co/l8YMZctRYs"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125971612529020928"
+          ]
+        },
+        "author_id": "1990734142934560769",
+        "conversation_id": "2125972119628681584",
+        "created_at": "2026-11-26T15:17:06.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T16:17:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125972119628681584"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/l8YMZctRYs",
+              "end": 30,
+              "expanded_url": "https://x.com/byakuyaart0/status/2125972119628681584/photo/1",
+              "media_key": "3_2125971612529020928",
+              "start": 7,
+              "url": "https://t.co/l8YMZctRYs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125972119628681584",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2125971612529020928"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 43,
+          "impression_count": 2963,
+          "like_count": 448,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 44
+        },
+        "reply_settings": "everyone",
+        "text": "笑顔かわいい https://t.co/l8YMZctRYs"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2126258421825757204",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2332,
+          "following_count": 1092,
+          "like_count": 7604,
+          "listed_count": 2,
+          "media_count": 446,
+          "tweet_count": 4088
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-18T10:50:01.000Z",
+        "description": "東方projectとゲームが大好きです！性別:♂   趣味で絵を描いています。",
+        "id": "1990734142934560769",
+        "is_identity_verified": false,
+        "location": "びゃくやあーと",
+        "most_recent_tweet_id": "2126165422869540899",
+        "name": "白夜🌟",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1990734142934560769/1776262127",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2003636432771178496/V_rrAi3A_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2150,
+          "following_count": 685,
+          "like_count": 59849,
+          "listed_count": 8,
+          "media_count": 152,
+          "tweet_count": 2248
+        },
+        "url": "",
+        "username": "byakuyaart0",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

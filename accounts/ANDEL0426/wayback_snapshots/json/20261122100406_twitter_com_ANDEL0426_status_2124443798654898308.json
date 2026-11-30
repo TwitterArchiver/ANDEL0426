@@ -1,0 +1,182 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124443782104154112"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2124443798654898308",
+    "created_at": "2026-11-22T10:04:06.000Z",
+    "display_text_range": [
+      0,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T11:04:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124443798654898308"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/KGnqZQz8uq",
+          "end": 33,
+          "expanded_url": "https://x.com/ANDEL0426/status/2124443798654898308/photo/1",
+          "media_key": "3_2124443782104154112",
+          "start": 10,
+          "url": "https://t.co/KGnqZQz8uq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124443798654898308",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2124443782104154112"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我每天就这样上下学 https://t.co/KGnqZQz8uq"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2124443782104154112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXuKXTGbAAAs3mE.jpg",
+        "width": 944
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124443782104154112"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2124443798654898308",
+        "created_at": "2026-11-22T10:04:06.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T11:04:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124443798654898308"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/KGnqZQz8uq",
+              "end": 33,
+              "expanded_url": "https://x.com/ANDEL0426/status/2124443798654898308/photo/1",
+              "media_key": "3_2124443782104154112",
+              "start": 10,
+              "url": "https://t.co/KGnqZQz8uq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124443798654898308",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124443782104154112"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我每天就这样上下学 https://t.co/KGnqZQz8uq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "一条烟\n主动fo=我喜欢你\n性别=猫｜ftx｜4i｜互fo请私信！\n我男友很可爱😼\n里@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 55,
+                "start": 43,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrkez"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2124443798654898308",
+        "name": "AD",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2309,
+          "following_count": 1071,
+          "like_count": 7400,
+          "listed_count": 1,
+          "media_count": 432,
+          "tweet_count": 3979
+        },
+        "url": "https://t.co/HuZvfIrkez",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

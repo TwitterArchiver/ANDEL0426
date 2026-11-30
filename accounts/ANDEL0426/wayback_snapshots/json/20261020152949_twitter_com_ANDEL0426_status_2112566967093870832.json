@@ -1,0 +1,312 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2112565873252987101",
+    "created_at": "2026-10-20T15:29:49.000Z",
+    "display_text_range": [
+      10,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T16:29:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112566967093870832"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2110794893052596224",
+          "start": 0,
+          "username": "yc051026"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112566967093870832",
+    "in_reply_to_user_id": "2110794893052596224",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112565873252987101",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yc051026 女神宝宝妈咪挠我嘿嘿…🤤"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1920,
+        "media_key": "3_2112565781334827009",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVFXYqEboAEfY76.jpg",
+        "width": 1440
+      },
+      {
+        "height": 1920,
+        "media_key": "3_2112565800909574144",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVFXZy_akAAD0KP.jpg",
+        "width": 1440
+      },
+      {
+        "height": 1920,
+        "media_key": "3_2112565840075993088",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVFXcE5asAAQ0vm.jpg",
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2112565873252987101",
+        "created_at": "2026-10-20T15:29:49.000Z",
+        "display_text_range": [
+          10,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T16:29:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112566967093870832"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2110794893052596224",
+              "start": 0,
+              "username": "yc051026"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112566967093870832",
+        "in_reply_to_user_id": "2110794893052596224",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112565873252987101",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yc051026 女神宝宝妈咪挠我嘿嘿…🤤"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112565781334827009",
+            "3_2112565800909574144",
+            "3_2112565840075993088"
+          ]
+        },
+        "author_id": "2110794893052596224",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2112565873252987101",
+        "created_at": "2026-10-20T15:25:28.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T16:25:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112565873252987101"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/LlXCL3IIEs",
+              "end": 51,
+              "expanded_url": "https://x.com/yc051026/status/2112565873252987101/photo/1",
+              "media_key": "3_2112565781334827009",
+              "start": 28,
+              "url": "https://t.co/LlXCL3IIEs"
+            },
+            {
+              "display_url": "pic.x.com/LlXCL3IIEs",
+              "end": 51,
+              "expanded_url": "https://x.com/yc051026/status/2112565873252987101/photo/1",
+              "media_key": "3_2112565800909574144",
+              "start": 28,
+              "url": "https://t.co/LlXCL3IIEs"
+            },
+            {
+              "display_url": "pic.x.com/LlXCL3IIEs",
+              "end": 51,
+              "expanded_url": "https://x.com/yc051026/status/2112565873252987101/photo/1",
+              "media_key": "3_2112565840075993088",
+              "start": 28,
+              "url": "https://t.co/LlXCL3IIEs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112565873252987101",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112565781334827009"
+          },
+          {
+            "media_key": "3_2112565800909574144"
+          },
+          {
+            "media_key": "3_2112565840075993088"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 19,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "图组\n看了不赞不评不关注我就挠你૮₍ ˃ ⤙ ˂ ₎ა https://t.co/LlXCL3IIEs"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "2010.4｜烟蛆｜互fo｜ftx｜高p\n推=记事本 啥都发\n非单 永远爱对象\n🚪50 没有v 过了给你唱尼古喵喵op\n小烟@yaniko3301",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 73,
+                "start": 62,
+                "username": "yaniko3301"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrkez"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2112566967093870832",
+        "name": "A(*´∇｀*)D",
+        "pinned_tweet_id": "2111578493209468938",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2069,
+          "following_count": 1015,
+          "like_count": 6288,
+          "listed_count": 1,
+          "media_count": 329,
+          "tweet_count": 3360
+        },
+        "url": "https://t.co/HuZvfIrkez",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-15T18:11:33.000Z",
+        "description": "就是想发点照片和碎碎念，来推就是要看些不能看的东西，喜欢可爱的小女孩和薄肌长发帅哥，微m倾向。\n赛博讨口子，喜欢我请给我打钱呀，可互fo看情况，回礼貌私信，私信太多有可能看不见，没有🚪没有涩涩不要问啦！\n希望得到你的关注💕",
+        "id": "2110794893052596224",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2112566836944670983",
+        "name": "言辞💕",
+        "pinned_tweet_id": "2112464522376286315",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2110794893052596224/1792088891",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110795828852051968/mhOaTfTf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 258,
+          "following_count": 5,
+          "like_count": 205,
+          "listed_count": 1,
+          "media_count": 72,
+          "tweet_count": 274
+        },
+        "url": "",
+        "username": "yc051026",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

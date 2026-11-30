@@ -1,0 +1,306 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109576267309948928"
+      ],
+      "media_source_tweet_id": [
+        "2109576458813481075"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2109659531546681634",
+    "created_at": "2026-10-12T14:56:42.000Z",
+    "display_text_range": [
+      0,
+      45
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T15:56:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109659531546681634"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1084012859812601856",
+          "start": 3,
+          "username": "hegatialapis"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/3cZSyJa6uE",
+          "end": 45,
+          "expanded_url": "https://x.com/hegatialapis/status/2109576458813481075/photo/1",
+          "media_key": "3_2109576267309948928",
+          "start": 22,
+          "url": "https://t.co/3cZSyJa6uE"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109659531546681634",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2109576267309948928"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 276
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109576458813481075",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @hegatialapis: 🗡️🕑 https://t.co/3cZSyJa6uE"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2109576267309948928",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUa4cCeaoAAenLk.jpg",
+        "width": 963
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109576267309948928"
+          ],
+          "media_source_tweet_id": [
+            "2109576458813481075"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2109659531546681634",
+        "created_at": "2026-10-12T14:56:42.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T15:56:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109659531546681634"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1084012859812601856",
+              "start": 3,
+              "username": "hegatialapis"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/3cZSyJa6uE",
+              "end": 45,
+              "expanded_url": "https://x.com/hegatialapis/status/2109576458813481075/photo/1",
+              "media_key": "3_2109576267309948928",
+              "start": 22,
+              "url": "https://t.co/3cZSyJa6uE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109659531546681634",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2109576267309948928"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 276
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109576458813481075",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @hegatialapis: 🗡️🕑 https://t.co/3cZSyJa6uE"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109576267309948928"
+          ]
+        },
+        "author_id": "1084012859812601856",
+        "conversation_id": "2109576458813481075",
+        "created_at": "2026-10-12T09:26:36.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T10:26:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109576458813481075"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/3cZSyJa6uE",
+              "end": 27,
+              "expanded_url": "https://x.com/hegatialapis/status/2109576458813481075/photo/1",
+              "media_key": "3_2109576267309948928",
+              "start": 4,
+              "url": "https://t.co/3cZSyJa6uE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109576458813481075",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2109576267309948928"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 249,
+          "impression_count": 15469,
+          "like_count": 2364,
+          "quote_count": 2,
+          "reply_count": 2,
+          "retweet_count": 276
+        },
+        "reply_settings": "everyone",
+        "text": "🗡️🕑 https://t.co/3cZSyJa6uE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n自拍都是高p和本人线下无联系\n亲人@PoisonN8964\n@yaniko3301",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 42,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 66,
+                "start": 55,
+                "username": "yaniko3301"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2109659531546681634",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1663,
+          "following_count": 860,
+          "like_count": 5164,
+          "listed_count": 1,
+          "media_count": 248,
+          "tweet_count": 2675
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-01-12T09:03:00.000Z",
+        "description": "イラストレーター（お仕事募集中です）連絡先→hegata777@gmail.com",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/53161810",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/53161810",
+                "start": 0,
+                "url": "https://t.co/1tY9Pj1dmz"
+              }
+            ]
+          }
+        },
+        "id": "1084012859812601856",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109578674324586821",
+        "name": "へがた",
+        "pinned_tweet_id": "1840703651352064416",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1084012859812601856/1649069924",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1776587757223395328/qiIne_24_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 21852,
+          "following_count": 714,
+          "like_count": 17704,
+          "listed_count": 262,
+          "media_count": 352,
+          "tweet_count": 6029
+        },
+        "url": "https://t.co/1tY9Pj1dmz",
+        "username": "hegatialapis",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,309 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125209306404659201"
+      ],
+      "media_source_tweet_id": [
+        "2125209362499272733"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2125611795713040401",
+    "created_at": "2026-11-25T15:25:18.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T16:25:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125611795713040401"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2113850222753542144",
+          "start": 3,
+          "username": "sseun_3"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Fu6BFhTD78",
+          "end": 41,
+          "expanded_url": "https://x.com/sseun_3/status/2125209362499272733/photo/1",
+          "media_key": "3_2125209306404659201",
+          "start": 18,
+          "url": "https://t.co/Fu6BFhTD78"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125611795713040401",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2125209306404659201"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 685
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125209362499272733",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @sseun_3: めーさく https://t.co/Fu6BFhTD78"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3913,
+        "media_key": "3_2125209306404659201",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX5CmrWaoAEdjCE.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125209306404659201"
+          ],
+          "media_source_tweet_id": [
+            "2125209362499272733"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2125611795713040401",
+        "created_at": "2026-11-25T15:25:18.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T16:25:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125611795713040401"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2113850222753542144",
+              "start": 3,
+              "username": "sseun_3"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Fu6BFhTD78",
+              "end": 41,
+              "expanded_url": "https://x.com/sseun_3/status/2125209362499272733/photo/1",
+              "media_key": "3_2125209306404659201",
+              "start": 18,
+              "url": "https://t.co/Fu6BFhTD78"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125611795713040401",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2125209306404659201"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 685
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125209362499272733",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @sseun_3: めーさく https://t.co/Fu6BFhTD78"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125209306404659201"
+          ]
+        },
+        "author_id": "2113850222753542144",
+        "conversation_id": "2125209362499272733",
+        "created_at": "2026-11-24T12:46:11.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T13:46:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125209362499272733"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Fu6BFhTD78",
+              "end": 28,
+              "expanded_url": "https://x.com/sseun_3/status/2125209362499272733/photo/1",
+              "media_key": "3_2125209306404659201",
+              "start": 5,
+              "url": "https://t.co/Fu6BFhTD78"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125209362499272733",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2125209306404659201"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1141,
+          "impression_count": 37878,
+          "like_count": 7053,
+          "quote_count": 6,
+          "reply_count": 2,
+          "retweet_count": 685
+        },
+        "reply_settings": "everyone",
+        "text": "めーさく https://t.co/Fu6BFhTD78"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2125611810011468229",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2328,
+          "following_count": 1092,
+          "like_count": 7565,
+          "listed_count": 1,
+          "media_count": 443,
+          "tweet_count": 4059
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-24T04:30:53.000Z",
+        "description": "@sseun_4 rkgk サブ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 8,
+                "start": 0,
+                "username": "sseun_4"
+              }
+            ]
+          }
+        },
+        "id": "2113850222753542144",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125209362499272733",
+        "name": "MonkeyFish",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113855113144188929/6AzPzIFL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1535,
+          "following_count": 2,
+          "like_count": 0,
+          "listed_count": 2,
+          "media_count": 16,
+          "tweet_count": 16
+        },
+        "url": "",
+        "username": "sseun_3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

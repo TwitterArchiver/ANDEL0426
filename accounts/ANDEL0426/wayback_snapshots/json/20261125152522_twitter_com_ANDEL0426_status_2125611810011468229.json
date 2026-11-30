@@ -1,0 +1,453 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125390731602956288"
+      ],
+      "media_source_tweet_id": [
+        "2125390737995190587"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1390782787301494785",
+          "name": "Touhou Project"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1390782787301494785",
+          "name": "Touhou Project"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1403427158953922560",
+          "name": "Shooting games"
+        }
+      }
+    ],
+    "conversation_id": "2125611810011468229",
+    "created_at": "2026-11-25T15:25:22.000Z",
+    "display_text_range": [
+      0,
+      65
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T16:25:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125611810011468229"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 26,
+          "start": 16,
+          "tag": "東方project"
+        },
+        {
+          "end": 33,
+          "start": 27,
+          "tag": "十六夜咲夜"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1817110428595654656",
+          "start": 3,
+          "username": "TenX2_1341"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/cfBU5mB32D",
+          "end": 65,
+          "expanded_url": "https://x.com/TenX2_1341/status/2125390737995190587/photo/1",
+          "media_key": "3_2125390731602956288",
+          "start": 42,
+          "url": "https://t.co/cfBU5mB32D"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125611810011468229",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2125390731602956288"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 162
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125390737995190587",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @TenX2_1341: #東方project #十六夜咲夜 \nドレスアップ https://t.co/cfBU5mB32D"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 967,
+        "media_key": "3_2125390731602956288",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX7nnA4aEAA5yd1.jpg",
+        "width": 717
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125390731602956288"
+          ],
+          "media_source_tweet_id": [
+            "2125390737995190587"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1390782787301494785",
+              "name": "Touhou Project"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1390782787301494785",
+              "name": "Touhou Project"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1403427158953922560",
+              "name": "Shooting games"
+            }
+          }
+        ],
+        "conversation_id": "2125611810011468229",
+        "created_at": "2026-11-25T15:25:22.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T16:25:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125611810011468229"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 26,
+              "start": 16,
+              "tag": "東方project"
+            },
+            {
+              "end": 33,
+              "start": 27,
+              "tag": "十六夜咲夜"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1817110428595654656",
+              "start": 3,
+              "username": "TenX2_1341"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/cfBU5mB32D",
+              "end": 65,
+              "expanded_url": "https://x.com/TenX2_1341/status/2125390737995190587/photo/1",
+              "media_key": "3_2125390731602956288",
+              "start": 42,
+              "url": "https://t.co/cfBU5mB32D"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125611810011468229",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2125390731602956288"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 162
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125390737995190587",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @TenX2_1341: #東方project #十六夜咲夜 \nドレスアップ https://t.co/cfBU5mB32D"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125390731602956288"
+          ]
+        },
+        "author_id": "1817110428595654656",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1390782787301494785",
+              "name": "Touhou Project"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1390782787301494785",
+              "name": "Touhou Project"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1403427158953922560",
+              "name": "Shooting games"
+            }
+          }
+        ],
+        "conversation_id": "2125390737995190587",
+        "created_at": "2026-11-25T00:46:54.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T01:46:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125390737995190587"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 10,
+              "start": 0,
+              "tag": "東方project"
+            },
+            {
+              "end": 17,
+              "start": 11,
+              "tag": "十六夜咲夜"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/cfBU5mB32D",
+              "end": 49,
+              "expanded_url": "https://x.com/TenX2_1341/status/2125390737995190587/photo/1",
+              "media_key": "3_2125390731602956288",
+              "start": 26,
+              "url": "https://t.co/cfBU5mB32D"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125390737995190587",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2125390731602956288"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 243,
+          "impression_count": 8798,
+          "like_count": 1482,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 162
+        },
+        "reply_settings": "everyone",
+        "text": "#東方project #十六夜咲夜 \nドレスアップ https://t.co/cfBU5mB32D"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2125611810011468229",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2328,
+          "following_count": 1092,
+          "like_count": 7565,
+          "listed_count": 1,
+          "media_count": 443,
+          "tweet_count": 4059
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-27T08:11:09.000Z",
+        "description": "目標は想像を全部形にすること。咲夜さん推しで、東方 モンハン ゼンゼロが大好きです！/AI🚫\nお題箱\nhttps://t.co/id7118okoY",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "marshmallow-qa.com/82zr3yr275a9ob…",
+                "end": 74,
+                "expanded_url": "https://marshmallow-qa.com/82zr3yr275a9obl?t=lMwD2P&utm_medium=url_text&utm_source=promotion",
+                "start": 51,
+                "url": "https://t.co/id7118okoY"
+              }
+            ]
+          }
+        },
+        "id": "1817110428595654656",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125503688391467404",
+        "name": "てんてん",
+        "pinned_tweet_id": "2015577159608508886",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1817110428595654656/1769505896",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2002979320881631232/8uKdIsFs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3044,
+          "following_count": 161,
+          "like_count": 11173,
+          "listed_count": 16,
+          "media_count": 170,
+          "tweet_count": 546
+        },
+        "url": "",
+        "username": "TenX2_1341",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

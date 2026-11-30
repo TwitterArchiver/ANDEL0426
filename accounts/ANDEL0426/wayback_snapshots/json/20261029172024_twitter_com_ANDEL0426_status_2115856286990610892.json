@@ -1,0 +1,300 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2115737911769653248"
+      ],
+      "media_source_tweet_id": [
+        "2115737947324678633"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2115856286990610892",
+    "created_at": "2026-10-29T17:20:24.000Z",
+    "display_text_range": [
+      0,
+      54
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T18:20:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115856286990610892"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "771194591550713857",
+          "start": 3,
+          "username": "Green_Kohgen"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/eAcaboFRV4",
+          "end": 54,
+          "expanded_url": "https://x.com/Green_Kohgen/status/2115737947324678633/photo/1",
+          "media_key": "3_2115737911769653248",
+          "start": 31,
+          "url": "https://t.co/eAcaboFRV4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115856286990610892",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2115737911769653248"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 645
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115737947324678633",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Green_Kohgen: きゅっとしてドカーン❤️ https://t.co/eAcaboFRV4"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2431,
+        "media_key": "3_2115737911769653248",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVyca8zbYAAGVMd.jpg",
+        "width": 1538
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115737911769653248"
+          ],
+          "media_source_tweet_id": [
+            "2115737947324678633"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2115856286990610892",
+        "created_at": "2026-10-29T17:20:24.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T18:20:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115856286990610892"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "771194591550713857",
+              "start": 3,
+              "username": "Green_Kohgen"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/eAcaboFRV4",
+              "end": 54,
+              "expanded_url": "https://x.com/Green_Kohgen/status/2115737947324678633/photo/1",
+              "media_key": "3_2115737911769653248",
+              "start": 31,
+              "url": "https://t.co/eAcaboFRV4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115856286990610892",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2115737911769653248"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 645
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115737947324678633",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Green_Kohgen: きゅっとしてドカーン❤️ https://t.co/eAcaboFRV4"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115737911769653248"
+          ]
+        },
+        "author_id": "771194591550713857",
+        "conversation_id": "2115737947324678633",
+        "created_at": "2026-10-29T09:30:09.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T10:30:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115737947324678633"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/eAcaboFRV4",
+              "end": 36,
+              "expanded_url": "https://x.com/Green_Kohgen/status/2115737947324678633/photo/1",
+              "media_key": "3_2115737911769653248",
+              "start": 13,
+              "url": "https://t.co/eAcaboFRV4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115737947324678633",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2115737911769653248"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 565,
+          "impression_count": 33261,
+          "like_count": 4692,
+          "quote_count": 3,
+          "reply_count": 17,
+          "retweet_count": 645
+        },
+        "reply_settings": "everyone",
+        "text": "きゅっとしてドカーン❤️ https://t.co/eAcaboFRV4"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "2010.4｜烟蛆｜互fo｜ftx｜高p\n推=记事本 啥都发\n非单 永远爱对象\n🚪50 没有v 过了给你唱尼古喵喵op\n小烟@yaniko3301",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 73,
+                "start": 62,
+                "username": "yaniko3301"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrkez"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2115856286990610892",
+        "name": "A(*´∇｀*)D",
+        "pinned_tweet_id": "2111578493209468938",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2114,
+          "following_count": 1060,
+          "like_count": 6730,
+          "listed_count": 1,
+          "media_count": 364,
+          "tweet_count": 3571
+        },
+        "url": "https://t.co/HuZvfIrkez",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-09-01T03:54:53.000Z",
+        "description": "◆お魚が好き。I like fish.🐟◆趣味でやってるので個人企業問わず絵のお仕事はお受けできません🙇‍♂️",
+        "id": "771194591550713857",
+        "is_identity_verified": false,
+        "location": "日本",
+        "most_recent_tweet_id": "2115764515526877676",
+        "name": "ぐりこげ🐟",
+        "pinned_tweet_id": "1950122977997029698",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/771194591550713857/1521954746",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/876825012048494592/EYHXuses_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 127943,
+          "following_count": 513,
+          "like_count": 10887,
+          "listed_count": 955,
+          "media_count": 441,
+          "tweet_count": 15122
+        },
+        "url": "",
+        "username": "Green_Kohgen",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

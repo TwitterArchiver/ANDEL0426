@@ -1,0 +1,187 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111247314740523008"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2111247321824682031",
+    "created_at": "2026-10-17T00:06:01.000Z",
+    "display_text_range": [
+      0,
+      0
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T01:06:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111247321824682031"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/7zEgLlAd1l",
+          "end": 23,
+          "expanded_url": "https://x.com/ANDEL0426/status/2111247321824682031/photo/1",
+          "media_key": "3_2111247314740523008",
+          "start": 0,
+          "url": "https://t.co/7zEgLlAd1l"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111247321824682031",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2111247314740523008"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "https://t.co/7zEgLlAd1l"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 860,
+        "media_key": "3_2111247314740523008",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUyoPzQbMAAiS-j.jpg",
+        "width": 1271
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111247314740523008"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2111247321824682031",
+        "created_at": "2026-10-17T00:06:01.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T01:06:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111247321824682031"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/7zEgLlAd1l",
+              "end": 23,
+              "expanded_url": "https://x.com/ANDEL0426/status/2111247321824682031/photo/1",
+              "media_key": "3_2111247314740523008",
+              "start": 0,
+              "url": "https://t.co/7zEgLlAd1l"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111247321824682031",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2111247314740523008"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/7zEgLlAd1l"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx｜高p\n推=记事本 啥都发\n🚪50 过了会获得一个会说话的尼古喵\n里@PoisonN8964\n小烟@yaniko3301",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 64,
+                "start": 52,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 78,
+                "start": 67,
+                "username": "yaniko3301"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2111247321824682031",
+        "name": "A(*´꒳`*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1873,
+          "following_count": 970,
+          "like_count": 5760,
+          "listed_count": 1,
+          "media_count": 300,
+          "tweet_count": 3102
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

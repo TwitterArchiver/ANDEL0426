@@ -1,0 +1,383 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2126127677572775946",
+    "created_at": "2026-11-27T15:48:37.000Z",
+    "display_text_range": [
+      16,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T16:48:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126342437295772053"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1802576238101606400",
+          "start": 0,
+          "username": "pngyyng1984203"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126342437295772053",
+    "in_reply_to_user_id": "1802576238101606400",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126127677572775946",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@pngyyng1984203 喵"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1920,
+        "media_key": "3_2126127667288379392",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYGF2UPakAAKJet.jpg",
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2126127677572775946",
+        "created_at": "2026-11-27T15:48:37.000Z",
+        "display_text_range": [
+          16,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T16:48:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126342437295772053"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1802576238101606400",
+              "start": 0,
+              "username": "pngyyng1984203"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126342437295772053",
+        "in_reply_to_user_id": "1802576238101606400",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126127677572775946",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@pngyyng1984203 喵"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126127667288379392"
+          ]
+        },
+        "author_id": "1802576238101606400",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1403407197669715972",
+              "name": "Indie games"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026820777",
+              "name": "Android"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Mobile",
+              "id": "848985956778561538",
+              "name": "Mobile"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026820777",
+              "name": "Android"
+            }
+          }
+        ],
+        "conversation_id": "2126127677572775946",
+        "created_at": "2026-11-27T01:35:14.000Z",
+        "display_text_range": [
+          0,
+          272
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T02:35:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126127677572775946"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 245,
+              "start": 240,
+              "tag": "ZATO"
+            },
+            {
+              "end": 257,
+              "start": 246,
+              "tag": "IndieGames"
+            },
+            {
+              "end": 272,
+              "start": 258,
+              "tag": "AndroidGaming"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/P38sG3Ck97",
+              "end": 296,
+              "expanded_url": "https://x.com/pngyyng1984203/status/2126127677572775946/photo/1",
+              "media_key": "3_2126127667288379392",
+              "start": 273,
+              "url": "https://t.co/P38sG3Ck97"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126127677572775946",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2126127667288379392"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 442,
+          "impression_count": 12349,
+          "like_count": 1014,
+          "quote_count": 8,
+          "reply_count": 18,
+          "retweet_count": 114
+        },
+        "reply_settings": "everyone",
+        "text": "I turned Z.A.T.O. into a novel and brought it to Android.\n\nThe porting is now complete; feel free to give it a try if you're interested.\n\nCurrently, the novel and game files are all in the Telegram group.\n\nOriginal by Ferry (Nopanamaman).\n\n#ZATO #IndieGames #AndroidGaming https://t.co/P38sG3Ck97"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2126342437295772053",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2334,
+          "following_count": 1094,
+          "like_count": 7628,
+          "listed_count": 2,
+          "media_count": 446,
+          "tweet_count": 4104
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-17T05:37:30.000Z",
+        "description": "有时候弗雷尔卓德只有一片蓝色，我记得妈妈的眼睛是蓝色的。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "cyrusyang.icu",
+                "end": 23,
+                "expanded_url": "https://cyrusyang.icu/",
+                "start": 0,
+                "url": "https://t.co/plD5i7tWmx"
+              }
+            ]
+          }
+        },
+        "id": "1802576238101606400",
+        "is_identity_verified": false,
+        "location": "Padang China, Kedah",
+        "most_recent_tweet_id": "2126340739189940340",
+        "name": "CyrusYang",
+        "pinned_tweet_id": "2126127677572775946",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1802576238101606400/1789927649",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1911274658638217217/E7gdcTvq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24,
+          "following_count": 43,
+          "like_count": 49,
+          "listed_count": 0,
+          "media_count": 28,
+          "tweet_count": 249
+        },
+        "url": "https://t.co/plD5i7tWmx",
+        "username": "pngyyng1984203",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

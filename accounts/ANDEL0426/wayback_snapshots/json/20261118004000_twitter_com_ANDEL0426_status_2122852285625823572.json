@@ -1,0 +1,307 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2122649099115937792"
+      ],
+      "media_source_tweet_id": [
+        "2122649125401637054"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2122852285625823572",
+    "created_at": "2026-11-18T00:40:00.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T01:40:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122852285625823572"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "2092687774604525568",
+          "start": 3,
+          "username": "1145141919kuso"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/gtbeOoOLrt",
+          "end": 43,
+          "expanded_url": "https://x.com/1145141919kuso/status/2122649125401637054/photo/1",
+          "media_key": "16_2122649099115937792",
+          "start": 20,
+          "url": "https://t.co/gtbeOoOLrt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122852285625823572",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "16_2122649099115937792"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 208
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122649125401637054",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "following",
+    "text": "RT @1145141919kuso: https://t.co/gtbeOoOLrt"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 400,
+        "media_key": "16_2122649099115937792",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HXUqG_-bwAAzPz3.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HXUqG_-bwAAzPz3.mp4"
+          }
+        ],
+        "width": 400
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2122649099115937792"
+          ],
+          "media_source_tweet_id": [
+            "2122649125401637054"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2122852285625823572",
+        "created_at": "2026-11-18T00:40:00.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T01:40:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122852285625823572"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2092687774604525568",
+              "start": 3,
+              "username": "1145141919kuso"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/gtbeOoOLrt",
+              "end": 43,
+              "expanded_url": "https://x.com/1145141919kuso/status/2122649125401637054/photo/1",
+              "media_key": "16_2122649099115937792",
+              "start": 20,
+              "url": "https://t.co/gtbeOoOLrt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122852285625823572",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "16_2122649099115937792"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 208
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122649125401637054",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "following",
+        "text": "RT @1145141919kuso: https://t.co/gtbeOoOLrt"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2122649099115937792"
+          ]
+        },
+        "author_id": "2092687774604525568",
+        "conversation_id": "2122649125401637054",
+        "created_at": "2026-11-17T11:12:43.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T12:12:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122649125401637054"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/gtbeOoOLrt",
+              "end": 23,
+              "expanded_url": "https://x.com/1145141919kuso/status/2122649125401637054/photo/1",
+              "media_key": "16_2122649099115937792",
+              "start": 0,
+              "url": "https://t.co/gtbeOoOLrt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122649125401637054",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "16_2122649099115937792"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 178,
+          "impression_count": 118454,
+          "like_count": 1777,
+          "quote_count": 9,
+          "reply_count": 10,
+          "retweet_count": 208
+        },
+        "reply_settings": "following",
+        "text": "https://t.co/gtbeOoOLrt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "烂蛆一条\n里@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 6,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrkez"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2122852285625823572",
+        "name": "AD",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2236,
+          "following_count": 1049,
+          "like_count": 7207,
+          "listed_count": 1,
+          "media_count": 415,
+          "tweet_count": 3867
+        },
+        "url": "https://t.co/HuZvfIrkez",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-26T18:58:25.000Z",
+        "description": "わたしは煩悩108糞まみれ",
+        "id": "2092687774604525568",
+        "is_identity_verified": false,
+        "location": "主美の美しくセクシーな愛のランド",
+        "most_recent_tweet_id": "2122852149419983030",
+        "name": "例えば絶滅",
+        "pinned_tweet_id": "2114336606345969774",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2092687774604525568/1794311075",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120120139068866560/JpEjK1f4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 30,
+          "following_count": 73,
+          "like_count": 17046,
+          "listed_count": 0,
+          "media_count": 108,
+          "tweet_count": 3819
+        },
+        "url": "",
+        "username": "1145141919kuso",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

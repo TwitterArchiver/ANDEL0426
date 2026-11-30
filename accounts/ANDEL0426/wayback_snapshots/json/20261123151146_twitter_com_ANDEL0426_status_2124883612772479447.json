@@ -1,0 +1,243 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2124443798654898308",
+    "created_at": "2026-11-23T15:11:46.000Z",
+    "display_text_range": [
+      17,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T16:11:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124883612772479447"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2064684539805626369",
+          "start": 0,
+          "username": "ChirsZheng88213"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124883612772479447",
+    "in_reply_to_user_id": "2064684539805626369",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124881123176251889",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ChirsZheng88213 唉可是我是沙东人喵，最近给我冷死了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2124443798654898308",
+        "created_at": "2026-11-23T15:11:46.000Z",
+        "display_text_range": [
+          17,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T16:11:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124883612772479447"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2064684539805626369",
+              "start": 0,
+              "username": "ChirsZheng88213"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124883612772479447",
+        "in_reply_to_user_id": "2064684539805626369",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124881123176251889",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ChirsZheng88213 唉可是我是沙东人喵，最近给我冷死了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2064684539805626369",
+        "conversation_id": "2124443798654898308",
+        "created_at": "2026-11-23T15:01:52.000Z",
+        "display_text_range": [
+          11,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T16:01:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124881123176251889"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1782410129012670464",
+              "start": 0,
+              "username": "ANDEL0426"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124881123176251889",
+        "in_reply_to_user_id": "1782410129012670464",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124443798654898308",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ANDEL0426 老大咱们这么穿会不会有点太冷了（）\n广东甚至还在穿短袖"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "出去\n里@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 4,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2124883612772479447",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2320,
+          "following_count": 1072,
+          "like_count": 7466,
+          "listed_count": 1,
+          "media_count": 437,
+          "tweet_count": 4014
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-10T12:22:55.000Z",
+        "description": "几乎半截入土的男大（确信）\n184cm/75KG\n爱好宽泛，游戏、工业、重卡、体育、写作、哲学，只要你想聊没有话题限制！也欢迎各位私信或者提及我，如果看到了我会认真回复！\n聊政治的各位请保持克制和理性，我是一名马基雅维利主义者，针对我所理解的现实情况就事论事——TDGDJD极右翼白左以色列法西斯主义者军国主义者请远离。",
+        "id": "2064684539805626369",
+        "is_identity_verified": false,
+        "location": "Hong Kong",
+        "most_recent_tweet_id": "2124883504207114735",
+        "name": "起司味榴莲",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2064684539805626369/1794401586",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2064684992425574400/3Fi-ITWl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8,
+          "following_count": 189,
+          "like_count": 936,
+          "listed_count": 0,
+          "media_count": 28,
+          "tweet_count": 428
+        },
+        "url": "",
+        "username": "ChirsZheng88213",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

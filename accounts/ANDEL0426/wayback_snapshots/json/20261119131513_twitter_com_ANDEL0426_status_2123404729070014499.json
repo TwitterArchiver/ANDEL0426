@@ -1,0 +1,214 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2123404701026955264",
+        "3_2123404701001711616"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2123404729070014499",
+    "created_at": "2026-11-19T13:15:13.000Z",
+    "display_text_range": [
+      0,
+      3
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T14:15:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2123404729070014499"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/fIG4VVsxSQ",
+          "end": 27,
+          "expanded_url": "https://x.com/ANDEL0426/status/2123404729070014499/photo/1",
+          "media_key": "3_2123404701026955264",
+          "start": 4,
+          "url": "https://t.co/fIG4VVsxSQ"
+        },
+        {
+          "display_url": "pic.x.com/fIG4VVsxSQ",
+          "end": 27,
+          "expanded_url": "https://x.com/ANDEL0426/status/2123404729070014499/photo/2",
+          "media_key": "3_2123404701001711616",
+          "start": 4,
+          "url": "https://t.co/fIG4VVsxSQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123404729070014499",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2123404701026955264"
+      },
+      {
+        "media_key": "3_2123404701001711616"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "小猫！ https://t.co/fIG4VVsxSQ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2123404701026955264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXfZU0cbMAAmaj1.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2123404701001711616",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXfZU0WaAAALQs-.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123404701026955264",
+            "3_2123404701001711616"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2123404729070014499",
+        "created_at": "2026-11-19T13:15:13.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T14:15:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123404729070014499"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/fIG4VVsxSQ",
+              "end": 27,
+              "expanded_url": "https://x.com/ANDEL0426/status/2123404729070014499/photo/1",
+              "media_key": "3_2123404701026955264",
+              "start": 4,
+              "url": "https://t.co/fIG4VVsxSQ"
+            },
+            {
+              "display_url": "pic.x.com/fIG4VVsxSQ",
+              "end": 27,
+              "expanded_url": "https://x.com/ANDEL0426/status/2123404729070014499/photo/2",
+              "media_key": "3_2123404701001711616",
+              "start": 4,
+              "url": "https://t.co/fIG4VVsxSQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123404729070014499",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2123404701026955264"
+          },
+          {
+            "media_key": "3_2123404701001711616"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "小猫！ https://t.co/fIG4VVsxSQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "烂蛆一条\n里@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 6,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrkez"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2123404729070014499",
+        "name": "AD",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2280,
+          "following_count": 1050,
+          "like_count": 7250,
+          "listed_count": 1,
+          "media_count": 419,
+          "tweet_count": 3901
+        },
+        "url": "https://t.co/HuZvfIrkez",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,299 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117985168959119361"
+      ],
+      "media_source_tweet_id": [
+        "2117985249468760170"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2118333289983533411",
+    "created_at": "2026-11-05T13:23:07.000Z",
+    "display_text_range": [
+      0,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T14:23:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118333289983533411"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2105311790712377344",
+          "start": 3,
+          "username": "sub3997"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/sWdTcKeVid",
+          "end": 42,
+          "expanded_url": "https://x.com/sub3997/status/2117985249468760170/photo/1",
+          "media_key": "3_2117985168959119361",
+          "start": 19,
+          "url": "https://t.co/sWdTcKeVid"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118333289983533411",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2117985168959119361"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 759
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117985249468760170",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @sub3997: 十六夜咲夜 https://t.co/sWdTcKeVid"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1312,
+        "media_key": "3_2117985168959119361",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWSYSiNaoAEihJ-.png",
+        "width": 1443
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117985168959119361"
+          ],
+          "media_source_tweet_id": [
+            "2117985249468760170"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2118333289983533411",
+        "created_at": "2026-11-05T13:23:07.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T14:23:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118333289983533411"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2105311790712377344",
+              "start": 3,
+              "username": "sub3997"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/sWdTcKeVid",
+              "end": 42,
+              "expanded_url": "https://x.com/sub3997/status/2117985249468760170/photo/1",
+              "media_key": "3_2117985168959119361",
+              "start": 19,
+              "url": "https://t.co/sWdTcKeVid"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118333289983533411",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2117985168959119361"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 759
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117985249468760170",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @sub3997: 十六夜咲夜 https://t.co/sWdTcKeVid"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117985168959119361"
+          ]
+        },
+        "author_id": "2105311790712377344",
+        "conversation_id": "2117985249468760170",
+        "created_at": "2026-11-04T14:20:08.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T15:20:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117985249468760170"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/sWdTcKeVid",
+              "end": 29,
+              "expanded_url": "https://x.com/sub3997/status/2117985249468760170/photo/1",
+              "media_key": "3_2117985168959119361",
+              "start": 6,
+              "url": "https://t.co/sWdTcKeVid"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117985249468760170",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2117985168959119361"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 847,
+          "impression_count": 50596,
+          "like_count": 9015,
+          "quote_count": 5,
+          "reply_count": 6,
+          "retweet_count": 759
+        },
+        "reply_settings": "everyone",
+        "text": "十六夜咲夜 https://t.co/sWdTcKeVid"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2118333289983533411",
+        "name": "AD",
+        "pinned_tweet_id": "2116806777933386195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2171,
+          "following_count": 1060,
+          "like_count": 6912,
+          "listed_count": 1,
+          "media_count": 382,
+          "tweet_count": 3691
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-30T15:01:36.000Z",
+        "description": "好きなものを描きます。",
+        "id": "2105311790712377344",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118330536393662525",
+        "name": "顕現されました。",
+        "pinned_tweet_id": "2117952477807231255",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2105311790712377344/1790780633",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105312169781043200/nERqhvTk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4098,
+          "following_count": 0,
+          "like_count": 1156,
+          "listed_count": 5,
+          "media_count": 270,
+          "tweet_count": 764
+        },
+        "url": "",
+        "username": "sub3997",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
