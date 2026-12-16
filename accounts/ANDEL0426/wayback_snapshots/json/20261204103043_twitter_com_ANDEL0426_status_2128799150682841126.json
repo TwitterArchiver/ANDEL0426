@@ -1,0 +1,318 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2128447020264464384"
+      ],
+      "media_source_tweet_id": [
+        "2128447027977863226"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2128799150682841126",
+    "created_at": "2026-12-04T10:30:43.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T11:30:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128799150682841126"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1279346551748390913",
+          "start": 3,
+          "username": "HituziTadano"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/rxDioGQ1LZ",
+          "end": 41,
+          "expanded_url": "https://x.com/HituziTadano/status/2128447027977863226/photo/1",
+          "media_key": "3_2128447020264464384",
+          "start": 18,
+          "url": "https://t.co/rxDioGQ1LZ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128799150682841126",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2128447020264464384"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 36
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128447027977863226",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @HituziTadano: https://t.co/rxDioGQ1LZ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2128447020264464384",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYnDSbYaIAA73B6.jpg",
+        "width": 1135
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128447020264464384"
+          ],
+          "media_source_tweet_id": [
+            "2128447027977863226"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2128799150682841126",
+        "created_at": "2026-12-04T10:30:43.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T11:30:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128799150682841126"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1279346551748390913",
+              "start": 3,
+              "username": "HituziTadano"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/rxDioGQ1LZ",
+              "end": 41,
+              "expanded_url": "https://x.com/HituziTadano/status/2128447027977863226/photo/1",
+              "media_key": "3_2128447020264464384",
+              "start": 18,
+              "url": "https://t.co/rxDioGQ1LZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128799150682841126",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2128447020264464384"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 36
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128447027977863226",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @HituziTadano: https://t.co/rxDioGQ1LZ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128447020264464384"
+          ]
+        },
+        "author_id": "1279346551748390913",
+        "conversation_id": "2128447027977863226",
+        "created_at": "2026-12-03T11:11:30.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T12:11:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128447027977863226"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/rxDioGQ1LZ",
+              "end": 23,
+              "expanded_url": "https://x.com/HituziTadano/status/2128447027977863226/photo/1",
+              "media_key": "3_2128447020264464384",
+              "start": 0,
+              "url": "https://t.co/rxDioGQ1LZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128447027977863226",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2128447020264464384"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 33,
+          "impression_count": 3451,
+          "like_count": 435,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 36
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/rxDioGQ1LZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2128799150682841126",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2625,
+          "following_count": 1127,
+          "like_count": 8069,
+          "listed_count": 2,
+          "media_count": 476,
+          "tweet_count": 4444
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-07-04T09:29:30.000Z",
+        "description": "ドール郷を広める者🇯🇵\n\nPlease learn to distinguish fiction from reality🧸",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/tadanohituzi/p…",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/tadanohituzi/profilecard/?igsh=MTM0bjlrNDN1N256NA==",
+                "start": 0,
+                "url": "https://t.co/oJTPLf6YZz"
+              }
+            ]
+          }
+        },
+        "id": "1279346551748390913",
+        "is_identity_verified": false,
+        "location": "ドール郷",
+        "most_recent_tweet_id": "2128488995420287159",
+        "name": "ただのヒツジᗜˬᗜ",
+        "pinned_tweet_id": "1741979382405796076",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1279346551748390913/1728835211",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042845889971261441/MBLsnO5j_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 35750,
+          "following_count": 39,
+          "like_count": 5520,
+          "listed_count": 54,
+          "media_count": 1870,
+          "tweet_count": 3613
+        },
+        "url": "https://t.co/oJTPLf6YZz",
+        "username": "HituziTadano",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

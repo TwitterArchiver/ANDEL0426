@@ -1,0 +1,303 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2128323143945404779",
+    "created_at": "2026-12-04T03:37:59.000Z",
+    "display_text_range": [
+      16,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T04:37:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128695285211972058"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2039670829680603136",
+          "start": 0,
+          "username": "NguyenLe914078"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128695285211972058",
+    "in_reply_to_user_id": "2039670829680603136",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128679681641902245",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@NguyenLe914078 6767676767"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 358,
+        "media_key": "3_2128679659953106944",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYqW31wasAAUlHl.png",
+        "width": 504
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2128323143945404779",
+        "created_at": "2026-12-04T03:37:59.000Z",
+        "display_text_range": [
+          16,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T04:37:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128695285211972058"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2039670829680603136",
+              "start": 0,
+              "username": "NguyenLe914078"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128695285211972058",
+        "in_reply_to_user_id": "2039670829680603136",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128679681641902245",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@NguyenLe914078 6767676767"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128679659953106944"
+          ]
+        },
+        "author_id": "2039670829680603136",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2128323143945404779",
+        "created_at": "2026-12-04T02:35:59.000Z",
+        "display_text_range": [
+          11,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T03:35:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128679681641902245"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1782410129012670464",
+              "start": 0,
+              "username": "ANDEL0426"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/0VfODDLAc0",
+              "end": 51,
+              "expanded_url": "https://x.com/NguyenLe914078/status/2128679681641902245/photo/1",
+              "media_key": "3_2128679659953106944",
+              "start": 28,
+              "url": "https://t.co/0VfODDLAc0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128679681641902245",
+        "in_reply_to_user_id": "1782410129012670464",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128679659953106944"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128323143945404779",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ANDEL0426 不像我一天天只会发67骚扰好友。 https://t.co/0VfODDLAc0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2128695285211972058",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2614,
+          "following_count": 1127,
+          "like_count": 8043,
+          "listed_count": 2,
+          "media_count": 476,
+          "tweet_count": 4427
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-02T11:47:12.000Z",
+        "description": "你听到了吗?是风的声音\n(可能是哎不对就是ADHD\\拖延症晚期\\开普勒22b星人🌍\\无明确政治立场🏳️\\孤独的狼🐺\\对了你们谁玩roblox我们可以一起玩😊R账号@fire_jasonsn)",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 94,
+                "start": 81,
+                "username": "fire_jasonsn"
+              }
+            ]
+          }
+        },
+        "id": "2039670829680603136",
+        "is_identity_verified": false,
+        "location": "推特大陆",
+        "most_recent_tweet_id": "2128684798126555393",
+        "name": "星舞 昼(零号旅人💀)",
+        "pinned_tweet_id": "2109609754758881419",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2039670829680603136/1791725712",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109276614563639296/wlrt0uu5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 88,
+          "following_count": 111,
+          "like_count": 18995,
+          "listed_count": 0,
+          "media_count": 651,
+          "tweet_count": 2476
+        },
+        "url": "",
+        "username": "NguyenLe914078",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

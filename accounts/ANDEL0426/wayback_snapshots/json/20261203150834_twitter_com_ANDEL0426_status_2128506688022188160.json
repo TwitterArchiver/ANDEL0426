@@ -1,0 +1,249 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2128505630596190352",
+    "created_at": "2026-12-03T15:08:34.000Z",
+    "display_text_range": [
+      10,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T16:08:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128506688022188160"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1879801372494925824",
+          "start": 0,
+          "username": "hu1chong"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128506688022188160",
+    "in_reply_to_user_id": "1879801372494925824",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128506320051667411",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hu1chong 我又不是药娘…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2128505630596190352",
+        "created_at": "2026-12-03T15:08:34.000Z",
+        "display_text_range": [
+          10,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T16:08:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128506688022188160"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1879801372494925824",
+              "start": 0,
+              "username": "hu1chong"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128506688022188160",
+        "in_reply_to_user_id": "1879801372494925824",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128506320051667411",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hu1chong 我又不是药娘…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1879801372494925824",
+        "conversation_id": "2128505630596190352",
+        "created_at": "2026-12-03T15:07:07.000Z",
+        "display_text_range": [
+          11,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T16:07:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128506320051667411"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1782410129012670464",
+              "start": 0,
+              "username": "ANDEL0426"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128506320051667411",
+        "in_reply_to_user_id": "1782410129012670464",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128505630596190352",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ANDEL0426 可以看你试试吗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2128506699653030337",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2572,
+          "following_count": 1125,
+          "like_count": 8007,
+          "listed_count": 2,
+          "media_count": 474,
+          "tweet_count": 4404
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-16T08:02:41.000Z",
+        "description": "03 186 18+ 北京 intp/infp 圈子小内向社恐 线上线下反差大 不吸烟 性取向女\n私信一般都会回复\n有🐔注意",
+        "id": "1879801372494925824",
+        "is_identity_verified": false,
+        "location": "bei jing",
+        "most_recent_tweet_id": "2128506320051667411",
+        "name": "beijing TY",
+        "pinned_tweet_id": "2039619636875182182",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1879801372494925824/1772207366",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2094754971485151232/ab6Iz_Sb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 268,
+          "following_count": 1280,
+          "like_count": 8545,
+          "listed_count": 1,
+          "media_count": 72,
+          "tweet_count": 92
+        },
+        "url": "",
+        "username": "hu1chong",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

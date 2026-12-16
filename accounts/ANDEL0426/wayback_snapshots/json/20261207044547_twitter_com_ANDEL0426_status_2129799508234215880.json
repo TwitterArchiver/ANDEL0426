@@ -1,0 +1,340 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2129386813894651904"
+      ],
+      "media_source_tweet_id": [
+        "2129386819535970703"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2129799508234215880",
+    "created_at": "2026-12-07T04:45:47.000Z",
+    "display_text_range": [
+      0,
+      89
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T05:45:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129799508234215880"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 45,
+          "start": 41,
+          "tag": "fnf"
+        },
+        {
+          "end": 65,
+          "start": 47,
+          "tag": "fridaynightfunkin"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1785381080725442560",
+          "start": 3,
+          "username": "sanic12424"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/G06i4UIAYR",
+          "end": 89,
+          "expanded_url": "https://x.com/sanic12424/status/2129386819535970703/photo/1",
+          "media_key": "3_2129386813894651904",
+          "start": 66,
+          "url": "https://t.co/G06i4UIAYR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129799508234215880",
+    "lang": "da",
+    "media_metadata": [
+      {
+        "media_key": "3_2129386813894651904"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 139
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129386819535970703",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @sanic12424: Spaghetti GF but OG idle\n#fnf \n#fridaynightfunkin https://t.co/G06i4UIAYR"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2000,
+        "media_key": "3_2129386813894651904",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY0aBneXcAAmrxL.jpg",
+        "width": 2000
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129386813894651904"
+          ],
+          "media_source_tweet_id": [
+            "2129386819535970703"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2129799508234215880",
+        "created_at": "2026-12-07T04:45:47.000Z",
+        "display_text_range": [
+          0,
+          89
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T05:45:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129799508234215880"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 45,
+              "start": 41,
+              "tag": "fnf"
+            },
+            {
+              "end": 65,
+              "start": 47,
+              "tag": "fridaynightfunkin"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1785381080725442560",
+              "start": 3,
+              "username": "sanic12424"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/G06i4UIAYR",
+              "end": 89,
+              "expanded_url": "https://x.com/sanic12424/status/2129386819535970703/photo/1",
+              "media_key": "3_2129386813894651904",
+              "start": 66,
+              "url": "https://t.co/G06i4UIAYR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129799508234215880",
+        "lang": "da",
+        "media_metadata": [
+          {
+            "media_key": "3_2129386813894651904"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 139
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129386819535970703",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @sanic12424: Spaghetti GF but OG idle\n#fnf \n#fridaynightfunkin https://t.co/G06i4UIAYR"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129386813894651904"
+          ]
+        },
+        "author_id": "1785381080725442560",
+        "conversation_id": "2129386819535970703",
+        "created_at": "2026-12-06T01:25:54.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T02:25:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129386819535970703"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 29,
+              "start": 25,
+              "tag": "fnf"
+            },
+            {
+              "end": 49,
+              "start": 31,
+              "tag": "fridaynightfunkin"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/G06i4UIAYR",
+              "end": 73,
+              "expanded_url": "https://x.com/sanic12424/status/2129386819535970703/photo/1",
+              "media_key": "3_2129386813894651904",
+              "start": 50,
+              "url": "https://t.co/G06i4UIAYR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129386819535970703",
+        "lang": "da",
+        "media_metadata": [
+          {
+            "media_key": "3_2129386813894651904"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 174,
+          "impression_count": 6697,
+          "like_count": 944,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 139
+        },
+        "reply_settings": "everyone",
+        "text": "Spaghetti GF but OG idle\n#fnf \n#fridaynightfunkin https://t.co/G06i4UIAYR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2129799508234215880",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1796487446",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2644,
+          "following_count": 1132,
+          "like_count": 8247,
+          "listed_count": 2,
+          "media_count": 501,
+          "tweet_count": 4601
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-04-30T18:50:12.000Z",
+        "description": "I Draw n Stuff, Follow Me If You Want\n(discord: sanic12424)",
+        "id": "1785381080725442560",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129564504195276971",
+        "name": "Sanic (COMMS OPEN 1/4)",
+        "pinned_tweet_id": "1939974828145988092",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1785381080725442560/1750204338",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1935690353253711872/8ySq8hnX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1414,
+          "following_count": 150,
+          "like_count": 52702,
+          "listed_count": 1,
+          "media_count": 78,
+          "tweet_count": 112
+        },
+        "url": "",
+        "username": "sanic12424",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

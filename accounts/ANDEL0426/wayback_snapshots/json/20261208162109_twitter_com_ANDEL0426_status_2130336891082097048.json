@@ -1,0 +1,340 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2130114988027387904"
+      ],
+      "media_source_tweet_id": [
+        "2130114992632656252"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2130336891082097048",
+    "created_at": "2026-12-08T16:21:09.000Z",
+    "display_text_range": [
+      0,
+      91
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T17:21:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130336891082097048"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1563658202750676994",
+          "start": 3,
+          "username": "z_zmag8"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Ytcr14lAnu",
+          "end": 91,
+          "expanded_url": "https://x.com/z_zmag8/status/2130114992632656252/photo/1",
+          "media_key": "3_2130114988027387904",
+          "start": 68,
+          "url": "https://t.co/Ytcr14lAnu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130336891082097048",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2130114988027387904"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 55
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130114992632656252",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @z_zmag8: These 2 nigga\n\nI REALLY dont gaf bro i love these guys https://t.co/Ytcr14lAnu"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 702,
+        "media_key": "3_2130114988027387904",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY-wS7gboAAQcK-.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130114988027387904"
+          ],
+          "media_source_tweet_id": [
+            "2130114992632656252"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2130336891082097048",
+        "created_at": "2026-12-08T16:21:09.000Z",
+        "display_text_range": [
+          0,
+          91
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T17:21:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130336891082097048"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1563658202750676994",
+              "start": 3,
+              "username": "z_zmag8"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Ytcr14lAnu",
+              "end": 91,
+              "expanded_url": "https://x.com/z_zmag8/status/2130114992632656252/photo/1",
+              "media_key": "3_2130114988027387904",
+              "start": 68,
+              "url": "https://t.co/Ytcr14lAnu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130336891082097048",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2130114988027387904"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 55
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130114992632656252",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @z_zmag8: These 2 nigga\n\nI REALLY dont gaf bro i love these guys https://t.co/Ytcr14lAnu"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130114988027387904"
+          ]
+        },
+        "author_id": "1563658202750676994",
+        "conversation_id": "2130114992632656252",
+        "created_at": "2026-12-08T01:39:24.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T02:39:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130114992632656252"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Ytcr14lAnu",
+              "end": 78,
+              "expanded_url": "https://x.com/z_zmag8/status/2130114992632656252/photo/1",
+              "media_key": "3_2130114988027387904",
+              "start": 55,
+              "url": "https://t.co/Ytcr14lAnu"
+            },
+            {
+              "display_url": "x.com/suwibi_n/statu…",
+              "end": 102,
+              "expanded_url": "https://twitter.com/suwibi_n/status/2129689588360683586",
+              "start": 79,
+              "url": "https://t.co/tY4635JCM0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130114992632656252",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2130114988027387904"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 55,
+          "impression_count": 3212,
+          "like_count": 444,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 55
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129689588360683586",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "These 2 nigga\n\nI REALLY dont gaf bro i love these guys https://t.co/Ytcr14lAnu https://t.co/tY4635JCM0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2130336891082097048",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1796487446",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2633,
+          "following_count": 1133,
+          "like_count": 8322,
+          "listed_count": 2,
+          "media_count": 506,
+          "tweet_count": 4668
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-27T22:43:05.000Z",
+        "description": "Hi i'm Zee,/ i joke very INTENSELY be mindful.\n⚠️VERY MATURE themes+alot of BLOOD/no tws/male♂️/Black\n\nFNF/DDLC/UTDR/Dangnronpa\n\nmatching OC pfps w @principalix",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 160,
+                "start": 148,
+                "username": "principalix"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ko-fi.com/zeemag2288",
+                "end": 23,
+                "expanded_url": "https://ko-fi.com/zeemag2288",
+                "start": 0,
+                "url": "https://t.co/P6HsQ6SXkp"
+              }
+            ]
+          }
+        },
+        "id": "1563658202750676994",
+        "is_identity_verified": false,
+        "location": "My Kofi link➡️➡️",
+        "most_recent_tweet_id": "2130304729683284444",
+        "name": "🫯Negroid titty twister🫯🤑👍",
+        "pinned_tweet_id": "2098567529384050952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1563658202750676994/1780908511",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088323100329021440/usw8E_XD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 77383,
+          "following_count": 1763,
+          "like_count": 62374,
+          "listed_count": 197,
+          "media_count": 8471,
+          "tweet_count": 113779
+        },
+        "url": "https://t.co/P6HsQ6SXkp",
+        "username": "z_zmag8",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

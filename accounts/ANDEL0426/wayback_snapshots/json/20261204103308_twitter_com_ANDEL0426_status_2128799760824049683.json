@@ -1,0 +1,244 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2128423205362970691",
+    "created_at": "2026-12-04T10:33:08.000Z",
+    "display_text_range": [
+      12,
+      57
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T11:33:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128799760824049683"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1904111340316426240",
+          "start": 0,
+          "username": "kokocat9_2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128799760824049683",
+    "in_reply_to_user_id": "1904111340316426240",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128423205362970691",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kokocat9_2 可以去烘焙店当前台？就打包面包和介绍一下什么的我感觉会很轻松 而且每天都能闻到面包味香香的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2128423205362970691",
+        "created_at": "2026-12-04T10:33:08.000Z",
+        "display_text_range": [
+          12,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T11:33:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128799760824049683"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1904111340316426240",
+              "start": 0,
+              "username": "kokocat9_2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128799760824049683",
+        "in_reply_to_user_id": "1904111340316426240",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128423205362970691",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kokocat9_2 可以去烘焙店当前台？就打包面包和介绍一下什么的我感觉会很轻松 而且每天都能闻到面包味香香的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1904111340316426240",
+        "conversation_id": "2128423205362970691",
+        "created_at": "2026-12-03T09:36:51.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T10:36:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128423205362970691"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2128423205362970691",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 43,
+          "impression_count": 34344,
+          "like_count": 763,
+          "quote_count": 5,
+          "reply_count": 101,
+          "retweet_count": 30
+        },
+        "reply_settings": "everyone",
+        "text": "高中学历满手臂满腿的疤能做什么工作啊.....我看下来好像只能去便利店了....."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2128799760824049683",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2625,
+          "following_count": 1127,
+          "like_count": 8069,
+          "listed_count": 2,
+          "media_count": 476,
+          "tweet_count": 4445
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-24T10:02:23.000Z",
+        "description": "我是99 前世@KyuukoQ被举报冻结...互关你们在哪...\n会发旧照\n主要想用来碎碎念吧",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 7,
+                "username": "KyuukoQ"
+              }
+            ]
+          }
+        },
+        "id": "1904111340316426240",
+        "is_identity_verified": false,
+        "location": "鼠鼠樂園🚪52纯绿",
+        "most_recent_tweet_id": "2128704277116047801",
+        "name": "老鼠国王四世",
+        "pinned_tweet_id": "2128022531403821431",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904111340316426240/1794887058",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118705631679184896/IgWex0_C_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 391,
+          "following_count": 141,
+          "like_count": 0,
+          "listed_count": 0,
+          "media_count": 42,
+          "tweet_count": 245
+        },
+        "url": "",
+        "username": "kokocat9_2",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

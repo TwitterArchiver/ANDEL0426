@@ -1,0 +1,266 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2131020578173931649",
+    "created_at": "2026-12-11T05:23:33.000Z",
+    "display_text_range": [
+      13,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T06:23:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131258564341879149"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1954891766488092672",
+          "start": 0,
+          "username": "Aphoom43752"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131258564341879149",
+    "in_reply_to_user_id": "1954891766488092672",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131249806828032410",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Aphoom43752 ？不要啊😭"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2131020578173931649",
+        "created_at": "2026-12-11T05:23:33.000Z",
+        "display_text_range": [
+          13,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T06:23:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131258564341879149"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1954891766488092672",
+              "start": 0,
+              "username": "Aphoom43752"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131258564341879149",
+        "in_reply_to_user_id": "1954891766488092672",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131249806828032410",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Aphoom43752 ？不要啊😭"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1954891766488092672",
+        "conversation_id": "2131020578173931649",
+        "created_at": "2026-12-11T04:48:45.000Z",
+        "display_text_range": [
+          11,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T05:48:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131249806828032410"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1782410129012670464",
+              "start": 0,
+              "username": "ANDEL0426"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131249806828032410",
+        "in_reply_to_user_id": "1782410129012670464",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131020578173931649",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ANDEL0426 老大我要取关你喵，妩媚大主播喵"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d\n尼古喵@zifan0204",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              },
+              {
+                "end": 43,
+                "start": 33,
+                "username": "zifan0204"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2131258564341879149",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1796487446",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2625,
+          "following_count": 1135,
+          "like_count": 8419,
+          "listed_count": 2,
+          "media_count": 510,
+          "tweet_count": 4750
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-11T13:05:09.000Z",
+        "description": "是阿普姆！也可以叫坏猫！\n\n我在看着你..一直在看着你哦...w\n夜间活跃,私信常开,交友骚扰请随意ovo,回fo不及时请私信窝!\n不敢主动私信,如果可以请先手私信窝TVT\n问答！https://t.co/JEBkbgicd9\n\n18+内容会有(转贴)\n(进行一个抱)\n你怎么还在看ヾ(。￣□￣)ツ\n(啃w) (OwO)",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/aphoom",
+                "end": 113,
+                "expanded_url": "https://ngl.link/aphoom",
+                "start": 90,
+                "url": "https://t.co/JEBkbgicd9"
+              }
+            ]
+          }
+        },
+        "id": "1954891766488092672",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131257672498573509",
+        "name": "Aphoom",
+        "pinned_tweet_id": "2128884775800676475",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2131258543668170752/h3_VUe8V_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 23,
+          "following_count": 130,
+          "like_count": 1334,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 285
+        },
+        "url": "",
+        "username": "Aphoom43752",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

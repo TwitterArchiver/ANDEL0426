@@ -1,0 +1,289 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2130980969972674861",
+    "created_at": "2026-12-10T13:49:56.000Z",
+    "display_text_range": [
+      11,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T14:49:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131023613516210276"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2035888032780529664",
+          "start": 0,
+          "username": "ELRapenty"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131023613516210276",
+    "in_reply_to_user_id": "2035888032780529664",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130980969972674861",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ELRapenty 恭喜w6喵"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3072,
+        "media_key": "3_2130980953833320448",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZLD4xhbsAAuxVT.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2130980969972674861",
+        "created_at": "2026-12-10T13:49:56.000Z",
+        "display_text_range": [
+          11,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T14:49:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131023613516210276"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2035888032780529664",
+              "start": 0,
+              "username": "ELRapenty"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131023613516210276",
+        "in_reply_to_user_id": "2035888032780529664",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130980969972674861",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ELRapenty 恭喜w6喵"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130980953833320448"
+          ]
+        },
+        "author_id": "2035888032780529664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2130980969972674861",
+        "created_at": "2026-12-10T11:00:29.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T12:00:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130980969972674861"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/0g5ztvPmPy",
+              "end": 48,
+              "expanded_url": "https://x.com/ELRapenty/status/2130980969972674861/photo/1",
+              "media_key": "3_2130980953833320448",
+              "start": 25,
+              "url": "https://t.co/0g5ztvPmPy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130980969972674861",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2130980953833320448"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 334,
+          "like_count": 19,
+          "quote_count": 0,
+          "reply_count": 8,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "激动的话也说不出来。\n我真的做到了吗？\n哑然失语 https://t.co/0g5ztvPmPy"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2131023613516210276",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1796487446",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2628,
+          "following_count": 1134,
+          "like_count": 8384,
+          "listed_count": 2,
+          "media_count": 510,
+          "tweet_count": 4724
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T01:15:31.000Z",
+        "description": "callme EL/73 07年生\n这个号大概只是发负能和日常\nmaimaiw6/电子乐/单机人生/架子鼓\n你可以看到并不限于\n音游/碎碎念/缺爱/无病呻吟/日常/美食\n老是想装逼结果自己是个弱智，让让我呀\n拥有过抑郁史但已痊愈\n直fo致歉就是喜欢您的文字\n祝您今日安康",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/el731",
+                "end": 23,
+                "expanded_url": "https://ngl.link/el731",
+                "start": 0,
+                "url": "https://t.co/8ypJqtcfWC"
+              }
+            ]
+          }
+        },
+        "id": "2035888032780529664",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130980969972674861",
+        "name": "ɛᴸ_Nana7oris",
+        "pinned_tweet_id": "2130557496553341131",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035888032780529664/1794025531",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124718391835725824/EjOENquM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 351,
+          "following_count": 419,
+          "like_count": 2524,
+          "listed_count": 0,
+          "media_count": 171,
+          "tweet_count": 1009
+        },
+        "url": "https://t.co/8ypJqtcfWC",
+        "username": "ELRapenty",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

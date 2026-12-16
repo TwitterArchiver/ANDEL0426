@@ -1,0 +1,292 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2129586598123807211",
+    "created_at": "2026-12-07T01:53:46.000Z",
+    "display_text_range": [
+      25,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T02:53:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129756219556729255"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1874450880080318464",
+          "start": 0,
+          "username": "Korolev114"
+        },
+        {
+          "end": 24,
+          "id": "1715661327476391936",
+          "start": 12,
+          "username": "mykannatxd1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129756219556729255",
+    "in_reply_to_user_id": "1874450880080318464",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129723500407701735",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Korolev114 @mykannatxd1 我喜欢格里高尔。（"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2129586598123807211",
+        "created_at": "2026-12-07T01:53:46.000Z",
+        "display_text_range": [
+          25,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T02:53:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129756219556729255"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1874450880080318464",
+              "start": 0,
+              "username": "Korolev114"
+            },
+            {
+              "end": 24,
+              "id": "1715661327476391936",
+              "start": 12,
+              "username": "mykannatxd1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129756219556729255",
+        "in_reply_to_user_id": "1874450880080318464",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129723500407701735",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Korolev114 @mykannatxd1 我喜欢格里高尔。（"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1874450880080318464",
+        "conversation_id": "2129586598123807211",
+        "created_at": "2026-12-06T23:43:45.000Z",
+        "display_text_range": [
+          24,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T00:43:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129723500407701735"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1782410129012670464",
+              "start": 0,
+              "username": "ANDEL0426"
+            },
+            {
+              "end": 23,
+              "id": "1715661327476391936",
+              "start": 11,
+              "username": "mykannatxd1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129723500407701735",
+        "in_reply_to_user_id": "1782410129012670464",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 9,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129723112560447565",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ANDEL0426 @mykannatxd1 limbus看看视频就好了 打这个其实没那么好玩"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2129756219556729255",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1796487446",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2646,
+          "following_count": 1131,
+          "like_count": 8238,
+          "listed_count": 2,
+          "media_count": 501,
+          "tweet_count": 4596
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-01T13:41:37.000Z",
+        "description": "Entp\n情感漠视大师\n理智化防御最佳持有者\n逻辑自洽人柱力\n咖啡机没有我能装咖啡\nProject Moon 单推人\nMili的超绝粉丝\n《直面恐惧，创造未来》",
+        "id": "1874450880080318464",
+        "is_identity_verified": false,
+        "location": "Lobotomy Corporation",
+        "most_recent_tweet_id": "2129730481348546763",
+        "name": "Chesed",
+        "pinned_tweet_id": "2086524142388646231",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1874450880080318464/1796151429",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127839431596126208/dBxElYvi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 80,
+          "following_count": 247,
+          "like_count": 43,
+          "listed_count": 1,
+          "media_count": 326,
+          "tweet_count": 1373
+        },
+        "url": "",
+        "username": "Korolev114",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-10-21T09:28:47.000Z",
+        "description": "ISFP/INFP",
+        "id": "1715661327476391936",
+        "is_identity_verified": false,
+        "location": "赛博空间-黑墙外",
+        "most_recent_tweet_id": "2129742421068333104",
+        "name": "生椰抹茶麻薯去冰",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1715661327476391936/1793065754",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089329962910363648/GBJXtOXp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 28,
+          "following_count": 660,
+          "like_count": 2359,
+          "listed_count": 0,
+          "media_count": 62,
+          "tweet_count": 708
+        },
+        "url": "",
+        "username": "mykannatxd1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,356 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2132273851010809856"
+      ],
+      "media_source_tweet_id": [
+        "2132273864902398448"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2132745494233485433",
+    "created_at": "2026-12-15T07:52:04.000Z",
+    "display_text_range": [
+      0,
+      122
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-15T08:52:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132745494233485433"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2132270477527908352",
+          "start": 3,
+          "username": "snowwhite223311"
+        },
+        {
+          "end": 55,
+          "id": "2010357366466990080",
+          "start": 41,
+          "username": "shennainai666"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/9gh1kfD63V",
+          "end": 122,
+          "expanded_url": "https://x.com/snowwhite223311/status/2132273864902398448/photo/1",
+          "media_key": "3_2132273851010809856",
+          "start": 99,
+          "url": "https://t.co/9gh1kfD63V"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132745494233485433",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2132273851010809856"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 31
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132273864902398448",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @snowwhite223311: 大家好我是河南之神，我坠机了，我的大号@@shennainai666 被恶意冻结 请帮我转转寻回互关，\n谢谢！！\n请助我寻回互关！\n后面抽个人送个52红包 https://t.co/9gh1kfD63V"
+  },
+  "errors": [
+    {
+      "detail": "User has been suspended: [shennainai666].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "shennainai666",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "shennainai666"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "height": 1367,
+        "media_key": "3_2132273851010809856",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZdbxS1agAA-8j5.jpg",
+        "width": 1440
+      },
+      {
+        "height": 2087,
+        "media_key": "3_2132273857943977984",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZdbxsqaQAAGvn1.jpg",
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132273851010809856"
+          ],
+          "media_source_tweet_id": [
+            "2132273864902398448"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2132745494233485433",
+        "created_at": "2026-12-15T07:52:04.000Z",
+        "display_text_range": [
+          0,
+          122
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T08:52:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132745494233485433"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2132270477527908352",
+              "start": 3,
+              "username": "snowwhite223311"
+            },
+            {
+              "end": 55,
+              "id": "2010357366466990080",
+              "start": 41,
+              "username": "shennainai666"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/9gh1kfD63V",
+              "end": 122,
+              "expanded_url": "https://x.com/snowwhite223311/status/2132273864902398448/photo/1",
+              "media_key": "3_2132273851010809856",
+              "start": 99,
+              "url": "https://t.co/9gh1kfD63V"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132745494233485433",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2132273851010809856"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 31
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132273864902398448",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @snowwhite223311: 大家好我是河南之神，我坠机了，我的大号@@shennainai666 被恶意冻结 请帮我转转寻回互关，\n谢谢！！\n请助我寻回互关！\n后面抽个人送个52红包 https://t.co/9gh1kfD63V"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132273851010809856",
+            "3_2132273857943977984"
+          ]
+        },
+        "author_id": "2132270477527908352",
+        "conversation_id": "2132273864902398448",
+        "created_at": "2026-12-14T00:37:59.000Z",
+        "display_text_range": [
+          0,
+          77
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T01:37:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132273864902398448"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 34,
+              "id": "2010357366466990080",
+              "start": 20,
+              "username": "shennainai666"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/9gh1kfD63V",
+              "end": 101,
+              "expanded_url": "https://x.com/snowwhite223311/status/2132273864902398448/photo/1",
+              "media_key": "3_2132273851010809856",
+              "start": 78,
+              "url": "https://t.co/9gh1kfD63V"
+            },
+            {
+              "display_url": "pic.x.com/9gh1kfD63V",
+              "end": 101,
+              "expanded_url": "https://x.com/snowwhite223311/status/2132273864902398448/photo/2",
+              "media_key": "3_2132273857943977984",
+              "start": 78,
+              "url": "https://t.co/9gh1kfD63V"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132273864902398448",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2132273851010809856"
+          },
+          {
+            "media_key": "3_2132273857943977984"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1658,
+          "like_count": 38,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 31
+        },
+        "reply_settings": "everyone",
+        "text": "大家好我是河南之神，我坠机了，我的大号@@shennainai666 被恶意冻结 请帮我转转寻回互关，\n谢谢！！\n请助我寻回互关！\n后面抽个人送个52红包 https://t.co/9gh1kfD63V"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d\n蓝勾100%回fo 互fo请私信",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrkez"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2132745494233485433",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1796487446",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2661,
+          "following_count": 1163,
+          "like_count": 8610,
+          "listed_count": 2,
+          "media_count": 540,
+          "tweet_count": 4947
+        },
+        "url": "https://t.co/HuZvfIrkez",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-12-14T00:25:50.000Z",
+        "description": "點點關注，持續整活，有想法可以私信一下",
+        "id": "2132270477527908352",
+        "is_identity_verified": false,
+        "location": "飞跃博物馆",
+        "most_recent_tweet_id": "2132742622397788536",
+        "name": "幽默之神2.0",
+        "pinned_tweet_id": "2132273864902398448",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132270974456442880/SGXv7K-d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 71,
+          "following_count": 67,
+          "like_count": 10,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 60
+        },
+        "url": "",
+        "username": "snowwhite223311",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

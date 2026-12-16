@@ -1,0 +1,346 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127620760512483328"
+      ],
+      "media_source_tweet_id": [
+        "2127628767086735576"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2128060209956585505",
+    "created_at": "2026-12-02T09:34:26.000Z",
+    "display_text_range": [
+      0,
+      68
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T10:34:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128060209956585505"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1450177954084839843",
+          "start": 3,
+          "username": "News_Funkin"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/st3tbKMWc0",
+          "end": 68,
+          "expanded_url": "https://x.com/News_Funkin/status/2127628767086735576/photo/1",
+          "media_key": "3_2127620760512483328",
+          "start": 45,
+          "url": "https://t.co/st3tbKMWc0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128060209956585505",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2127620760512483328"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 867
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127628767086735576",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @News_Funkin: Week 8 releases THIS MONTH. https://t.co/st3tbKMWc0"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 848,
+        "media_key": "3_2127620760512483328",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYbTzx8X0AARapB.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127620760512483328"
+          ],
+          "media_source_tweet_id": [
+            "2127628767086735576"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2128060209956585505",
+        "created_at": "2026-12-02T09:34:26.000Z",
+        "display_text_range": [
+          0,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T10:34:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128060209956585505"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1450177954084839843",
+              "start": 3,
+              "username": "News_Funkin"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/st3tbKMWc0",
+              "end": 68,
+              "expanded_url": "https://x.com/News_Funkin/status/2127628767086735576/photo/1",
+              "media_key": "3_2127620760512483328",
+              "start": 45,
+              "url": "https://t.co/st3tbKMWc0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128060209956585505",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2127620760512483328"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 867
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127628767086735576",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @News_Funkin: Week 8 releases THIS MONTH. https://t.co/st3tbKMWc0"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127620760512483328"
+          ]
+        },
+        "author_id": "1450177954084839843",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2127628767086735576",
+        "created_at": "2026-12-01T05:00:02.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T06:00:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127628767086735576"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/st3tbKMWc0",
+              "end": 51,
+              "expanded_url": "https://x.com/News_Funkin/status/2127628767086735576/photo/1",
+              "media_key": "3_2127620760512483328",
+              "start": 28,
+              "url": "https://t.co/st3tbKMWc0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127628767086735576",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2127620760512483328"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 374,
+          "impression_count": 57350,
+          "like_count": 5451,
+          "quote_count": 63,
+          "reply_count": 49,
+          "retweet_count": 867
+        },
+        "reply_settings": "everyone",
+        "text": "Week 8 releases THIS MONTH. https://t.co/st3tbKMWc0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2128060209956585505",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2353,
+          "following_count": 1119,
+          "like_count": 7846,
+          "listed_count": 2,
+          "media_count": 464,
+          "tweet_count": 4261
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-10-18T19:12:31.000Z",
+        "description": "Update page for the hit videogame FRIDAY NIGHT FUNKIN'\n\n(Not affiliated with Funkin Crew)",
+        "id": "1450177954084839843",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127991156659101727",
+        "name": "Funkin News",
+        "pinned_tweet_id": "2107263853944025385",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1450177954084839843/1786157195",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102519977144172544/VzZtLZXM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 57771,
+          "following_count": 111,
+          "like_count": 37299,
+          "listed_count": 32,
+          "media_count": 433,
+          "tweet_count": 2682
+        },
+        "url": "",
+        "username": "News_Funkin",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

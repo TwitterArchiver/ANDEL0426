@@ -1,0 +1,289 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2132268808379445408",
+    "created_at": "2026-12-14T03:07:49.000Z",
+    "display_text_range": [
+      13,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T04:07:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132311572144152990"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1740475363061284864",
+          "start": 0,
+          "username": "xiaojiu9387"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132311572144152990",
+    "in_reply_to_user_id": "1740475363061284864",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132295317454532962",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xiaojiu9387 可以礼貌拒绝吗🥺"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 985,
+        "media_key": "3_2132295309158154240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZdvSUqagAAup0x.jpg",
+        "width": 985
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2132268808379445408",
+        "created_at": "2026-12-14T03:07:49.000Z",
+        "display_text_range": [
+          13,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T04:07:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132311572144152990"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1740475363061284864",
+              "start": 0,
+              "username": "xiaojiu9387"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132311572144152990",
+        "in_reply_to_user_id": "1740475363061284864",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132295317454532962",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xiaojiu9387 可以礼貌拒绝吗🥺"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132295309158154240"
+          ]
+        },
+        "author_id": "1740475363061284864",
+        "conversation_id": "2132268808379445408",
+        "created_at": "2026-12-14T02:03:14.000Z",
+        "display_text_range": [
+          11,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T03:03:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132295317454532962"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1782410129012670464",
+              "start": 0,
+              "username": "ANDEL0426"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ll2lxFM2nj",
+              "end": 47,
+              "expanded_url": "https://x.com/xiaojiu9387/status/2132295317454532962/photo/1",
+              "media_key": "3_2132295309158154240",
+              "start": 24,
+              "url": "https://t.co/ll2lxFM2nj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132295317454532962",
+        "in_reply_to_user_id": "1782410129012670464",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2132295309158154240"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 11,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132268808379445408",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ANDEL0426 可以礼貌申请分红3块吗🥺 https://t.co/ll2lxFM2nj"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d\n蓝勾100%回fo 互fo请私信",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrkez"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2132311572144152990",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1796487446",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2642,
+          "following_count": 1148,
+          "like_count": 8585,
+          "listed_count": 2,
+          "media_count": 531,
+          "tweet_count": 4905
+        },
+        "url": "https://t.co/HuZvfIrkez",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-28T20:50:49.000Z",
+        "description": "老公∶ @manami_04011314真心喜欢我的关注咱俩\n欢迎互fo互转🥰\n🚪131.4\n人生目标存够3万元出国全世界到处跑😁\n目前存款∶4.52rmb\n没有什么特殊的，只有日常",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 4,
+                "username": "manami_04011314"
+              }
+            ]
+          }
+        },
+        "id": "1740475363061284864",
+        "is_identity_verified": false,
+        "location": "距离你5.2公里",
+        "most_recent_tweet_id": "2132295317454532962",
+        "name": "我的性癖是拥抱",
+        "pinned_tweet_id": "2119763807958605925",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1740475363061284864/1792718780",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113441862157746176/3DGN93cE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1842,
+          "following_count": 3488,
+          "like_count": 449,
+          "listed_count": 4,
+          "media_count": 134,
+          "tweet_count": 276
+        },
+        "url": "",
+        "username": "xiaojiu9387",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

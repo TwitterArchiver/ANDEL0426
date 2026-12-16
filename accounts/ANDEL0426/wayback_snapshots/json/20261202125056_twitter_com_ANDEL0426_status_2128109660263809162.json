@@ -1,0 +1,243 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2127808056859996394",
+    "created_at": "2026-12-02T12:50:56.000Z",
+    "display_text_range": [
+      9,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T13:50:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128109660263809162"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2105470749217800192",
+          "start": 0,
+          "username": "gscdrd3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128109660263809162",
+    "in_reply_to_user_id": "2105470749217800192",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127808056859996394",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@gscdrd3 零分男"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2127808056859996394",
+        "created_at": "2026-12-02T12:50:56.000Z",
+        "display_text_range": [
+          9,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T13:50:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128109660263809162"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2105470749217800192",
+              "start": 0,
+              "username": "gscdrd3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128109660263809162",
+        "in_reply_to_user_id": "2105470749217800192",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127808056859996394",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@gscdrd3 零分男"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2105470749217800192",
+        "conversation_id": "2127808056859996394",
+        "created_at": "2026-12-01T16:52:28.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T17:52:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127808056859996394"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127808056859996394",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3390,
+          "like_count": 50,
+          "quote_count": 0,
+          "reply_count": 9,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "他是个满分男但是他吃饭aa"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2128109660263809162",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2350,
+          "following_count": 1121,
+          "like_count": 7866,
+          "listed_count": 2,
+          "media_count": 464,
+          "tweet_count": 4274
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-01T01:33:04.000Z",
+        "description": "he/she/they 任何代词 @dual_runplex",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 17,
+                "username": "dual_runplex"
+              }
+            ]
+          }
+        },
+        "id": "2105470749217800192",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128103196195463465",
+        "name": "网调且骚爹",
+        "pinned_tweet_id": "2124736036312055984",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2105470749217800192/1790818590",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124421760624054273/XrdLDkto_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1703,
+          "following_count": 1371,
+          "like_count": 1568,
+          "listed_count": 5,
+          "media_count": 259,
+          "tweet_count": 2468
+        },
+        "url": "",
+        "username": "gscdrd3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,327 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2129178347330801664"
+      ],
+      "media_source_tweet_id": [
+        "2129184014686888410"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2129489949946962103",
+    "created_at": "2026-12-06T08:15:42.000Z",
+    "display_text_range": [
+      0,
+      71
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T09:15:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129489949946962103"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "814290300",
+          "start": 3,
+          "username": "STR_Rail"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/i9oiKe03aX",
+          "end": 71,
+          "expanded_url": "https://x.com/STR_Rail/status/2129184014686888410/photo/1",
+          "media_key": "3_2129178347330801664",
+          "start": 48,
+          "url": "https://t.co/i9oiKe03aX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129489949946962103",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2129178347330801664"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 526
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129184014686888410",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @STR_Rail: 東方より、咲夜さん！\n今回はポージングが結構上手くいった気がする！ https://t.co/i9oiKe03aX"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1920,
+        "media_key": "3_2129178347330801664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYxcbRAbEAAcjZY.jpg",
+        "width": 1358
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129178347330801664"
+          ],
+          "media_source_tweet_id": [
+            "2129184014686888410"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2129489949946962103",
+        "created_at": "2026-12-06T08:15:42.000Z",
+        "display_text_range": [
+          0,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T09:15:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129489949946962103"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "814290300",
+              "start": 3,
+              "username": "STR_Rail"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/i9oiKe03aX",
+              "end": 71,
+              "expanded_url": "https://x.com/STR_Rail/status/2129184014686888410/photo/1",
+              "media_key": "3_2129178347330801664",
+              "start": 48,
+              "url": "https://t.co/i9oiKe03aX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129489949946962103",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2129178347330801664"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 526
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129184014686888410",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @STR_Rail: 東方より、咲夜さん！\n今回はポージングが結構上手くいった気がする！ https://t.co/i9oiKe03aX"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129178347330801664"
+          ]
+        },
+        "author_id": "814290300",
+        "conversation_id": "2129184014686888410",
+        "created_at": "2026-12-05T12:00:02.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T13:00:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129184014686888410"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/i9oiKe03aX",
+              "end": 57,
+              "expanded_url": "https://x.com/STR_Rail/status/2129184014686888410/photo/1",
+              "media_key": "3_2129178347330801664",
+              "start": 34,
+              "url": "https://t.co/i9oiKe03aX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129184014686888410",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2129178347330801664"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1105,
+          "impression_count": 37841,
+          "like_count": 6320,
+          "quote_count": 2,
+          "reply_count": 9,
+          "retweet_count": 526
+        },
+        "reply_settings": "everyone",
+        "text": "東方より、咲夜さん！\n今回はポージングが結構上手くいった気がする！ https://t.co/i9oiKe03aX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2129489949946962103",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1796487446",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2643,
+          "following_count": 1130,
+          "like_count": 8192,
+          "listed_count": 2,
+          "media_count": 494,
+          "tweet_count": 4567
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-09-10T02:15:27.000Z",
+        "description": "ロードバイク乗り健脚系ゲーマーサラリーマン絵描き。\n\n2次・1次絵両方描きます。\nイラストに興味を持っていただけたらフォローしてもらえると嬉しいです！\n\n過去絵はpixivでご覧ください→https://t.co/yppjvxgIjM",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/84133862",
+                "end": 117,
+                "expanded_url": "https://www.pixiv.net/users/84133862",
+                "start": 94,
+                "url": "https://t.co/yppjvxgIjM"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/84133862",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/84133862",
+                "start": 0,
+                "url": "https://t.co/yppjvxgIjM"
+              }
+            ]
+          }
+        },
+        "id": "814290300",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129184014686888410",
+        "name": "すとれー。",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/814290300/1795189481",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089306406923161600/WhFYnbhF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6217,
+          "following_count": 263,
+          "like_count": 2266,
+          "listed_count": 46,
+          "media_count": 1558,
+          "tweet_count": 3886
+        },
+        "url": "https://t.co/yppjvxgIjM",
+        "username": "STR_Rail",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

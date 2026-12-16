@@ -1,0 +1,532 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2129247002705707008"
+      ],
+      "media_source_tweet_id": [
+        "2129247008791679409"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Visual Arts",
+          "id": "1046577790353428480",
+          "name": "Visual arts"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Visual Arts",
+          "id": "1046577790353428480",
+          "name": "Visual arts"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1265660441822281728",
+          "name": "Art"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      }
+    ],
+    "conversation_id": "2129612300718141575",
+    "created_at": "2026-12-06T16:21:53.000Z",
+    "display_text_range": [
+      0,
+      127
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T17:21:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129612300718141575"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1329297361026342913",
+          "start": 3,
+          "username": "schasanz222"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/1RLtyQaoo1",
+          "end": 127,
+          "expanded_url": "https://x.com/schasanz222/status/2129247008791679409/photo/1",
+          "media_key": "3_2129247002705707008",
+          "start": 104,
+          "url": "https://t.co/1RLtyQaoo1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129612300718141575",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2129247002705707008"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 62
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129247008791679409",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @schasanz222: i meaaannn i also do digital art too but y'know \ni'm hella used to traditional art tbh https://t.co/1RLtyQaoo1"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 780,
+        "media_key": "3_2129247002705707008",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYya3iNWwAAYmj5.jpg",
+        "width": 780
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129247002705707008"
+          ],
+          "media_source_tweet_id": [
+            "2129247008791679409"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Visual Arts",
+              "id": "1046577790353428480",
+              "name": "Visual arts"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Visual Arts",
+              "id": "1046577790353428480",
+              "name": "Visual arts"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265660441822281728",
+              "name": "Art"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          }
+        ],
+        "conversation_id": "2129612300718141575",
+        "created_at": "2026-12-06T16:21:53.000Z",
+        "display_text_range": [
+          0,
+          127
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T17:21:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129612300718141575"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1329297361026342913",
+              "start": 3,
+              "username": "schasanz222"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/1RLtyQaoo1",
+              "end": 127,
+              "expanded_url": "https://x.com/schasanz222/status/2129247008791679409/photo/1",
+              "media_key": "3_2129247002705707008",
+              "start": 104,
+              "url": "https://t.co/1RLtyQaoo1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129612300718141575",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2129247002705707008"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 62
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129247008791679409",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @schasanz222: i meaaannn i also do digital art too but y'know \ni'm hella used to traditional art tbh https://t.co/1RLtyQaoo1"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129247002705707008"
+          ]
+        },
+        "author_id": "1329297361026342913",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Visual Arts",
+              "id": "1046577790353428480",
+              "name": "Visual arts"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Visual Arts",
+              "id": "1046577790353428480",
+              "name": "Visual arts"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265660441822281728",
+              "name": "Art"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          }
+        ],
+        "conversation_id": "2129247008791679409",
+        "created_at": "2026-12-05T16:10:21.000Z",
+        "display_text_range": [
+          0,
+          86
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T17:10:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129247008791679409"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/1RLtyQaoo1",
+              "end": 110,
+              "expanded_url": "https://x.com/schasanz222/status/2129247008791679409/photo/1",
+              "media_key": "3_2129247002705707008",
+              "start": 87,
+              "url": "https://t.co/1RLtyQaoo1"
+            },
+            {
+              "display_url": "x.com/thecirclelady/…",
+              "end": 134,
+              "expanded_url": "https://twitter.com/thecirclelady/status/2129244054344831350",
+              "start": 111,
+              "url": "https://t.co/Zdyc5anARo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129247008791679409",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2129247002705707008"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 57,
+          "impression_count": 2254,
+          "like_count": 385,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 62
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129244054344831350",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "i meaaannn i also do digital art too but y'know \ni'm hella used to traditional art tbh https://t.co/1RLtyQaoo1 https://t.co/Zdyc5anARo"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2129612300718141575",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1796487446",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2644,
+          "following_count": 1130,
+          "like_count": 8228,
+          "listed_count": 2,
+          "media_count": 500,
+          "tweet_count": 4587
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-11-19T05:36:17.000Z",
+        "description": "Just A Complete Simp| Oc/Sona | Multifandom | ALT= @NsfwJacs222 | Priv= @_RFSS_2002_\nPfp by @Artze_Lol\nBanner by @botitas1120 (r.i.p. 🌸)",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 51,
+                "username": "NsfwJacs222"
+              },
+              {
+                "end": 84,
+                "start": 72,
+                "username": "_RFSS_2002_"
+              },
+              {
+                "end": 102,
+                "start": 92,
+                "username": "Artze_Lol"
+              },
+              {
+                "end": 125,
+                "start": 113,
+                "username": "botitas1120"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/jacs222",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/jacs222",
+                "start": 0,
+                "url": "https://t.co/jHwVyNFjO9"
+              }
+            ]
+          }
+        },
+        "id": "1329297361026342913",
+        "is_identity_verified": false,
+        "location": "Somewhere in Paraguay",
+        "most_recent_tweet_id": "2129611796910657863",
+        "name": "J.a.c.s. / Rayo",
+        "pinned_tweet_id": "2126772026404655113",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1329297361026342913/1776733399",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126771443803226112/KyX1KskS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 515,
+          "following_count": 373,
+          "like_count": 21195,
+          "listed_count": 1,
+          "media_count": 1293,
+          "tweet_count": 14691
+        },
+        "url": "https://t.co/jHwVyNFjO9",
+        "username": "schasanz222",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2131365012191191040"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2131365102192660602",
+    "created_at": "2026-12-11T12:26:53.000Z",
+    "display_text_range": [
+      0,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T13:26:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2131365102192660602"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/saxn3TOeLj",
+          "end": 34,
+          "expanded_url": "https://x.com/ANDEL0426/status/2131365102192660602/video/1",
+          "media_key": "13_2131365012191191040",
+          "start": 11,
+          "url": "https://t.co/saxn3TOeLj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131365102192660602",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2131365012191191040"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我后面美颜掉了打码了 https://t.co/saxn3TOeLj"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 19933,
+        "height": 1280,
+        "media_key": "13_2131365012191191040",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2131365012191191040/img/2p4olEkSIlBeRfdY.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2131365012191191040/vid/avc1/320x568/qdNfmOvjWX-8xBoo.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2131365012191191040/vid/avc1/480x852/Z1avVfA6OoKZg0nK.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2131365012191191040/vid/avc1/720x1280/FhFAhk2jjmJ1OcUr.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2131365012191191040/pl/i9eQTEErwlILjHPr.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2131365012191191040"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2131365102192660602",
+        "created_at": "2026-12-11T12:26:53.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T13:26:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131365102192660602"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/saxn3TOeLj",
+              "end": 34,
+              "expanded_url": "https://x.com/ANDEL0426/status/2131365102192660602/video/1",
+              "media_key": "13_2131365012191191040",
+              "start": 11,
+              "url": "https://t.co/saxn3TOeLj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131365102192660602",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2131365012191191040"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我后面美颜掉了打码了 https://t.co/saxn3TOeLj"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2131365102192660602",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1796487446",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2621,
+          "following_count": 1135,
+          "like_count": 8482,
+          "listed_count": 2,
+          "media_count": 516,
+          "tweet_count": 4805
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

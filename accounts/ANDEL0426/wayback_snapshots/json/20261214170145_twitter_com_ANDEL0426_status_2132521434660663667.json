@@ -1,0 +1,313 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2132502777066869005",
+    "created_at": "2026-12-14T17:01:45.000Z",
+    "display_text_range": [
+      24,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T18:01:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132521434660663667"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2048318230549102592",
+          "start": 0,
+          "username": "mevifu580"
+        },
+        {
+          "end": 23,
+          "id": "2083477847797362688",
+          "start": 11,
+          "username": "PoisonN8964"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132521434660663667",
+    "in_reply_to_user_id": "2048318230549102592",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132520541408072147",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@mevifu580 @PoisonN8964 os好想抽10号梅比乌斯。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2132502777066869005",
+        "created_at": "2026-12-14T17:01:45.000Z",
+        "display_text_range": [
+          24,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T18:01:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132521434660663667"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2048318230549102592",
+              "start": 0,
+              "username": "mevifu580"
+            },
+            {
+              "end": 23,
+              "id": "2083477847797362688",
+              "start": 11,
+              "username": "PoisonN8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132521434660663667",
+        "in_reply_to_user_id": "2048318230549102592",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132520541408072147",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mevifu580 @PoisonN8964 os好想抽10号梅比乌斯。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048318230549102592",
+        "conversation_id": "2132502777066869005",
+        "created_at": "2026-12-14T16:58:12.000Z",
+        "display_text_range": [
+          24,
+          75
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T17:58:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132520541408072147"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2083477847797362688",
+              "start": 0,
+              "username": "PoisonN8964"
+            },
+            {
+              "end": 23,
+              "id": "1782410129012670464",
+              "start": 13,
+              "username": "ANDEL0426"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132520541408072147",
+        "in_reply_to_user_id": "2083477847797362688",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 16,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132516729209442712",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PoisonN8964 @ANDEL0426 窝老家和日本便利店的人品类比较偏少，我喜欢抽的就中南海、万宝路，七星、mevius、和平、碧丝梦那几种"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d\n蓝勾100%回fo 互fo请私信",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrkez"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2132521434660663667",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1796487446",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2660,
+          "following_count": 1162,
+          "like_count": 8606,
+          "listed_count": 2,
+          "media_count": 539,
+          "tweet_count": 4937
+        },
+        "url": "https://t.co/HuZvfIrkez",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-26T08:30:48.000Z",
+        "description": "ご主人：@yamazakiisuzu_N\n皇军慰安妇：@y30105\n陈丁瑞母亲：@DickLu114514",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 4,
+                "username": "yamazakiisuzu_N"
+              },
+              {
+                "end": 34,
+                "start": 27,
+                "username": "y30105"
+              },
+              {
+                "end": 54,
+                "start": 41,
+                "username": "DickLu114514"
+              }
+            ]
+          }
+        },
+        "id": "2048318230549102592",
+        "is_identity_verified": false,
+        "location": "神奈川県",
+        "most_recent_tweet_id": "2132520541408072147",
+        "name": "ころして生きたくない",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048318230549102592/1796900542",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130970962103574528/EZvia8B2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 745,
+          "following_count": 569,
+          "like_count": 7095,
+          "listed_count": 0,
+          "media_count": 626,
+          "tweet_count": 2842
+        },
+        "url": "",
+        "username": "mevifu580",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-01T09:01:29.000Z",
+        "description": "当你点进我的主页的时候你就彻底输了\n只发负能和骂人和性压抑和我对象",
+        "id": "2083477847797362688",
+        "is_identity_verified": false,
+        "location": "一亿光年外",
+        "most_recent_tweet_id": "2132517218093326584",
+        "name": "PoisoN",
+        "pinned_tweet_id": "2089180053561278594",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2083477847797362688/1793355820",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107033220961509376/BPUwetiD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1032,
+          "following_count": 166,
+          "like_count": 1349,
+          "listed_count": 0,
+          "media_count": 170,
+          "tweet_count": 1091
+        },
+        "url": "",
+        "username": "PoisonN8964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

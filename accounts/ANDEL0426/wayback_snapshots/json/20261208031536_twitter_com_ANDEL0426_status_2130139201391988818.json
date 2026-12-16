@@ -1,0 +1,353 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2129964277100662784"
+      ],
+      "media_source_tweet_id": [
+        "2129964283941535968"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2130139201391988818",
+    "created_at": "2026-12-08T03:15:36.000Z",
+    "display_text_range": [
+      0,
+      116
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T04:15:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130139201391988818"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 67,
+          "start": 49,
+          "tag": "fridaynightfunkin"
+        },
+        {
+          "end": 92,
+          "start": 68,
+          "tag": "fridaynightfunkinfanart"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1608292097374781440",
+          "start": 3,
+          "username": "Artze_Lol"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/XikwEkR9zW",
+          "end": 116,
+          "expanded_url": "https://x.com/Artze_Lol/status/2129964283941535968/photo/1",
+          "media_key": "3_2129964277100662784",
+          "start": 93,
+          "url": "https://t.co/XikwEkR9zW"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130139201391988818",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2129964277100662784"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 81
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129964283941535968",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Artze_Lol: I’m gonna beep my boop till I bap\n#fridaynightfunkin #fridaynightfunkinfanart https://t.co/XikwEkR9zW"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2129964277100662784",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY8nOZjbUAAM5IQ.jpg",
+        "width": 1475
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129964277100662784"
+          ],
+          "media_source_tweet_id": [
+            "2129964283941535968"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2130139201391988818",
+        "created_at": "2026-12-08T03:15:36.000Z",
+        "display_text_range": [
+          0,
+          116
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T04:15:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130139201391988818"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 67,
+              "start": 49,
+              "tag": "fridaynightfunkin"
+            },
+            {
+              "end": 92,
+              "start": 68,
+              "tag": "fridaynightfunkinfanart"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1608292097374781440",
+              "start": 3,
+              "username": "Artze_Lol"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/XikwEkR9zW",
+              "end": 116,
+              "expanded_url": "https://x.com/Artze_Lol/status/2129964283941535968/photo/1",
+              "media_key": "3_2129964277100662784",
+              "start": 93,
+              "url": "https://t.co/XikwEkR9zW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130139201391988818",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2129964277100662784"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 81
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129964283941535968",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Artze_Lol: I’m gonna beep my boop till I bap\n#fridaynightfunkin #fridaynightfunkinfanart https://t.co/XikwEkR9zW"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129964277100662784"
+          ]
+        },
+        "author_id": "1608292097374781440",
+        "conversation_id": "2129964283941535968",
+        "created_at": "2026-12-07T15:40:32.000Z",
+        "display_text_range": [
+          0,
+          77
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T16:40:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129964283941535968"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 52,
+              "start": 34,
+              "tag": "fridaynightfunkin"
+            },
+            {
+              "end": 77,
+              "start": 53,
+              "tag": "fridaynightfunkinfanart"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/XikwEkR9zW",
+              "end": 101,
+              "expanded_url": "https://x.com/Artze_Lol/status/2129964283941535968/photo/1",
+              "media_key": "3_2129964277100662784",
+              "start": 78,
+              "url": "https://t.co/XikwEkR9zW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129964283941535968",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2129964277100662784"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 69,
+          "impression_count": 2020,
+          "like_count": 383,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 81
+        },
+        "reply_settings": "everyone",
+        "text": "I’m gonna beep my boop till I bap\n#fridaynightfunkin #fridaynightfunkinfanart https://t.co/XikwEkR9zW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2130139201391988818",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1796487446",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2637,
+          "following_count": 1132,
+          "like_count": 8297,
+          "listed_count": 2,
+          "media_count": 504,
+          "tweet_count": 4641
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-12-29T02:41:43.000Z",
+        "description": "hi I’m artze I draw stuff sometimes :) | artist | animator | visualiser maker | |he/him| I DONT REPOND TO DMS OFTEN SORRY",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@artzelol?si=-…",
+                "end": 23,
+                "expanded_url": "https://youtube.com/@artzelol?si=-KKuefaHX0wHGzNG",
+                "start": 0,
+                "url": "https://t.co/2viE945c36"
+              }
+            ]
+          }
+        },
+        "id": "1608292097374781440",
+        "is_identity_verified": false,
+        "location": "basement ",
+        "most_recent_tweet_id": "2130109793373475251",
+        "name": "Artze",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1608292097374781440/1795183671",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129523708662607872/_SD9fJyp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1694,
+          "following_count": 364,
+          "like_count": 4441,
+          "listed_count": 4,
+          "media_count": 561,
+          "tweet_count": 1419
+        },
+        "url": "https://t.co/2viE945c36",
+        "username": "Artze_Lol",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

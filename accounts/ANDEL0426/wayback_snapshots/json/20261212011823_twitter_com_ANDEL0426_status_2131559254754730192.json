@@ -1,0 +1,337 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2131258351610958174",
+    "created_at": "2026-12-12T01:18:23.000Z",
+    "display_text_range": [
+      26,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T02:18:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131559254754730192"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2107740648761663488",
+          "start": 0,
+          "username": "Manatsusora"
+        },
+        {
+          "end": 25,
+          "id": "2083477847797362688",
+          "start": 13,
+          "username": "PoisonN8964"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131559254754730192",
+    "in_reply_to_user_id": "2107740648761663488",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131558796719993173",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Manatsusora @PoisonN8964 这俩都是我嘿嘿"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2131258351610958174",
+        "created_at": "2026-12-12T01:18:23.000Z",
+        "display_text_range": [
+          26,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T02:18:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131559254754730192"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2107740648761663488",
+              "start": 0,
+              "username": "Manatsusora"
+            },
+            {
+              "end": 25,
+              "id": "2083477847797362688",
+              "start": 13,
+              "username": "PoisonN8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131559254754730192",
+        "in_reply_to_user_id": "2107740648761663488",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131558796719993173",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Manatsusora @PoisonN8964 这俩都是我嘿嘿"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2107740648761663488",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2128020396809084928",
+              "name": "テスト12月"
+            }
+          }
+        ],
+        "conversation_id": "2131258351610958174",
+        "created_at": "2026-12-12T01:16:34.000Z",
+        "display_text_range": [
+          24,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T02:16:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131558796719993173"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1782410129012670464",
+              "start": 0,
+              "username": "ANDEL0426"
+            },
+            {
+              "end": 23,
+              "id": "2083477847797362688",
+              "start": 11,
+              "username": "PoisonN8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131558796719993173",
+        "in_reply_to_user_id": "1782410129012670464",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131557829429559758",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ANDEL0426 @PoisonN8964 你也是小馋猫😋😋"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2131559254754730192",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1796487446",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2618,
+          "following_count": 1135,
+          "like_count": 8525,
+          "listed_count": 2,
+          "media_count": 524,
+          "tweet_count": 4842
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-07T07:52:31.000Z",
+        "description": "愛して、愛さないで\n人类，男性\n提问ngl：https://t.co/Z7wLZ1rRvC\nYT：https://t.co/4ofC56cto3",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/manatsusora",
+                "end": 45,
+                "expanded_url": "https://ngl.link/manatsusora",
+                "start": 22,
+                "url": "https://t.co/Z7wLZ1rRvC"
+              },
+              {
+                "display_url": "youtube.com/@%E7%9C%9F%E5%…",
+                "end": 72,
+                "expanded_url": "https://www.youtube.com/@%E7%9C%9F%E5%A4%8F%E7%A9%BA%E3%81%BE%E3%81%AA%E3%81%A4%E3%81%9D%E3%82%89",
+                "start": 49,
+                "url": "https://t.co/4ofC56cto3"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@%E7%9C%9F%E5%…",
+                "end": 23,
+                "expanded_url": "https://www.youtube.com/@%E7%9C%9F%E5%A4%8F%E7%A9%BA%E3%81%BE%E3%81%AA%E3%81%A4%E3%81%9D%E3%82%89",
+                "start": 0,
+                "url": "https://t.co/4ofC56cto3"
+              }
+            ]
+          }
+        },
+        "id": "2107740648761663488",
+        "is_identity_verified": false,
+        "location": "超级地球麦拉芬蒙河人权审讯中心",
+        "most_recent_tweet_id": "2131558796719993173",
+        "name": "Manatsusora",
+        "pinned_tweet_id": "2127699637045715311",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2107740648761663488/1793458025",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107741419880230912/zyKPnmXF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 391,
+          "following_count": 536,
+          "like_count": 13437,
+          "listed_count": 1,
+          "media_count": 265,
+          "tweet_count": 7084
+        },
+        "url": "https://t.co/4ofC56cto3",
+        "username": "Manatsusora",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-01T09:01:29.000Z",
+        "description": "当你点进我的主页的时候你就彻底输了\n只发负能和骂人和性压抑和我对象",
+        "id": "2083477847797362688",
+        "is_identity_verified": false,
+        "location": "一亿光年外",
+        "most_recent_tweet_id": "2131458123273785526",
+        "name": "PoisoN",
+        "pinned_tweet_id": "2089180053561278594",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2083477847797362688/1793355820",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107033220961509376/BPUwetiD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1021,
+          "following_count": 167,
+          "like_count": 1350,
+          "listed_count": 0,
+          "media_count": 169,
+          "tweet_count": 1082
+        },
+        "url": "",
+        "username": "PoisonN8964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

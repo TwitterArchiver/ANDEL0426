@@ -1,0 +1,336 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2131550306748280832"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2131446099655500028",
+    "created_at": "2026-12-12T00:42:52.000Z",
+    "display_text_range": [
+      12,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T01:42:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131550318064435653"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2098055160480280576",
+          "start": 0,
+          "username": "Y_0102_Zero"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/05mSQJ3iAG",
+          "end": 36,
+          "expanded_url": "https://x.com/ANDEL0426/status/2131550318064435653/photo/1",
+          "media_key": "3_2131550306748280832",
+          "start": 13,
+          "url": "https://t.co/05mSQJ3iAG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131550318064435653",
+    "in_reply_to_user_id": "2098055160480280576",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2131550306748280832"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131446099655500028",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Y_0102_Zero https://t.co/05mSQJ3iAG"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1198,
+        "media_key": "3_2131550306748280832",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZTJteabMAA3Y_J.jpg",
+        "width": 1206
+      },
+      {
+        "height": 2800,
+        "media_key": "3_2131446049231519744",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZRq445awAAptvb.jpg",
+        "width": 1272
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131550306748280832"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2131446099655500028",
+        "created_at": "2026-12-12T00:42:52.000Z",
+        "display_text_range": [
+          12,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T01:42:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131550318064435653"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2098055160480280576",
+              "start": 0,
+              "username": "Y_0102_Zero"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/05mSQJ3iAG",
+              "end": 36,
+              "expanded_url": "https://x.com/ANDEL0426/status/2131550318064435653/photo/1",
+              "media_key": "3_2131550306748280832",
+              "start": 13,
+              "url": "https://t.co/05mSQJ3iAG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131550318064435653",
+        "in_reply_to_user_id": "2098055160480280576",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2131550306748280832"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131446099655500028",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Y_0102_Zero https://t.co/05mSQJ3iAG"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131446049231519744"
+          ]
+        },
+        "author_id": "2098055160480280576",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2131446099655500028",
+        "created_at": "2026-12-11T17:48:45.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T18:48:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131446099655500028"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Alqs1BmXoc",
+              "end": 30,
+              "expanded_url": "https://x.com/Y_0102_Zero/status/2131446099655500028/photo/1",
+              "media_key": "3_2131446049231519744",
+              "start": 7,
+              "url": "https://t.co/Alqs1BmXoc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131446099655500028",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2131446049231519744"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 184,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我是真没绷住 https://t.co/Alqs1BmXoc"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2131550330924286152",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1796487446",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2618,
+          "following_count": 1134,
+          "like_count": 8505,
+          "listed_count": 2,
+          "media_count": 522,
+          "tweet_count": 4826
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-10T14:27:56.000Z",
+        "description": "もう二度と顔も見たくないってくらいに\n最低最悪な僕になれたかな？",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/shimakwaii",
+                "end": 23,
+                "expanded_url": "https://ngl.link/shimakwaii",
+                "start": 0,
+                "url": "https://t.co/pzP4rIUIMN"
+              }
+            ]
+          }
+        },
+        "id": "2098055160480280576",
+        "is_identity_verified": false,
+        "location": "幸せ？",
+        "most_recent_tweet_id": "2131550183129596158",
+        "name": "下手くそな恋も終わり",
+        "pinned_tweet_id": "2107668986762801364",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2098055160480280576/1792175521",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130636257239994368/TH8_w9BT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 607,
+          "following_count": 351,
+          "like_count": 30,
+          "listed_count": 2,
+          "media_count": 130,
+          "tweet_count": 846
+        },
+        "url": "https://t.co/pzP4rIUIMN",
+        "username": "Y_0102_Zero",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,377 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127780148711690240"
+      ],
+      "media_source_tweet_id": [
+        "2127780162238361776"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2128147337914843551",
+    "created_at": "2026-12-02T15:20:39.000Z",
+    "display_text_range": [
+      0,
+      62
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T16:20:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128147337914843551"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1955259032438009856",
+          "start": 3,
+          "username": "b0yfriend__"
+        },
+        {
+          "end": 38,
+          "id": "1485413555633590273",
+          "start": 29,
+          "username": "art_evda"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/zo9UoBvvR2",
+          "end": 62,
+          "expanded_url": "https://x.com/b0yfriend__/status/2127780162238361776/photo/1",
+          "media_key": "3_2127780148711690240",
+          "start": 39,
+          "url": "https://t.co/zo9UoBvvR2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128147337914843551",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2127780148711690240"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 223
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127780162238361776",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @b0yfriend__: Art made by @art_evda https://t.co/zo9UoBvvR2"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3018,
+        "media_key": "3_2127780148711690240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYdkxZQWkAA9JJ-.jpg",
+        "width": 3212
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127780148711690240"
+          ],
+          "media_source_tweet_id": [
+            "2127780162238361776"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2128147337914843551",
+        "created_at": "2026-12-02T15:20:39.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T16:20:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128147337914843551"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1955259032438009856",
+              "start": 3,
+              "username": "b0yfriend__"
+            },
+            {
+              "end": 38,
+              "id": "1485413555633590273",
+              "start": 29,
+              "username": "art_evda"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/zo9UoBvvR2",
+              "end": 62,
+              "expanded_url": "https://x.com/b0yfriend__/status/2127780162238361776/photo/1",
+              "media_key": "3_2127780148711690240",
+              "start": 39,
+              "url": "https://t.co/zo9UoBvvR2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128147337914843551",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2127780148711690240"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 223
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127780162238361776",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @b0yfriend__: Art made by @art_evda https://t.co/zo9UoBvvR2"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127780148711690240"
+          ]
+        },
+        "author_id": "1955259032438009856",
+        "conversation_id": "2127780162238361776",
+        "created_at": "2026-12-01T15:01:37.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T16:01:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127780162238361776"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 21,
+              "id": "1485413555633590273",
+              "start": 12,
+              "username": "art_evda"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/zo9UoBvvR2",
+              "end": 45,
+              "expanded_url": "https://x.com/b0yfriend__/status/2127780162238361776/photo/1",
+              "media_key": "3_2127780148711690240",
+              "start": 22,
+              "url": "https://t.co/zo9UoBvvR2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127780162238361776",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2127780148711690240"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 210,
+          "impression_count": 6756,
+          "like_count": 1340,
+          "quote_count": 0,
+          "reply_count": 12,
+          "retweet_count": 223
+        },
+        "reply_settings": "everyone",
+        "text": "Art made by @art_evda https://t.co/zo9UoBvvR2"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2128147337914843551",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2352,
+          "following_count": 1121,
+          "like_count": 7870,
+          "listed_count": 2,
+          "media_count": 465,
+          "tweet_count": 4280
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-12T13:24:28.000Z",
+        "description": "Banner: @phantomarcade3k| PFP: @Genaro83659222",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 8,
+                "username": "phantomarcade3k"
+              },
+              {
+                "end": 46,
+                "start": 31,
+                "username": "Genaro83659222"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "b0yfriend.straw.page",
+                "end": 23,
+                "expanded_url": "https://b0yfriend.straw.page/",
+                "start": 0,
+                "url": "https://t.co/v2ygmAYxlC"
+              }
+            ]
+          }
+        },
+        "id": "1955259032438009856",
+        "is_identity_verified": false,
+        "location": "🇫🇷",
+        "most_recent_tweet_id": "2128145628676882759",
+        "name": "𝙱𝚘𝚢𝚏𝚛𝚒𝚎𝚗𝚍 (Working on Mario '85 NES)",
+        "pinned_tweet_id": "1958834081149378859",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1955259032438009856/1796198577",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128037508566986752/Gkpiqa6q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 767,
+          "following_count": 85,
+          "like_count": 27121,
+          "listed_count": 2,
+          "media_count": 910,
+          "tweet_count": 5571
+        },
+        "url": "https://t.co/v2ygmAYxlC",
+        "username": "b0yfriend__",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-01-24T00:46:10.000Z",
+        "description": "'\n\nI rarely see DMs",
+        "id": "1485413555633590273",
+        "is_identity_verified": false,
+        "location": "Brasil",
+        "most_recent_tweet_id": "2127784513434493410",
+        "name": "Art",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1485413555633590273/1794413996",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124233034006233088/5zWGiiCm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2142,
+          "following_count": 547,
+          "like_count": 2596,
+          "listed_count": 1,
+          "media_count": 112,
+          "tweet_count": 739
+        },
+        "url": "",
+        "username": "art_evda",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,344 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2128101077837021184"
+      ],
+      "media_source_tweet_id": [
+        "2128101103220969577"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2128517591966929209",
+    "created_at": "2026-12-03T15:51:54.000Z",
+    "display_text_range": [
+      0,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T16:51:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128517591966929209"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1874051319255969792",
+          "start": 3,
+          "username": "pi_mjzk3"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ariZFgpK4m",
+          "end": 37,
+          "expanded_url": "https://x.com/pi_mjzk3/status/2128101103220969577/photo/1",
+          "media_key": "3_2128101077837021184",
+          "start": 14,
+          "url": "https://t.co/ariZFgpK4m"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128517591966929209",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2128101077837021184"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 45
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128101103220969577",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @pi_mjzk3: https://t.co/ariZFgpK4m"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2128101077837021184",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYiIp7aaAAAb1Gg.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2128101085256773632",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYiIqXDacAAm7zP.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1280,
+        "media_key": "3_2128101096434618368",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYiIrAsa0AAaQkw.jpg",
+        "width": 2020
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128101077837021184"
+          ],
+          "media_source_tweet_id": [
+            "2128101103220969577"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2128517591966929209",
+        "created_at": "2026-12-03T15:51:54.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T16:51:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128517591966929209"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1874051319255969792",
+              "start": 3,
+              "username": "pi_mjzk3"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ariZFgpK4m",
+              "end": 37,
+              "expanded_url": "https://x.com/pi_mjzk3/status/2128101103220969577/photo/1",
+              "media_key": "3_2128101077837021184",
+              "start": 14,
+              "url": "https://t.co/ariZFgpK4m"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128517591966929209",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2128101077837021184"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 45
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128101103220969577",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @pi_mjzk3: https://t.co/ariZFgpK4m"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128101077837021184",
+            "3_2128101085256773632",
+            "3_2128101096434618368"
+          ]
+        },
+        "author_id": "1874051319255969792",
+        "conversation_id": "2128101103220969577",
+        "created_at": "2026-12-02T12:16:55.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T13:16:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128101103220969577"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ariZFgpK4m",
+              "end": 23,
+              "expanded_url": "https://x.com/pi_mjzk3/status/2128101103220969577/photo/1",
+              "media_key": "3_2128101077837021184",
+              "start": 0,
+              "url": "https://t.co/ariZFgpK4m"
+            },
+            {
+              "display_url": "pic.x.com/ariZFgpK4m",
+              "end": 23,
+              "expanded_url": "https://x.com/pi_mjzk3/status/2128101103220969577/photo/2",
+              "media_key": "3_2128101085256773632",
+              "start": 0,
+              "url": "https://t.co/ariZFgpK4m"
+            },
+            {
+              "display_url": "pic.x.com/ariZFgpK4m",
+              "end": 23,
+              "expanded_url": "https://x.com/pi_mjzk3/status/2128101103220969577/photo/3",
+              "media_key": "3_2128101096434618368",
+              "start": 0,
+              "url": "https://t.co/ariZFgpK4m"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128101103220969577",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2128101077837021184"
+          },
+          {
+            "media_key": "3_2128101085256773632"
+          },
+          {
+            "media_key": "3_2128101096434618368"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 43,
+          "impression_count": 2267,
+          "like_count": 359,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 45
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/ariZFgpK4m"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2128517591966929209",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2581,
+          "following_count": 1126,
+          "like_count": 8019,
+          "listed_count": 2,
+          "media_count": 474,
+          "tweet_count": 4410
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-31T11:14:40.000Z",
+        "description": "🇯🇵 / FNFが好き / 🔫🚫",
+        "id": "1874051319255969792",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128483102616088984",
+        "name": "ぴちのすけ",
+        "pinned_tweet_id": "2114662461760770361",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1948875051782094848/kdWkqSBe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 39,
+          "following_count": 4,
+          "like_count": 216,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 9
+        },
+        "url": "",
+        "username": "pi_mjzk3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

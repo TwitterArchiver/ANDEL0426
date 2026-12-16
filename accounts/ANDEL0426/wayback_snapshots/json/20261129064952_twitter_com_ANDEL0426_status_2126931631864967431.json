@@ -1,0 +1,374 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_1835153506409287680"
+      ],
+      "media_source_tweet_id": [
+        "1835153601271845275"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2126931631864967431",
+    "created_at": "2026-11-29T06:49:52.000Z",
+    "display_text_range": [
+      0,
+      57
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T07:49:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126931631864967431"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2892779831",
+          "start": 3,
+          "username": "PhantomArcade3K"
+        },
+        {
+          "end": 33,
+          "id": "1332749560796602372",
+          "start": 21,
+          "username": "dizzycanvas"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Ia8bxsQwHG",
+          "end": 57,
+          "expanded_url": "https://x.com/PhantomArcade3K/status/1835153601271845275/photo/1",
+          "media_key": "3_1835153506409287680",
+          "start": 34,
+          "url": "https://t.co/Ia8bxsQwHG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126931631864967431",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_1835153506409287680"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 857
+    },
+    "referenced_tweets": [
+      {
+        "id": "1835153601271845275",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @PhantomArcade3K: @dizzycanvas https://t.co/Ia8bxsQwHG"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 722,
+        "media_key": "3_1835153506409287680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GXfGZBnWkAAif2p.png",
+        "width": 842
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1835153506409287680"
+          ],
+          "media_source_tweet_id": [
+            "1835153601271845275"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2126931631864967431",
+        "created_at": "2026-11-29T06:49:52.000Z",
+        "display_text_range": [
+          0,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T07:49:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126931631864967431"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2892779831",
+              "start": 3,
+              "username": "PhantomArcade3K"
+            },
+            {
+              "end": 33,
+              "id": "1332749560796602372",
+              "start": 21,
+              "username": "dizzycanvas"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Ia8bxsQwHG",
+              "end": 57,
+              "expanded_url": "https://x.com/PhantomArcade3K/status/1835153601271845275/photo/1",
+              "media_key": "3_1835153506409287680",
+              "start": 34,
+              "url": "https://t.co/Ia8bxsQwHG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126931631864967431",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_1835153506409287680"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 857
+        },
+        "referenced_tweets": [
+          {
+            "id": "1835153601271845275",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @PhantomArcade3K: @dizzycanvas https://t.co/Ia8bxsQwHG"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1835153506409287680"
+          ]
+        },
+        "author_id": "2892779831",
+        "conversation_id": "1835094513091494184",
+        "created_at": "2024-09-15T03:08:08.000Z",
+        "display_text_range": [
+          12,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2024-09-15T04:08:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "1835153601271845275"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1332749560796602372",
+              "start": 0,
+              "username": "dizzycanvas"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Ia8bxsQwHG",
+              "end": 36,
+              "expanded_url": "https://x.com/PhantomArcade3K/status/1835153601271845275/photo/1",
+              "media_key": "3_1835153506409287680",
+              "start": 13,
+              "url": "https://t.co/Ia8bxsQwHG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1835153601271845275",
+        "in_reply_to_user_id": "1332749560796602372",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_1835153506409287680"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 782,
+          "impression_count": 125150,
+          "like_count": 8889,
+          "quote_count": 37,
+          "reply_count": 76,
+          "retweet_count": 857
+        },
+        "referenced_tweets": [
+          {
+            "id": "1835094513091494184",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@dizzycanvas https://t.co/Ia8bxsQwHG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2126931631864967431",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2348,
+          "following_count": 1108,
+          "like_count": 7755,
+          "listed_count": 2,
+          "media_count": 455,
+          "tweet_count": 4176
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-11-26T01:10:25.000Z",
+        "description": "Directing and Animating a Rhythm Game for Psychopaths and Lunatics  https://t.co/Vj8ME6OQA4",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "newgrounds.com/portal/view/77…",
+                "end": 91,
+                "expanded_url": "https://www.newgrounds.com/portal/view/770371",
+                "start": 68,
+                "url": "https://t.co/Vj8ME6OQA4"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "phantomarcade.newgrounds.com",
+                "end": 23,
+                "expanded_url": "https://phantomarcade.newgrounds.com/",
+                "start": 0,
+                "url": "https://t.co/i4uXBXAuYc"
+              }
+            ]
+          }
+        },
+        "id": "2892779831",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126711874041352693",
+        "name": "Phantom Arcade 🆖",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2892779831/1731615613",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1782254717776650240/l-ewAXez_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 238856,
+          "following_count": 1796,
+          "like_count": 100421,
+          "listed_count": 268,
+          "media_count": 2032,
+          "tweet_count": 9410
+        },
+        "url": "https://t.co/i4uXBXAuYc",
+        "username": "PhantomArcade3K",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-11-28T18:14:04.000Z",
+        "description": "theyre making the canvases woke",
+        "id": "1332749560796602372",
+        "is_identity_verified": false,
+        "location": "she/her/it/its, 18yr",
+        "most_recent_tweet_id": "2104307605141377277",
+        "name": "canvas",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1332749560796602372/1774294831",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2036166214100320256/sHLA8OuN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2345,
+          "following_count": 120,
+          "like_count": 26445,
+          "listed_count": 8,
+          "media_count": 990,
+          "tweet_count": 6466
+        },
+        "url": "",
+        "username": "dizzycanvas",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

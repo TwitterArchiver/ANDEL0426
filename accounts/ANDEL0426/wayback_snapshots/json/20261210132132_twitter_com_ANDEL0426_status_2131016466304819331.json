@@ -1,0 +1,697 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2130829267621871616"
+      ],
+      "media_source_tweet_id": [
+        "2130829486811914696"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2131016466304819331",
+    "created_at": "2026-12-10T13:21:32.000Z",
+    "display_text_range": [
+      0,
+      75
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T14:21:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131016466304819331"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 42,
+          "start": 34,
+          "tag": "酒鬼女神的酒詭"
+        },
+        {
+          "end": 51,
+          "start": 43,
+          "tag": "酒鬼女神的酒诡"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2108079768814198784",
+          "start": 3,
+          "username": "Ronnyuuun"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/m5xn7ePtVg",
+          "end": 75,
+          "expanded_url": "https://x.com/Ronnyuuun/status/2130829486811914696/photo/1",
+          "media_key": "16_2130829267621871616",
+          "start": 52,
+          "url": "https://t.co/m5xn7ePtVg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131016466304819331",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "16_2130829267621871616"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3125
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130829486811914696",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Ronnyuuun: 酒鬼女神的酒诡GIF第二弹\n可爱捏😍\n#酒鬼女神的酒詭 #酒鬼女神的酒诡 https://t.co/m5xn7ePtVg"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 720,
+        "media_key": "16_2130829267621871616",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HZI57eWbgAAyu2p.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HZI57eWbgAAyu2p.mp4"
+          }
+        ],
+        "width": 1112
+      },
+      {
+        "height": 720,
+        "media_key": "16_2130829285355352064",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HZI58gaa8AAdxMx.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HZI58gaa8AAdxMx.mp4"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "height": 720,
+        "media_key": "16_2130829300018634752",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HZI59XCa4AASDfd.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HZI59XCa4AASDfd.mp4"
+          }
+        ],
+        "width": 1280
+      },
+      {
+        "height": 720,
+        "media_key": "16_2130829314606448640",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HZI5-NYbQAA4d6u.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HZI5-NYbQAA4d6u.mp4"
+          }
+        ],
+        "width": 1280
+      },
+      {
+        "height": 720,
+        "media_key": "16_2130829330037329920",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HZI5_G3b0AAd9qt.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HZI5_G3b0AAd9qt.mp4"
+          }
+        ],
+        "width": 1280
+      },
+      {
+        "height": 720,
+        "media_key": "16_2130829344952229888",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HZI5_-bbIAA19uJ.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HZI5_-bbIAA19uJ.mp4"
+          }
+        ],
+        "width": 1280
+      },
+      {
+        "height": 720,
+        "media_key": "16_2130829359481294848",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HZI6A0jbEAAzS6D.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HZI6A0jbEAAzS6D.mp4"
+          }
+        ],
+        "width": 1280
+      },
+      {
+        "height": 720,
+        "media_key": "16_2130829376011083776",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HZI6ByIboAADfbc.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HZI6ByIboAADfbc.mp4"
+          }
+        ],
+        "width": 1280
+      },
+      {
+        "height": 720,
+        "media_key": "16_2130829389386661888",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HZI6Cj9awAA4pAF.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HZI6Cj9awAA4pAF.mp4"
+          }
+        ],
+        "width": 1280
+      },
+      {
+        "height": 720,
+        "media_key": "16_2130829405366988800",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HZI6DffbMAA-Sa1.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HZI6DffbMAA-Sa1.mp4"
+          }
+        ],
+        "width": 1280
+      },
+      {
+        "height": 720,
+        "media_key": "16_2130829418448977920",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HZI6EQOagAA9oEn.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HZI6EQOagAA9oEn.mp4"
+          }
+        ],
+        "width": 1280
+      },
+      {
+        "height": 720,
+        "media_key": "16_2130829432537661440",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HZI6FEtawAAvrZl.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HZI6FEtawAAvrZl.mp4"
+          }
+        ],
+        "width": 1280
+      },
+      {
+        "height": 720,
+        "media_key": "16_2130829446651482112",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HZI6F5SakAAvUTg.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HZI6F5SakAAvUTg.mp4"
+          }
+        ],
+        "width": 1280
+      },
+      {
+        "height": 720,
+        "media_key": "16_2130829465391689728",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HZI6G_GbcAART3b.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HZI6G_GbcAART3b.mp4"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2130829267621871616"
+          ],
+          "media_source_tweet_id": [
+            "2130829486811914696"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2131016466304819331",
+        "created_at": "2026-12-10T13:21:32.000Z",
+        "display_text_range": [
+          0,
+          75
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T14:21:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131016466304819331"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 42,
+              "start": 34,
+              "tag": "酒鬼女神的酒詭"
+            },
+            {
+              "end": 51,
+              "start": 43,
+              "tag": "酒鬼女神的酒诡"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2108079768814198784",
+              "start": 3,
+              "username": "Ronnyuuun"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/m5xn7ePtVg",
+              "end": 75,
+              "expanded_url": "https://x.com/Ronnyuuun/status/2130829486811914696/photo/1",
+              "media_key": "16_2130829267621871616",
+              "start": 52,
+              "url": "https://t.co/m5xn7ePtVg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131016466304819331",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "16_2130829267621871616"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3125
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130829486811914696",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Ronnyuuun: 酒鬼女神的酒诡GIF第二弹\n可爱捏😍\n#酒鬼女神的酒詭 #酒鬼女神的酒诡 https://t.co/m5xn7ePtVg"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2130829267621871616",
+            "16_2130829285355352064",
+            "16_2130829300018634752",
+            "16_2130829314606448640",
+            "16_2130829330037329920",
+            "16_2130829344952229888",
+            "16_2130829359481294848",
+            "16_2130829376011083776",
+            "16_2130829389386661888",
+            "16_2130829405366988800",
+            "16_2130829418448977920",
+            "16_2130829432537661440",
+            "16_2130829446651482112",
+            "16_2130829465391689728"
+          ]
+        },
+        "author_id": "2108079768814198784",
+        "conversation_id": "2130829486811914696",
+        "created_at": "2026-12-10T00:58:33.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T01:58:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130829486811914696"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 27,
+              "start": 19,
+              "tag": "酒鬼女神的酒詭"
+            },
+            {
+              "end": 36,
+              "start": 28,
+              "tag": "酒鬼女神的酒诡"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/m5xn7ePtVg",
+              "end": 60,
+              "expanded_url": "https://x.com/Ronnyuuun/status/2130829486811914696/photo/1",
+              "media_key": "16_2130829267621871616",
+              "start": 37,
+              "url": "https://t.co/m5xn7ePtVg"
+            },
+            {
+              "display_url": "pic.x.com/m5xn7ePtVg",
+              "end": 60,
+              "expanded_url": "https://x.com/Ronnyuuun/status/2130829486811914696/photo/2",
+              "media_key": "16_2130829285355352064",
+              "start": 37,
+              "url": "https://t.co/m5xn7ePtVg"
+            },
+            {
+              "display_url": "pic.x.com/m5xn7ePtVg",
+              "end": 60,
+              "expanded_url": "https://x.com/Ronnyuuun/status/2130829486811914696/photo/3",
+              "media_key": "16_2130829300018634752",
+              "start": 37,
+              "url": "https://t.co/m5xn7ePtVg"
+            },
+            {
+              "display_url": "pic.x.com/m5xn7ePtVg",
+              "end": 60,
+              "expanded_url": "https://x.com/Ronnyuuun/status/2130829486811914696/photo/4",
+              "media_key": "16_2130829314606448640",
+              "start": 37,
+              "url": "https://t.co/m5xn7ePtVg"
+            },
+            {
+              "display_url": "pic.x.com/m5xn7ePtVg",
+              "end": 60,
+              "expanded_url": "https://x.com/Ronnyuuun/status/2130829486811914696/photo/5",
+              "media_key": "16_2130829330037329920",
+              "start": 37,
+              "url": "https://t.co/m5xn7ePtVg"
+            },
+            {
+              "display_url": "pic.x.com/m5xn7ePtVg",
+              "end": 60,
+              "expanded_url": "https://x.com/Ronnyuuun/status/2130829486811914696/photo/6",
+              "media_key": "16_2130829344952229888",
+              "start": 37,
+              "url": "https://t.co/m5xn7ePtVg"
+            },
+            {
+              "display_url": "pic.x.com/m5xn7ePtVg",
+              "end": 60,
+              "expanded_url": "https://x.com/Ronnyuuun/status/2130829486811914696/photo/7",
+              "media_key": "16_2130829359481294848",
+              "start": 37,
+              "url": "https://t.co/m5xn7ePtVg"
+            },
+            {
+              "display_url": "pic.x.com/m5xn7ePtVg",
+              "end": 60,
+              "expanded_url": "https://x.com/Ronnyuuun/status/2130829486811914696/photo/8",
+              "media_key": "16_2130829376011083776",
+              "start": 37,
+              "url": "https://t.co/m5xn7ePtVg"
+            },
+            {
+              "display_url": "pic.x.com/m5xn7ePtVg",
+              "end": 60,
+              "expanded_url": "https://x.com/Ronnyuuun/status/2130829486811914696/photo/9",
+              "media_key": "16_2130829389386661888",
+              "start": 37,
+              "url": "https://t.co/m5xn7ePtVg"
+            },
+            {
+              "display_url": "pic.x.com/m5xn7ePtVg",
+              "end": 60,
+              "expanded_url": "https://x.com/Ronnyuuun/status/2130829486811914696/photo/10",
+              "media_key": "16_2130829405366988800",
+              "start": 37,
+              "url": "https://t.co/m5xn7ePtVg"
+            },
+            {
+              "display_url": "pic.x.com/m5xn7ePtVg",
+              "end": 60,
+              "expanded_url": "https://x.com/Ronnyuuun/status/2130829486811914696/photo/11",
+              "media_key": "16_2130829418448977920",
+              "start": 37,
+              "url": "https://t.co/m5xn7ePtVg"
+            },
+            {
+              "display_url": "pic.x.com/m5xn7ePtVg",
+              "end": 60,
+              "expanded_url": "https://x.com/Ronnyuuun/status/2130829486811914696/photo/12",
+              "media_key": "16_2130829432537661440",
+              "start": 37,
+              "url": "https://t.co/m5xn7ePtVg"
+            },
+            {
+              "display_url": "pic.x.com/m5xn7ePtVg",
+              "end": 60,
+              "expanded_url": "https://x.com/Ronnyuuun/status/2130829486811914696/photo/13",
+              "media_key": "16_2130829446651482112",
+              "start": 37,
+              "url": "https://t.co/m5xn7ePtVg"
+            },
+            {
+              "display_url": "pic.x.com/m5xn7ePtVg",
+              "end": 60,
+              "expanded_url": "https://x.com/Ronnyuuun/status/2130829486811914696/photo/14",
+              "media_key": "16_2130829465391689728",
+              "start": 37,
+              "url": "https://t.co/m5xn7ePtVg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130829486811914696",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "16_2130829267621871616"
+          },
+          {
+            "media_key": "16_2130829285355352064"
+          },
+          {
+            "media_key": "16_2130829300018634752"
+          },
+          {
+            "media_key": "16_2130829314606448640"
+          },
+          {
+            "media_key": "16_2130829330037329920"
+          },
+          {
+            "media_key": "16_2130829344952229888"
+          },
+          {
+            "media_key": "16_2130829359481294848"
+          },
+          {
+            "media_key": "16_2130829376011083776"
+          },
+          {
+            "media_key": "16_2130829389386661888"
+          },
+          {
+            "media_key": "16_2130829405366988800"
+          },
+          {
+            "media_key": "16_2130829418448977920"
+          },
+          {
+            "media_key": "16_2130829432537661440"
+          },
+          {
+            "media_key": "16_2130829446651482112"
+          },
+          {
+            "media_key": "16_2130829465391689728"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 12707,
+          "impression_count": 860928,
+          "like_count": 36868,
+          "quote_count": 138,
+          "reply_count": 36,
+          "retweet_count": 3125
+        },
+        "reply_settings": "everyone",
+        "text": "酒鬼女神的酒诡GIF第二弹\n可爱捏😍\n#酒鬼女神的酒詭 #酒鬼女神的酒诡 https://t.co/m5xn7ePtVg"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2131016466304819331",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1796487446",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2628,
+          "following_count": 1134,
+          "like_count": 8377,
+          "listed_count": 2,
+          "media_count": 510,
+          "tweet_count": 4716
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-08T06:25:56.000Z",
+        "description": "Football,Internet,memes\nShare anything fun",
+        "id": "2108079768814198784",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130993011660378425",
+        "name": "yun",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2108079768814198784/1794624016",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108081610516209664/JQ5Aq-6__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6727,
+          "following_count": 4424,
+          "like_count": 19731,
+          "listed_count": 8,
+          "media_count": 1162,
+          "tweet_count": 9821
+        },
+        "url": "",
+        "username": "Ronnyuuun",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

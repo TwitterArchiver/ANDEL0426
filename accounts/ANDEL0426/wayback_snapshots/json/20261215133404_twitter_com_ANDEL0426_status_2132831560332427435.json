@@ -1,0 +1,262 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2132812160430739748",
+    "created_at": "2026-12-15T13:34:04.000Z",
+    "display_text_range": [
+      17,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-15T14:34:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132831560332427435"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1400025435539271681",
+          "start": 0,
+          "username": "o0lOIlI0oOo0O0I"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132831560332427435",
+    "in_reply_to_user_id": "1400025435539271681",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132830083580907929",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@o0lOIlI0oOo0O0I 我吃了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2132812160430739748",
+        "created_at": "2026-12-15T13:34:04.000Z",
+        "display_text_range": [
+          17,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T14:34:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132831560332427435"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1400025435539271681",
+              "start": 0,
+              "username": "o0lOIlI0oOo0O0I"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132831560332427435",
+        "in_reply_to_user_id": "1400025435539271681",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132830083580907929",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@o0lOIlI0oOo0O0I 我吃了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1400025435539271681",
+        "conversation_id": "2132812160430739748",
+        "created_at": "2026-12-15T13:28:12.000Z",
+        "display_text_range": [
+          11,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T14:28:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132830083580907929"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1782410129012670464",
+              "start": 0,
+              "username": "ANDEL0426"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132830083580907929",
+        "in_reply_to_user_id": "1782410129012670464",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132812160430739748",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ANDEL0426 看看屎（不要"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d\n🚪67纯绿",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2132831560332427435",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1796487446",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2661,
+          "following_count": 1162,
+          "like_count": 8616,
+          "listed_count": 2,
+          "media_count": 540,
+          "tweet_count": 4959
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-06-02T09:44:31.000Z",
+        "description": "人材派遣 | ENG/JPN/CHN | ✉️🚫",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ool0io0liiloo0i",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ool0io0liiloo0i",
+                "start": 0,
+                "url": "https://t.co/OHFEVHIFII"
+              }
+            ]
+          }
+        },
+        "id": "1400025435539271681",
+        "is_identity_verified": false,
+        "location": "武蔵国橘樹郡",
+        "most_recent_tweet_id": "2132830719982665876",
+        "name": "ᅠᅠᅠ",
+        "pinned_tweet_id": "2122302058774839752",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1400025435539271681/1794724297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132806048570576898/YMbV4Dw5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 597,
+          "following_count": 589,
+          "like_count": 194574,
+          "listed_count": 6,
+          "media_count": 275,
+          "tweet_count": 58808
+        },
+        "url": "https://t.co/OHFEVHIFII",
+        "username": "o0lOIlI0oOo0O0I",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

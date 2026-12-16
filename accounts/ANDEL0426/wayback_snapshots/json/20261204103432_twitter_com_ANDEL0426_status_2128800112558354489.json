@@ -1,0 +1,308 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2128769775891607961",
+    "created_at": "2026-12-04T10:34:32.000Z",
+    "display_text_range": [
+      16,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T11:34:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128800112558354489"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1652733611022635009",
+          "start": 0,
+          "username": "I_miss_you_999"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128800112558354489",
+    "in_reply_to_user_id": "1652733611022635009",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128769775891607961",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@I_miss_you_999 每一秒都在赌那个烟头掉下去。"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 16102,
+        "height": 1280,
+        "media_key": "13_2128769740760072192",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2128769740760072192/img/9GtQtKLm1k8yf10j.jpg",
+        "public_metrics": {
+          "view_count": 146
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128769740760072192/vid/avc1/320x568/6ts-zrzV8M6QpzE2.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128769740760072192/vid/avc1/480x852/2_yEs4zkp7-00Y02.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128769740760072192/vid/avc1/720x1280/dGLMqq4E_4JADytv.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2128769740760072192/pl/CqEjzWWAEynSmrBt.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2128769775891607961",
+        "created_at": "2026-12-04T10:34:32.000Z",
+        "display_text_range": [
+          16,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T11:34:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128800112558354489"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1652733611022635009",
+              "start": 0,
+              "username": "I_miss_you_999"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128800112558354489",
+        "in_reply_to_user_id": "1652733611022635009",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128769775891607961",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@I_miss_you_999 每一秒都在赌那个烟头掉下去。"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2128769740760072192"
+          ]
+        },
+        "author_id": "1652733611022635009",
+        "conversation_id": "2128769775891607961",
+        "created_at": "2026-12-04T08:33:59.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T09:33:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128769775891607961"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/h7Mb83lGqe",
+              "end": 46,
+              "expanded_url": "https://x.com/I_miss_you_999/status/2128769775891607961/video/1",
+              "media_key": "13_2128769740760072192",
+              "start": 23,
+              "url": "https://t.co/h7Mb83lGqe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128769775891607961",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2128769740760072192"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 403,
+          "like_count": 13,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "到底是一年过了365天\n还是一天过了365遍 https://t.co/h7Mb83lGqe"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2128800112558354489",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2625,
+          "following_count": 1127,
+          "like_count": 8072,
+          "listed_count": 2,
+          "media_count": 476,
+          "tweet_count": 4447
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-04-30T17:56:40.000Z",
+        "description": "待至来年又月圆，海棠花烂漫，再抚七弦阔阔与君谈。\n恋人：@17yearsDaye",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 28,
+                "username": "17yearsDaye"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kingcrimson177…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kingcrimson17700",
+                "start": 0,
+                "url": "https://t.co/p1Qj5Vpr8m"
+              }
+            ]
+          }
+        },
+        "id": "1652733611022635009",
+        "is_identity_verified": false,
+        "location": "越过晨昏线，跨过日界线",
+        "most_recent_tweet_id": "2128793126064234777",
+        "name": "你是多首的怪物",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1652733611022635009/1795773467",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121087519857258497/3A_tpV0p_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 690,
+          "following_count": 631,
+          "like_count": 3816,
+          "listed_count": 3,
+          "media_count": 659,
+          "tweet_count": 3285
+        },
+        "url": "https://t.co/p1Qj5Vpr8m",
+        "username": "I_miss_you_999",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

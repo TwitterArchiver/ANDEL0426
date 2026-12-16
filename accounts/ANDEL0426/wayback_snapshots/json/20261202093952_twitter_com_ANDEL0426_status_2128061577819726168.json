@@ -1,0 +1,428 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127746837419593729"
+      ],
+      "media_source_tweet_id": [
+        "2127746844344377477"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      }
+    ],
+    "conversation_id": "2128061577819726168",
+    "created_at": "2026-12-02T09:39:52.000Z",
+    "display_text_range": [
+      0,
+      64
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T10:39:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128061577819726168"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1934279582724816896",
+          "start": 3,
+          "username": "nagix_3a"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/UJ9yGohDw7",
+          "end": 64,
+          "expanded_url": "https://x.com/nagix_3a/status/2127746844344377477/photo/1",
+          "media_key": "3_2127746837419593729",
+          "start": 41,
+          "url": "https://t.co/UJ9yGohDw7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128061577819726168",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2127746837419593729"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 35
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127746844344377477",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @nagix_3a: Cosplay　東方Project\n\n十六夜咲夜🗡️ https://t.co/UJ9yGohDw7"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2127746837419593729",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYdGebBbEAEQ7Nb.jpg",
+        "width": 1366
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127746837419593729"
+          ],
+          "media_source_tweet_id": [
+            "2127746844344377477"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2128061577819726168",
+        "created_at": "2026-12-02T09:39:52.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T10:39:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128061577819726168"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1934279582724816896",
+              "start": 3,
+              "username": "nagix_3a"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/UJ9yGohDw7",
+              "end": 64,
+              "expanded_url": "https://x.com/nagix_3a/status/2127746844344377477/photo/1",
+              "media_key": "3_2127746837419593729",
+              "start": 41,
+              "url": "https://t.co/UJ9yGohDw7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128061577819726168",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2127746837419593729"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 35
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127746844344377477",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @nagix_3a: Cosplay　東方Project\n\n十六夜咲夜🗡️ https://t.co/UJ9yGohDw7"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127746837419593729"
+          ]
+        },
+        "author_id": "1934279582724816896",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2127746844344377477",
+        "created_at": "2026-12-01T12:49:13.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T13:49:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127746844344377477"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/UJ9yGohDw7",
+              "end": 50,
+              "expanded_url": "https://x.com/nagix_3a/status/2127746844344377477/photo/1",
+              "media_key": "3_2127746837419593729",
+              "start": 27,
+              "url": "https://t.co/UJ9yGohDw7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127746844344377477",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2127746837419593729"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 41,
+          "impression_count": 3134,
+          "like_count": 439,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 35
+        },
+        "reply_settings": "everyone",
+        "text": "Cosplay　東方Project\n\n十六夜咲夜🗡️ https://t.co/UJ9yGohDw7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2128061577819726168",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2353,
+          "following_count": 1120,
+          "like_count": 7852,
+          "listed_count": 2,
+          "media_count": 464,
+          "tweet_count": 4266
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-15T15:59:49.000Z",
+        "description": "なぎさと申します/重加工/超多忙/prsk,東方etc…/好きなものを好きなだけ🐈‍⬛/⚠︎︎DM不調⚠︎︎",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/nagix_3a",
+                "end": 23,
+                "expanded_url": "https://lit.link/nagix_3a",
+                "start": 0,
+                "url": "https://t.co/bRDs0SK7WY"
+              }
+            ]
+          }
+        },
+        "id": "1934279582724816896",
+        "is_identity_verified": false,
+        "location": "返信激激激遅,多忙",
+        "most_recent_tweet_id": "2127791939982704705",
+        "name": "渚@池a!19,20",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934279582724816896/1796056710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127441938018402311/6dsunQAN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2415,
+          "following_count": 164,
+          "like_count": 4380,
+          "listed_count": 43,
+          "media_count": 87,
+          "tweet_count": 1906
+        },
+        "url": "https://t.co/bRDs0SK7WY",
+        "username": "nagix_3a",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

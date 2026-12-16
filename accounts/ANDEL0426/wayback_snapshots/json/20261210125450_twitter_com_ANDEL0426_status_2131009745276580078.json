@@ -1,0 +1,262 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2131007028273562077",
+    "created_at": "2026-12-10T12:54:50.000Z",
+    "display_text_range": [
+      17,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T13:54:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131009745276580078"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1400025435539271681",
+          "start": 0,
+          "username": "o0lOIlI0oOo0O0I"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131009745276580078",
+    "in_reply_to_user_id": "1400025435539271681",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131009157281325109",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@o0lOIlI0oOo0O0I 你说的对啊"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2131007028273562077",
+        "created_at": "2026-12-10T12:54:50.000Z",
+        "display_text_range": [
+          17,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T13:54:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131009745276580078"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1400025435539271681",
+              "start": 0,
+              "username": "o0lOIlI0oOo0O0I"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131009745276580078",
+        "in_reply_to_user_id": "1400025435539271681",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131009157281325109",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@o0lOIlI0oOo0O0I 你说的对啊"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1400025435539271681",
+        "conversation_id": "2131007028273562077",
+        "created_at": "2026-12-10T12:52:29.000Z",
+        "display_text_range": [
+          11,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T13:52:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131009157281325109"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1782410129012670464",
+              "start": 0,
+              "username": "ANDEL0426"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131009157281325109",
+        "in_reply_to_user_id": "1782410129012670464",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131007028273562077",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ANDEL0426 。。。你就收到了大家的ngl"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2131009745276580078",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1796487446",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2628,
+          "following_count": 1134,
+          "like_count": 8369,
+          "listed_count": 2,
+          "media_count": 510,
+          "tweet_count": 4706
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-06-02T09:44:31.000Z",
+        "description": "shang 🫵 \n社畜 | 令和渡来人 | ENG/JPN/CHN | ✉️🚫",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ool0io0liiloo0i",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ool0io0liiloo0i",
+                "start": 0,
+                "url": "https://t.co/OHFEVHI7Ta"
+              }
+            ]
+          }
+        },
+        "id": "1400025435539271681",
+        "is_identity_verified": false,
+        "location": "武蔵国橘樹郡",
+        "most_recent_tweet_id": "2131009340136144963",
+        "name": "ᅠᅠᅠ",
+        "pinned_tweet_id": "2122302058774839752",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1400025435539271681/1794724297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2081716526944817153/S_XeAph6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 580,
+          "following_count": 575,
+          "like_count": 193459,
+          "listed_count": 6,
+          "media_count": 272,
+          "tweet_count": 58634
+        },
+        "url": "https://t.co/OHFEVHI7Ta",
+        "username": "o0lOIlI0oOo0O0I",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

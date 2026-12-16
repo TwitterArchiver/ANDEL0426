@@ -1,0 +1,368 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2131179420711067648"
+      ],
+      "media_source_tweet_id": [
+        "2131179527711891679"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2131341623544160519",
+    "created_at": "2026-12-11T10:53:36.000Z",
+    "display_text_range": [
+      0,
+      53
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T11:53:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131341623544160519"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 29,
+          "start": 24,
+          "tag": "pico"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1597054947261964289",
+          "start": 3,
+          "username": "ruixun616"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/MWUTD9MnzN",
+          "end": 53,
+          "expanded_url": "https://x.com/ruixun616/status/2131179527711891679/photo/1",
+          "media_key": "3_2131179420711067648",
+          "start": 30,
+          "url": "https://t.co/MWUTD9MnzN"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131341623544160519",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2131179420711067648"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 33
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131179527711891679",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ruixun616: 这轮盘赌不对吧？ #pico https://t.co/MWUTD9MnzN"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1278,
+        "media_key": "3_2131179420711067648",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZN4ZEQbIAAuCOO.jpg",
+        "width": 2451
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131179420711067648"
+          ],
+          "media_source_tweet_id": [
+            "2131179527711891679"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2131341623544160519",
+        "created_at": "2026-12-11T10:53:36.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T11:53:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131341623544160519"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 29,
+              "start": 24,
+              "tag": "pico"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1597054947261964289",
+              "start": 3,
+              "username": "ruixun616"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/MWUTD9MnzN",
+              "end": 53,
+              "expanded_url": "https://x.com/ruixun616/status/2131179527711891679/photo/1",
+              "media_key": "3_2131179420711067648",
+              "start": 30,
+              "url": "https://t.co/MWUTD9MnzN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131341623544160519",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2131179420711067648"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 33
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131179527711891679",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ruixun616: 这轮盘赌不对吧？ #pico https://t.co/MWUTD9MnzN"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131179420711067648"
+          ]
+        },
+        "author_id": "1597054947261964289",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2131179527711891679",
+        "created_at": "2026-12-11T00:09:29.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T01:09:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131179527711891679"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 14,
+              "start": 9,
+              "tag": "pico"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/MWUTD9MnzN",
+              "end": 38,
+              "expanded_url": "https://x.com/ruixun616/status/2131179527711891679/photo/1",
+              "media_key": "3_2131179420711067648",
+              "start": 15,
+              "url": "https://t.co/MWUTD9MnzN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131179527711891679",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2131179420711067648"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 15,
+          "impression_count": 903,
+          "like_count": 103,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 33
+        },
+        "reply_settings": "everyone",
+        "text": "这轮盘赌不对吧？ #pico https://t.co/MWUTD9MnzN"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2131341623544160519",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1796487446",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2623,
+          "following_count": 1135,
+          "like_count": 8464,
+          "listed_count": 2,
+          "media_count": 514,
+          "tweet_count": 4785
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-11-28T02:29:29.000Z",
+        "description": "除中文外都是翻译器（对不起我比较文盲）\n反正主要围绕我推相关画\n🚫AI",
+        "id": "1597054947261964289",
+        "is_identity_verified": false,
+        "location": "大概就是死了吧",
+        "most_recent_tweet_id": "2131318171856691297",
+        "name": "芮洵",
+        "pinned_tweet_id": "1902001903468429317",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1597054947261964289/1791185105",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128645499846815744/VGM5t7MS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 882,
+          "following_count": 200,
+          "like_count": 8882,
+          "listed_count": 3,
+          "media_count": 432,
+          "tweet_count": 3406
+        },
+        "url": "",
+        "username": "ruixun616",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

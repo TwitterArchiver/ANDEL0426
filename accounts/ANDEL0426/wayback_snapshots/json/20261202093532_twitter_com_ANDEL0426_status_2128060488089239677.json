@@ -1,0 +1,304 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127742838234628096"
+      ],
+      "media_source_tweet_id": [
+        "2127742842651185353"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2128060488089239677",
+    "created_at": "2026-12-02T09:35:32.000Z",
+    "display_text_range": [
+      0,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T10:35:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128060488089239677"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "4768264430",
+          "start": 3,
+          "username": "zendathi"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/2ajh2xgmmN",
+          "end": 40,
+          "expanded_url": "https://x.com/zendathi/status/2127742842651185353/photo/1",
+          "media_key": "3_2127742838234628096",
+          "start": 17,
+          "url": "https://t.co/2ajh2xgmmN"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128060488089239677",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2127742838234628096"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 236
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127742842651185353",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @zendathi: 咲夜 https://t.co/2ajh2xgmmN"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2127742838234628096",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYdC1o5bQAAYqIm.jpg",
+        "width": 1324
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127742838234628096"
+          ],
+          "media_source_tweet_id": [
+            "2127742842651185353"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2128060488089239677",
+        "created_at": "2026-12-02T09:35:32.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T10:35:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128060488089239677"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "4768264430",
+              "start": 3,
+              "username": "zendathi"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/2ajh2xgmmN",
+              "end": 40,
+              "expanded_url": "https://x.com/zendathi/status/2127742842651185353/photo/1",
+              "media_key": "3_2127742838234628096",
+              "start": 17,
+              "url": "https://t.co/2ajh2xgmmN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128060488089239677",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2127742838234628096"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 236
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127742842651185353",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @zendathi: 咲夜 https://t.co/2ajh2xgmmN"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127742838234628096"
+          ]
+        },
+        "author_id": "4768264430",
+        "conversation_id": "2127742842651185353",
+        "created_at": "2026-12-01T12:33:19.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T13:33:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127742842651185353"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/2ajh2xgmmN",
+              "end": 26,
+              "expanded_url": "https://x.com/zendathi/status/2127742842651185353/photo/1",
+              "media_key": "3_2127742838234628096",
+              "start": 3,
+              "url": "https://t.co/2ajh2xgmmN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127742842651185353",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2127742838234628096"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 169,
+          "impression_count": 10739,
+          "like_count": 1786,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 236
+        },
+        "reply_settings": "everyone",
+        "text": "咲夜 https://t.co/2ajh2xgmmN"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2128060488089239677",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2353,
+          "following_count": 1119,
+          "like_count": 7847,
+          "listed_count": 2,
+          "media_count": 464,
+          "tweet_count": 4262
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-01-16T12:04:07.000Z",
+        "description": "アイコン変えたい",
+        "id": "4768264430",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127761896464072825",
+        "name": "全立",
+        "pinned_tweet_id": "2096455878077792603",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/4768264430/1594560436",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/875607443929038852/v03UviGb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 19255,
+          "following_count": 225,
+          "like_count": 80007,
+          "listed_count": 185,
+          "media_count": 1930,
+          "tweet_count": 80433
+        },
+        "url": "",
+        "username": "zendathi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

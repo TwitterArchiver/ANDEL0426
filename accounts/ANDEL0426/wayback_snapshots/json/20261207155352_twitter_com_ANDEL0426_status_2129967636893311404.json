@@ -1,0 +1,511 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2129880255276154880"
+      ],
+      "media_source_tweet_id": [
+        "2129880270820331887"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1418273003423469570",
+          "name": "Pixiv Booth"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1418273003423469570",
+          "name": "Pixiv Booth"
+        }
+      }
+    ],
+    "conversation_id": "2129967636893311404",
+    "created_at": "2026-12-07T15:53:52.000Z",
+    "display_text_range": [
+      0,
+      121
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T16:53:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129967636893311404"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1785565333195288576",
+          "start": 3,
+          "username": "Ramu_rice16"
+        }
+      ],
+      "urls": [
+        {
+          "description": "お越しいただきありがとうございます♡ コスプレイヤーの らむねごはん と申します！ 主にチェキ、ブロマイドなどのグッズ、ハンドメイド系などを出品致します。 売上金は衣装の材料費として使わせていただきます🙏🏻💗皆様ありがとうございます😭✨️ 発送は1〜10日程にしております。 只今注文殺到のため大幅に遅れております。申し訳ございません🥲 よろしくお願いいたします。 東方Project 霧雨魔理沙＆十六夜咲夜 ホログラムステッカー(¥ 300), 東方Project 霧雨魔理沙＆十六夜咲夜 コスプレ缶バッジ(¥ 200), 東方Project 霧雨魔理沙 コスプレチェキカード(¥ 100),",
+          "display_url": "ramurice16.booth.pm",
+          "end": 97,
+          "expanded_url": "https://ramurice16.booth.pm",
+          "images": [
+            {
+              "height": 630,
+              "url": "https://pbs.twimg.com/news_img/2128009796326768640/kPaqrAMf?format=jpg&name=orig",
+              "width": 1200
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2128009796326768640/kPaqrAMf?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 74,
+          "status": 200,
+          "title": "らむねごはん - BOOTH",
+          "unwound_url": "https://ramurice16.booth.pm",
+          "url": "https://t.co/i5yYoTVqam"
+        },
+        {
+          "display_url": "pic.x.com/ZTiqj7RAgJ",
+          "end": 121,
+          "expanded_url": "https://x.com/Ramu_rice16/status/2129880270820331887/video/1",
+          "media_key": "13_2129880255276154880",
+          "start": 98,
+          "url": "https://t.co/ZTiqj7RAgJ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129967636893311404",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2129880255276154880"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 89
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129880270820331887",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Ramu_rice16: BOOTHにて十六夜咲夜のクリスタルナイフ販売開始致しました🙌🏻❕\n\n日に当たるとキラキラでとても綺麗です🗡️\n\nhttps://t.co/i5yYoTVqam https://t.co/ZTiqj7RAgJ"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 2020,
+        "height": 1280,
+        "media_key": "13_2129880255276154880",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2129880255276154880/img/Uw3-bCwAAgvh6dxI.jpg",
+        "public_metrics": {
+          "view_count": 3144
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129880255276154880/vid/avc1/320x568/78vyOEpBOo8DmrPg.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129880255276154880/vid/avc1/480x852/MhPRRpqlmNjTa6u2.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129880255276154880/vid/avc1/720x1280/wne_FS8UPwifNyqQ.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2129880255276154880/pl/0V0fKl-cc0jlKonV.m3u8"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2129880255385231360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY7azsRa4AAPVgq.jpg",
+        "width": 1365
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2129880255276154880"
+          ],
+          "media_source_tweet_id": [
+            "2129880270820331887"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1418273003423469570",
+              "name": "Pixiv Booth"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1418273003423469570",
+              "name": "Pixiv Booth"
+            }
+          }
+        ],
+        "conversation_id": "2129967636893311404",
+        "created_at": "2026-12-07T15:53:52.000Z",
+        "display_text_range": [
+          0,
+          121
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T16:53:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129967636893311404"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1785565333195288576",
+              "start": 3,
+              "username": "Ramu_rice16"
+            }
+          ],
+          "urls": [
+            {
+              "description": "お越しいただきありがとうございます♡ コスプレイヤーの らむねごはん と申します！ 主にチェキ、ブロマイドなどのグッズ、ハンドメイド系などを出品致します。 売上金は衣装の材料費として使わせていただきます🙏🏻💗皆様ありがとうございます😭✨️ 発送は1〜10日程にしております。 只今注文殺到のため大幅に遅れております。申し訳ございません🥲 よろしくお願いいたします。 東方Project 霧雨魔理沙＆十六夜咲夜 ホログラムステッカー(¥ 300), 東方Project 霧雨魔理沙＆十六夜咲夜 コスプレ缶バッジ(¥ 200), 東方Project 霧雨魔理沙 コスプレチェキカード(¥ 100),",
+              "display_url": "ramurice16.booth.pm",
+              "end": 97,
+              "expanded_url": "https://ramurice16.booth.pm",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2128009796326768640/kPaqrAMf?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2128009796326768640/kPaqrAMf?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 74,
+              "status": 200,
+              "title": "らむねごはん - BOOTH",
+              "unwound_url": "https://ramurice16.booth.pm",
+              "url": "https://t.co/i5yYoTVqam"
+            },
+            {
+              "display_url": "pic.x.com/ZTiqj7RAgJ",
+              "end": 121,
+              "expanded_url": "https://x.com/Ramu_rice16/status/2129880270820331887/video/1",
+              "media_key": "13_2129880255276154880",
+              "start": 98,
+              "url": "https://t.co/ZTiqj7RAgJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129967636893311404",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2129880255276154880"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 89
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129880270820331887",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Ramu_rice16: BOOTHにて十六夜咲夜のクリスタルナイフ販売開始致しました🙌🏻❕\n\n日に当たるとキラキラでとても綺麗です🗡️\n\nhttps://t.co/i5yYoTVqam https://t.co/ZTiqj7RAgJ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2129880255276154880",
+            "3_2129880255385231360"
+          ]
+        },
+        "author_id": "1785565333195288576",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1418273003423469570",
+              "name": "Pixiv Booth"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1418273003423469570",
+              "name": "Pixiv Booth"
+            }
+          }
+        ],
+        "conversation_id": "2129880270820331887",
+        "created_at": "2026-12-07T10:06:42.000Z",
+        "display_text_range": [
+          0,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T11:06:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129880270820331887"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "お越しいただきありがとうございます♡ コスプレイヤーの らむねごはん と申します！ 主にチェキ、ブロマイドなどのグッズ、ハンドメイド系などを出品致します。 売上金は衣装の材料費として使わせていただきます🙏🏻💗皆様ありがとうございます😭✨️ 発送は1〜10日程にしております。 只今注文殺到のため大幅に遅れております。申し訳ございません🥲 よろしくお願いいたします。 東方Project 霧雨魔理沙＆十六夜咲夜 ホログラムステッカー(¥ 300), 東方Project 霧雨魔理沙＆十六夜咲夜 コスプレ缶バッジ(¥ 200), 東方Project 霧雨魔理沙 コスプレチェキカード(¥ 100),",
+              "display_url": "ramurice16.booth.pm",
+              "end": 80,
+              "expanded_url": "https://ramurice16.booth.pm",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2128009796326768640/kPaqrAMf?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2128009796326768640/kPaqrAMf?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 57,
+              "status": 200,
+              "title": "らむねごはん - BOOTH",
+              "unwound_url": "https://ramurice16.booth.pm",
+              "url": "https://t.co/i5yYoTVqam"
+            },
+            {
+              "display_url": "pic.x.com/ZTiqj7RAgJ",
+              "end": 104,
+              "expanded_url": "https://x.com/Ramu_rice16/status/2129880270820331887/video/1",
+              "media_key": "13_2129880255276154880",
+              "start": 81,
+              "url": "https://t.co/ZTiqj7RAgJ"
+            },
+            {
+              "display_url": "pic.x.com/ZTiqj7RAgJ",
+              "end": 104,
+              "expanded_url": "https://x.com/Ramu_rice16/status/2129880270820331887/photo/2",
+              "media_key": "3_2129880255385231360",
+              "start": 81,
+              "url": "https://t.co/ZTiqj7RAgJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129880270820331887",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2129880255276154880"
+          },
+          {
+            "media_key": "3_2129880255385231360"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 123,
+          "impression_count": 14330,
+          "like_count": 993,
+          "quote_count": 2,
+          "reply_count": 5,
+          "retweet_count": 89
+        },
+        "reply_settings": "everyone",
+        "text": "BOOTHにて十六夜咲夜のクリスタルナイフ販売開始致しました🙌🏻❕\n\n日に当たるとキラキラでとても綺麗です🗡️\n\nhttps://t.co/i5yYoTVqam https://t.co/ZTiqj7RAgJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2129967636893311404",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1796487446",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2639,
+          "following_count": 1131,
+          "like_count": 8274,
+          "listed_count": 2,
+          "media_count": 502,
+          "tweet_count": 4620
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-01T07:02:17.000Z",
+        "description": "Gothic＆Lolita♡\n19 /服飾学生🪡Cosplayer\n✎ @Ramugohan",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 46,
+                "start": 36,
+                "username": "Ramugohan"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/Ramurice16",
+                "end": 23,
+                "expanded_url": "https://lit.link/Ramurice16",
+                "start": 0,
+                "url": "https://t.co/vVJZHc03Yk"
+              }
+            ]
+          }
+        },
+        "id": "1785565333195288576",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129944942823010425",
+        "name": "らむねごはん",
+        "pinned_tweet_id": "2121517947084804098",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1785565333195288576/1796023449",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1984617781623734279/UXH2iLq0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 18006,
+          "following_count": 516,
+          "like_count": 17774,
+          "listed_count": 74,
+          "media_count": 508,
+          "tweet_count": 7831
+        },
+        "url": "https://t.co/vVJZHc03Yk",
+        "username": "Ramu_rice16",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

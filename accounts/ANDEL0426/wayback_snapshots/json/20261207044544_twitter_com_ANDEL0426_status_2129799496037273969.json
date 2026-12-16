@@ -1,0 +1,323 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2129566328835178496"
+      ],
+      "media_source_tweet_id": [
+        "2129566334799491097"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2129799496037273969",
+    "created_at": "2026-12-07T04:45:44.000Z",
+    "display_text_range": [
+      0,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T05:45:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129799496037273969"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1825587031407472641",
+          "start": 3,
+          "username": "Ex9dP4n1"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/XbgvXMW6X5",
+          "end": 46,
+          "expanded_url": "https://x.com/Ex9dP4n1/status/2129566334799491097/photo/1",
+          "media_key": "3_2129566328835178496",
+          "start": 23,
+          "url": "https://t.co/XbgvXMW6X5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129799496037273969",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2129566328835178496"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 78
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129566334799491097",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Ex9dP4n1: わんわん咲夜さん https://t.co/XbgvXMW6X5"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2079,
+        "media_key": "3_2129566328835178496",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY29SwvagAA5uik.jpg",
+        "width": 1453
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129566328835178496"
+          ],
+          "media_source_tweet_id": [
+            "2129566334799491097"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2129799496037273969",
+        "created_at": "2026-12-07T04:45:44.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T05:45:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129799496037273969"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1825587031407472641",
+              "start": 3,
+              "username": "Ex9dP4n1"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/XbgvXMW6X5",
+              "end": 46,
+              "expanded_url": "https://x.com/Ex9dP4n1/status/2129566334799491097/photo/1",
+              "media_key": "3_2129566328835178496",
+              "start": 23,
+              "url": "https://t.co/XbgvXMW6X5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129799496037273969",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2129566328835178496"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 78
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129566334799491097",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Ex9dP4n1: わんわん咲夜さん https://t.co/XbgvXMW6X5"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129566328835178496"
+          ]
+        },
+        "author_id": "1825587031407472641",
+        "conversation_id": "2129566334799491097",
+        "created_at": "2026-12-06T13:19:14.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T14:19:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129566334799491097"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/XbgvXMW6X5",
+              "end": 32,
+              "expanded_url": "https://x.com/Ex9dP4n1/status/2129566334799491097/photo/1",
+              "media_key": "3_2129566328835178496",
+              "start": 9,
+              "url": "https://t.co/XbgvXMW6X5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129566334799491097",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2129566328835178496"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 98,
+          "impression_count": 4545,
+          "like_count": 656,
+          "quote_count": 1,
+          "reply_count": 4,
+          "retweet_count": 78
+        },
+        "reply_settings": "everyone",
+        "text": "わんわん咲夜さん https://t.co/XbgvXMW6X5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2129799508234215880",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1796487446",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2644,
+          "following_count": 1132,
+          "like_count": 8247,
+          "listed_count": 2,
+          "media_count": 501,
+          "tweet_count": 4601
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-19T17:34:22.000Z",
+        "description": "手描きイラストの販売をしています。\n#ヤフーオークション \nhttps://t.co/BBBoutPG0U",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 28,
+                "start": 18,
+                "tag": "ヤフーオークション"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "auctions.yahoo.co.jp/seller/6BuSXVn…",
+                "end": 53,
+                "expanded_url": "https://auctions.yahoo.co.jp/seller/6BuSXVnUrGrZ2gBrDNEqDPu4QgpM7?user_type=c",
+                "start": 30,
+                "url": "https://t.co/BBBoutPG0U"
+              }
+            ]
+          }
+        },
+        "id": "1825587031407472641",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129618076937412748",
+        "name": "あぽぽ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1825587031407472641/1796533544",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2094863888185765888/RB9XtQEU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1016,
+          "following_count": 41,
+          "like_count": 3738,
+          "listed_count": 5,
+          "media_count": 56,
+          "tweet_count": 112
+        },
+        "url": "",
+        "username": "Ex9dP4n1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

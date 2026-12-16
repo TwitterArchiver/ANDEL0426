@@ -1,0 +1,417 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2127308479060930560"
+      ],
+      "media_source_tweet_id": [
+        "2127310862402867479"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2127803368072753290",
+    "created_at": "2026-12-01T16:33:50.000Z",
+    "display_text_range": [
+      0,
+      106
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T17:33:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127803368072753290"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1574358430877261824",
+          "start": 3,
+          "username": "momoai_daily"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/i7Q3OFHSdo",
+          "end": 106,
+          "expanded_url": "https://x.com/momoai_daily/status/2127310862402867479/video/1",
+          "media_key": "13_2127308479060930560",
+          "start": 83,
+          "url": "https://t.co/i7Q3OFHSdo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127803368072753290",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2127308479060930560"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 524
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127310862402867479",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @momoai_daily: 把「哦鲸鲸」的叫声做了本土化翻译——\n\n（虽然她想表达的真的不是那个意思啦🥹）\n\n由于字幕加太多会很混乱，所以还是三种语言的版本 https://t.co/i7Q3OFHSdo"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 60231,
+        "height": 2160,
+        "media_key": "13_2127308479060930560",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2127308479060930560/img/bczlatHgPwaM7JfY.jpg",
+        "public_metrics": {
+          "view_count": 143562
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127308479060930560/vid/avc1/480x270/OjbWgumTpFdqqibh.mp4"
+          },
+          {
+            "bit_rate": 25128000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127308479060930560/vid/avc1/3840x2160/OjJsQgOgc5XB_RSP.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127308479060930560/vid/avc1/640x360/Z-4pN7u4b3hcTd_Q.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2127308479060930560/pl/40JXYQWKLmQZI_-Y.m3u8"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127308479060930560/vid/avc1/1280x720/RNHj5PDLdi2o0LPP.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127308479060930560/vid/avc1/1920x1080/oc93T_AOIuxJCpci.mp4"
+          }
+        ],
+        "width": 3840
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2127308479060930560"
+          ],
+          "media_source_tweet_id": [
+            "2127310862402867479"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2127803368072753290",
+        "created_at": "2026-12-01T16:33:50.000Z",
+        "display_text_range": [
+          0,
+          106
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T17:33:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127803368072753290"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1574358430877261824",
+              "start": 3,
+              "username": "momoai_daily"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/i7Q3OFHSdo",
+              "end": 106,
+              "expanded_url": "https://x.com/momoai_daily/status/2127310862402867479/video/1",
+              "media_key": "13_2127308479060930560",
+              "start": 83,
+              "url": "https://t.co/i7Q3OFHSdo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127803368072753290",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2127308479060930560"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 524
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127310862402867479",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @momoai_daily: 把「哦鲸鲸」的叫声做了本土化翻译——\n\n（虽然她想表达的真的不是那个意思啦🥹）\n\n由于字幕加太多会很混乱，所以还是三种语言的版本 https://t.co/i7Q3OFHSdo"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2127308479060930560"
+          ]
+        },
+        "author_id": "1574358430877261824",
+        "conversation_id": "2127310862402867479",
+        "created_at": "2026-11-30T07:56:47.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T08:56:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127310862402867479"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/i7Q3OFHSdo",
+              "end": 88,
+              "expanded_url": "https://x.com/momoai_daily/status/2127310862402867479/video/1",
+              "media_key": "13_2127308479060930560",
+              "start": 65,
+              "url": "https://t.co/i7Q3OFHSdo"
+            },
+            {
+              "display_url": "x.com/momoai_daily/s…",
+              "end": 112,
+              "expanded_url": "https://twitter.com/momoai_daily/status/2126976999420027164",
+              "start": 89,
+              "url": "https://t.co/PanJvC8WKN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127310862402867479",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2127308479060930560"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1497,
+          "impression_count": 343735,
+          "like_count": 5130,
+          "quote_count": 34,
+          "reply_count": 37,
+          "retweet_count": 524
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126976999420027164",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "把「哦鲸鲸」的叫声做了本土化翻译——\n\n（虽然她想表达的真的不是那个意思啦🥹）\n\n由于字幕加太多会很混乱，所以还是三种语言的版本 https://t.co/i7Q3OFHSdo https://t.co/PanJvC8WKN"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2127803368072753290",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2350,
+          "following_count": 1106,
+          "like_count": 7835,
+          "listed_count": 2,
+          "media_count": 463,
+          "tweet_count": 4249
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-09-26T11:21:29.000Z",
+        "description": "🕹️ 04 央企裸辞｜一个爱玩 AI 的英语博主\n🌍 雅思7.5 · 日语 N2｜持续分享 AI +语言学习干货\n💻 偶尔抽象｜所有内容纯小白友好、文科生友好\n✉️ 商务合作：momoaidaily0218@gmail.com",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/MomoIntelligen…",
+                "end": 23,
+                "expanded_url": "https://t.me/MomoIntelligence",
+                "start": 0,
+                "url": "https://t.co/SVO7Oydydt"
+              }
+            ]
+          }
+        },
+        "id": "1574358430877261824",
+        "is_identity_verified": false,
+        "location": "tg 交流群👉",
+        "most_recent_tweet_id": "2127782782265065779",
+        "name": "momoai",
+        "pinned_tweet_id": "2104136225120772358",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1574358430877261824/1788172359",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2081237462513246208/6jG6GpFf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 16125,
+          "following_count": 1707,
+          "like_count": 9388,
+          "listed_count": 76,
+          "media_count": 481,
+          "tweet_count": 6903
+        },
+        "url": "https://t.co/SVO7Oydydt",
+        "username": "momoai_daily",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

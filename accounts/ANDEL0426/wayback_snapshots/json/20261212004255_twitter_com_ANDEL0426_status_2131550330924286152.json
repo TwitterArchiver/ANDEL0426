@@ -1,0 +1,353 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2131197063069401088"
+      ],
+      "media_source_tweet_id": [
+        "2131204852282007599"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2131550330924286152",
+    "created_at": "2026-12-12T00:42:55.000Z",
+    "display_text_range": [
+      0,
+      80
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T01:42:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131550330924286152"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 37,
+          "start": 33,
+          "tag": "fnf"
+        },
+        {
+          "end": 56,
+          "start": 38,
+          "tag": "fridaynightfunkin"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1764174396103798784",
+          "start": 3,
+          "username": "kendicartoon"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/M3eQBCGVbT",
+          "end": 80,
+          "expanded_url": "https://x.com/kendicartoon/status/2131204852282007599/photo/1",
+          "media_key": "3_2131197063069401088",
+          "start": 57,
+          "url": "https://t.co/M3eQBCGVbT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131550330924286152",
+    "lang": "no",
+    "media_metadata": [
+      {
+        "media_key": "3_2131197063069401088"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 148
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131204852282007599",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kendicartoon: helllooo nene \n#fnf #fridaynightfunkin https://t.co/M3eQBCGVbT"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1104,
+        "media_key": "3_2131197063069401088",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZOIb_KbgAAXD45.jpg",
+        "width": 1502
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131197063069401088"
+          ],
+          "media_source_tweet_id": [
+            "2131204852282007599"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2131550330924286152",
+        "created_at": "2026-12-12T00:42:55.000Z",
+        "display_text_range": [
+          0,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T01:42:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131550330924286152"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 37,
+              "start": 33,
+              "tag": "fnf"
+            },
+            {
+              "end": 56,
+              "start": 38,
+              "tag": "fridaynightfunkin"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1764174396103798784",
+              "start": 3,
+              "username": "kendicartoon"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/M3eQBCGVbT",
+              "end": 80,
+              "expanded_url": "https://x.com/kendicartoon/status/2131204852282007599/photo/1",
+              "media_key": "3_2131197063069401088",
+              "start": 57,
+              "url": "https://t.co/M3eQBCGVbT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131550330924286152",
+        "lang": "no",
+        "media_metadata": [
+          {
+            "media_key": "3_2131197063069401088"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 148
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131204852282007599",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kendicartoon: helllooo nene \n#fnf #fridaynightfunkin https://t.co/M3eQBCGVbT"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131197063069401088"
+          ]
+        },
+        "author_id": "1764174396103798784",
+        "conversation_id": "2131204852282007599",
+        "created_at": "2026-12-11T01:50:07.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T02:50:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131204852282007599"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 19,
+              "start": 15,
+              "tag": "fnf"
+            },
+            {
+              "end": 38,
+              "start": 20,
+              "tag": "fridaynightfunkin"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/M3eQBCGVbT",
+              "end": 62,
+              "expanded_url": "https://x.com/kendicartoon/status/2131204852282007599/photo/1",
+              "media_key": "3_2131197063069401088",
+              "start": 39,
+              "url": "https://t.co/M3eQBCGVbT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131204852282007599",
+        "lang": "no",
+        "media_metadata": [
+          {
+            "media_key": "3_2131197063069401088"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 110,
+          "impression_count": 3885,
+          "like_count": 722,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 148
+        },
+        "reply_settings": "everyone",
+        "text": "helllooo nene \n#fnf #fridaynightfunkin https://t.co/M3eQBCGVbT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2131550341196025872",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1796487446",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2618,
+          "following_count": 1134,
+          "like_count": 8507,
+          "listed_count": 2,
+          "media_count": 522,
+          "tweet_count": 4827
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-03-03T06:22:22.000Z",
+        "description": "ʚ𖦹ɞ a cartoon candy | ✎ i draw silly fanart  | ✉︎ feel free to DM me for commissions!",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "candycartoon.newgrounds.com",
+                "end": 23,
+                "expanded_url": "https://candycartoon.newgrounds.com/",
+                "start": 0,
+                "url": "https://t.co/WYlpxhLVQo"
+              }
+            ]
+          }
+        },
+        "id": "1764174396103798784",
+        "is_identity_verified": false,
+        "location": "20↑",
+        "most_recent_tweet_id": "2131204852282007599",
+        "name": "candycartoon 🆖",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1764174396103798784/1779460307",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057816943244230656/T-WwQTNQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 713,
+          "following_count": 157,
+          "like_count": 5317,
+          "listed_count": 0,
+          "media_count": 171,
+          "tweet_count": 783
+        },
+        "url": "https://t.co/WYlpxhLVQo",
+        "username": "kendicartoon",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,338 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2129143791273779200"
+      ],
+      "media_source_tweet_id": [
+        "2129143798399684950"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2129433124526506158",
+    "created_at": "2026-12-06T04:29:54.000Z",
+    "display_text_range": [
+      0,
+      62
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T05:29:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129433124526506158"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 28,
+          "start": 15,
+          "tag": "sharpshooter"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2082760347740721152",
+          "start": 3,
+          "username": "nuujiii57"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/TdSClPqnqu",
+          "end": 62,
+          "expanded_url": "https://x.com/nuujiii57/status/2129143798399684950/photo/1",
+          "media_key": "3_2129143791273779200",
+          "start": 39,
+          "url": "https://t.co/TdSClPqnqu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129433124526506158",
+    "lang": "ko",
+    "media_metadata": [
+      {
+        "media_key": "3_2129143791273779200"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 14
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129143798399684950",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @nuujiii57: #sharpshooter \n피큐님 cm!! https://t.co/TdSClPqnqu"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3672,
+        "media_key": "3_2129143791273779200",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYw8_1qaIAAM0tG.jpg",
+        "width": 3000
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129143791273779200"
+          ],
+          "media_source_tweet_id": [
+            "2129143798399684950"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2129433124526506158",
+        "created_at": "2026-12-06T04:29:54.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T05:29:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129433124526506158"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 28,
+              "start": 15,
+              "tag": "sharpshooter"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2082760347740721152",
+              "start": 3,
+              "username": "nuujiii57"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/TdSClPqnqu",
+              "end": 62,
+              "expanded_url": "https://x.com/nuujiii57/status/2129143798399684950/photo/1",
+              "media_key": "3_2129143791273779200",
+              "start": 39,
+              "url": "https://t.co/TdSClPqnqu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129433124526506158",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "3_2129143791273779200"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 14
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129143798399684950",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @nuujiii57: #sharpshooter \n피큐님 cm!! https://t.co/TdSClPqnqu"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129143791273779200"
+          ]
+        },
+        "author_id": "2082760347740721152",
+        "conversation_id": "2129143798399684950",
+        "created_at": "2026-12-05T09:20:13.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T10:20:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129143798399684950"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 13,
+              "start": 0,
+              "tag": "sharpshooter"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/TdSClPqnqu",
+              "end": 47,
+              "expanded_url": "https://x.com/nuujiii57/status/2129143798399684950/photo/1",
+              "media_key": "3_2129143791273779200",
+              "start": 24,
+              "url": "https://t.co/TdSClPqnqu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129143798399684950",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "3_2129143791273779200"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 393,
+          "like_count": 58,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 14
+        },
+        "reply_settings": "everyone",
+        "text": "#sharpshooter \n피큐님 cm!! https://t.co/TdSClPqnqu"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2129433124526506158",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1796487446",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2643,
+          "following_count": 1130,
+          "like_count": 8180,
+          "listed_count": 2,
+          "media_count": 491,
+          "tweet_count": 4559
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-30T09:29:56.000Z",
+        "description": "구독",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/ko/qufaud",
+                "end": 23,
+                "expanded_url": "https://lit.link/ko/qufaud",
+                "start": 0,
+                "url": "https://t.co/RJKzU4ShsF"
+              }
+            ]
+          }
+        },
+        "id": "2082760347740721152",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129432675576623522",
+        "name": "🍭",
+        "pinned_tweet_id": "2082887437614030983",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127263666303365121/s4M5sNvq_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 131,
+          "following_count": 629,
+          "like_count": 1003,
+          "listed_count": 2,
+          "media_count": 109,
+          "tweet_count": 1238
+        },
+        "url": "https://t.co/RJKzU4ShsF",
+        "username": "nuujiii57",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

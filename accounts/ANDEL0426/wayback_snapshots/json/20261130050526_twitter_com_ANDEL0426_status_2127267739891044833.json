@@ -1,0 +1,365 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2126672642228842496"
+      ],
+      "media_source_tweet_id": [
+        "2126700142640189504"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2127267739891044833",
+    "created_at": "2026-11-30T05:05:26.000Z",
+    "display_text_range": [
+      0,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T06:05:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127267739891044833"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1551261351347109888",
+          "start": 3,
+          "username": "TheBestqueenx"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/FddeHyNtZs",
+          "end": 52,
+          "expanded_url": "https://x.com/TheBestqueenx/status/2126700142640189504/video/1",
+          "media_key": "13_2126672642228842496",
+          "start": 29,
+          "url": "https://t.co/FddeHyNtZs"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127267739891044833",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2126672642228842496"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4985
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126700142640189504",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @TheBestqueenx: Cats! ❤️😂 https://t.co/FddeHyNtZs"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 212718,
+        "height": 1280,
+        "media_key": "13_2126672642228842496",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2126672642228842496/img/lc9SrqZd9I7l9iwZ.jpg",
+        "public_metrics": {
+          "view_count": 1213964
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126672642228842496/vid/avc1/320x568/t6nBiFc-v68lrs9J.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126672642228842496/vid/avc1/480x852/wVOR2D20Hu4bFNTT.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126672642228842496/vid/avc1/720x1280/_p42iHaGTjYel6t8.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2126672642228842496/pl/AdtED3Ioc1LBYKJg.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2126672642228842496"
+          ],
+          "media_source_tweet_id": [
+            "2126700142640189504"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2127267739891044833",
+        "created_at": "2026-11-30T05:05:26.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T06:05:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127267739891044833"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1551261351347109888",
+              "start": 3,
+              "username": "TheBestqueenx"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/FddeHyNtZs",
+              "end": 52,
+              "expanded_url": "https://x.com/TheBestqueenx/status/2126700142640189504/video/1",
+              "media_key": "13_2126672642228842496",
+              "start": 29,
+              "url": "https://t.co/FddeHyNtZs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127267739891044833",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2126672642228842496"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4985
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126700142640189504",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @TheBestqueenx: Cats! ❤️😂 https://t.co/FddeHyNtZs"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2126672642228842496"
+          ]
+        },
+        "author_id": "1551261351347109888",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2126700142640189504",
+        "created_at": "2026-11-28T15:30:00.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T16:30:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126700142640189504"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/FddeHyNtZs",
+              "end": 33,
+              "expanded_url": "https://x.com/TheBestqueenx/status/2126700142640189504/video/1",
+              "media_key": "13_2126672642228842496",
+              "start": 10,
+              "url": "https://t.co/FddeHyNtZs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126700142640189504",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2126672642228842496"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8553,
+          "impression_count": 2001038,
+          "like_count": 50132,
+          "quote_count": 127,
+          "reply_count": 123,
+          "retweet_count": 4985
+        },
+        "reply_settings": "everyone",
+        "text": "Cats! ❤️😂 https://t.co/FddeHyNtZs"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2127267739891044833",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2349,
+          "following_count": 1106,
+          "like_count": 7778,
+          "listed_count": 2,
+          "media_count": 458,
+          "tweet_count": 4195
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-07-24T17:41:50.000Z",
+        "description": "Female / technology and science in humor/ DM for paid partnership.",
+        "id": "1551261351347109888",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2127211143102185835",
+        "name": "The Best",
+        "pinned_tweet_id": "2127121460166590678",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106884195138035712/Ii7Sa12i_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1297564,
+          "following_count": 1,
+          "like_count": 13457,
+          "listed_count": 7002,
+          "media_count": 8058,
+          "tweet_count": 9811
+        },
+        "url": "",
+        "username": "TheBestqueenx",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

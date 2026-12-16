@@ -1,0 +1,341 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127555986617442305"
+      ],
+      "media_source_tweet_id": [
+        "2127555998265045147"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2128148944538714151",
+    "created_at": "2026-12-02T15:27:02.000Z",
+    "display_text_range": [
+      0,
+      70
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T16:27:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128148944538714151"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 26,
+          "start": 22,
+          "tag": "fnf"
+        },
+        {
+          "end": 45,
+          "start": 27,
+          "tag": "fridaynightfunkin"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1686545655089549312",
+          "start": 3,
+          "username": "Gada0rt"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/RWhPITTLYs",
+          "end": 70,
+          "expanded_url": "https://x.com/Gada0rt/status/2127555998265045147/photo/1",
+          "media_key": "3_2127555986617442305",
+          "start": 47,
+          "url": "https://t.co/RWhPITTLYs"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128148944538714151",
+    "lang": "und",
+    "media_metadata": [
+      {
+        "media_key": "3_2127555986617442305"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 129
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127555998265045147",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Gada0rt: 🔫  🧨 🔪\n\n(#fnf #fridaynightfunkin) https://t.co/RWhPITTLYs"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1650,
+        "media_key": "3_2127555986617442305",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYaY5cYWoAEq79j.jpg",
+        "width": 3650
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127555986617442305"
+          ],
+          "media_source_tweet_id": [
+            "2127555998265045147"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2128148944538714151",
+        "created_at": "2026-12-02T15:27:02.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T16:27:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128148944538714151"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 26,
+              "start": 22,
+              "tag": "fnf"
+            },
+            {
+              "end": 45,
+              "start": 27,
+              "tag": "fridaynightfunkin"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1686545655089549312",
+              "start": 3,
+              "username": "Gada0rt"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/RWhPITTLYs",
+              "end": 70,
+              "expanded_url": "https://x.com/Gada0rt/status/2127555998265045147/photo/1",
+              "media_key": "3_2127555986617442305",
+              "start": 47,
+              "url": "https://t.co/RWhPITTLYs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128148944538714151",
+        "lang": "und",
+        "media_metadata": [
+          {
+            "media_key": "3_2127555986617442305"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 129
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127555998265045147",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Gada0rt: 🔫  🧨 🔪\n\n(#fnf #fridaynightfunkin) https://t.co/RWhPITTLYs"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127555986617442305"
+          ]
+        },
+        "author_id": "1686545655089549312",
+        "conversation_id": "2127555998265045147",
+        "created_at": "2026-12-01T00:10:52.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T01:10:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127555998265045147"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 13,
+              "start": 9,
+              "tag": "fnf"
+            },
+            {
+              "end": 32,
+              "start": 14,
+              "tag": "fridaynightfunkin"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/RWhPITTLYs",
+              "end": 57,
+              "expanded_url": "https://x.com/Gada0rt/status/2127555998265045147/photo/1",
+              "media_key": "3_2127555986617442305",
+              "start": 34,
+              "url": "https://t.co/RWhPITTLYs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127555998265045147",
+        "lang": "und",
+        "media_metadata": [
+          {
+            "media_key": "3_2127555986617442305"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 122,
+          "impression_count": 4959,
+          "like_count": 881,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 129
+        },
+        "reply_settings": "everyone",
+        "text": "🔫  🧨 🔪\n\n(#fnf #fridaynightfunkin) https://t.co/RWhPITTLYs"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2128148944538714151",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2352,
+          "following_count": 1122,
+          "like_count": 7873,
+          "listed_count": 2,
+          "media_count": 466,
+          "tweet_count": 4283
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-02T01:13:25.000Z",
+        "description": "I draw shit (and sometimes I publish it here)",
+        "id": "1686545655089549312",
+        "is_identity_verified": false,
+        "location": "trash can",
+        "most_recent_tweet_id": "2128009440951504926",
+        "name": "Gadaort",
+        "pinned_tweet_id": "2120365709054136816",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1686545655089549312/1777396825",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060014871752646660/LtpCcDwq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 169,
+          "following_count": 164,
+          "like_count": 1692,
+          "listed_count": 0,
+          "media_count": 227,
+          "tweet_count": 1223
+        },
+        "url": "",
+        "username": "Gada0rt",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,393 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Popular Memes and Trends",
+          "id": "1046574503331909633",
+          "name": "Memes"
+        }
+      }
+    ],
+    "conversation_id": "2129075393223328171",
+    "created_at": "2026-12-05T04:48:24.000Z",
+    "display_text_range": [
+      0,
+      6
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T05:48:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2129075393223328171"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/joaotheanimato…",
+          "end": 30,
+          "expanded_url": "https://twitter.com/joaotheanimator/status/2128695916240785672",
+          "start": 7,
+          "url": "https://t.co/PZ5RCWj88F"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129075393223328171",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128695916240785672",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "几个卖保险的 https://t.co/PZ5RCWj88F"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 11750,
+        "height": 722,
+        "media_key": "13_2128695895751630848",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2128695895751630848/img/EB4Iso84FKSRUZZL.jpg",
+        "public_metrics": {
+          "view_count": 3352
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128695895751630848/vid/avc1/320x320/OZcknbdt2FjCTTBF.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128695895751630848/vid/avc1/480x480/jrWtkmkT9ph-jDra.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128695895751630848/vid/avc1/720x722/gbu1Lu1ayTM_jdaz.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2128695895751630848/pl/USIwpfvVcGzsJvmV.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Popular Memes and Trends",
+              "id": "1046574503331909633",
+              "name": "Memes"
+            }
+          }
+        ],
+        "conversation_id": "2129075393223328171",
+        "created_at": "2026-12-05T04:48:24.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T05:48:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129075393223328171"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/joaotheanimato…",
+              "end": 30,
+              "expanded_url": "https://twitter.com/joaotheanimator/status/2128695916240785672",
+              "start": 7,
+              "url": "https://t.co/PZ5RCWj88F"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129075393223328171",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128695916240785672",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "几个卖保险的 https://t.co/PZ5RCWj88F"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2128695895751630848"
+          ]
+        },
+        "author_id": "1459432227105026048",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Popular Memes and Trends",
+              "id": "1046574503331909633",
+              "name": "Memes"
+            }
+          }
+        ],
+        "conversation_id": "2128695916240785672",
+        "created_at": "2026-12-04T03:40:30.000Z",
+        "display_text_range": [
+          0,
+          171
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T04:40:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128695916240785672"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 62,
+              "start": 58,
+              "tag": "FNF"
+            },
+            {
+              "end": 81,
+              "start": 63,
+              "tag": "FridayNightFunkin"
+            },
+            {
+              "end": 95,
+              "start": 82,
+              "tag": "FNFBoyfriend"
+            },
+            {
+              "end": 110,
+              "start": 96,
+              "tag": "FNFGirlfriend"
+            },
+            {
+              "end": 119,
+              "start": 111,
+              "tag": "FNFPico"
+            },
+            {
+              "end": 128,
+              "start": 120,
+              "tag": "FNFNene"
+            },
+            {
+              "end": 140,
+              "start": 129,
+              "tag": "FNFDarnell"
+            },
+            {
+              "end": 146,
+              "start": 141,
+              "tag": "Meme"
+            },
+            {
+              "end": 156,
+              "start": 147,
+              "tag": "Trending"
+            },
+            {
+              "end": 171,
+              "start": 157,
+              "tag": "TrendingVideo"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/3WA682t4PH",
+              "end": 195,
+              "expanded_url": "https://x.com/JoaoTheAnimator/status/2128695916240785672/video/1",
+              "media_key": "13_2128695895751630848",
+              "start": 172,
+              "url": "https://t.co/3WA682t4PH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128695916240785672",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2128695895751630848"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 129,
+          "impression_count": 7788,
+          "like_count": 546,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 100
+        },
+        "reply_settings": "everyone",
+        "text": "Grow man with my suit and tie | Friday Night Funkin' Meme #FNF #FridayNightFunkin #FNFBoyfriend #FNFGirlfriend #FNFPico #FNFNene #FNFDarnell #Meme #Trending #TrendingVideo https://t.co/3WA682t4PH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2129075393223328171",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2645,
+          "following_count": 1131,
+          "like_count": 8143,
+          "listed_count": 2,
+          "media_count": 485,
+          "tweet_count": 4510
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-11-13T08:05:43.000Z",
+        "description": "A Brazilian dude who likes to draw arts and animations | Age: 21 | Birthday: July 23 2005",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@JoanTheAnimat…",
+                "end": 23,
+                "expanded_url": "https://www.youtube.com/@JoanTheAnimatorDude",
+                "start": 0,
+                "url": "https://t.co/gfjJXlh0Ur"
+              }
+            ]
+          }
+        },
+        "id": "1459432227105026048",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128695916240785672",
+        "name": "JoãoTheAnimatorDude",
+        "pinned_tweet_id": "2128098280898969900",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1459432227105026048/1796187789",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127991818445037568/qZzaFBV4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 356,
+          "following_count": 301,
+          "like_count": 59,
+          "listed_count": 1,
+          "media_count": 43,
+          "tweet_count": 84
+        },
+        "url": "https://t.co/gfjJXlh0Ur",
+        "username": "JoaoTheAnimator",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

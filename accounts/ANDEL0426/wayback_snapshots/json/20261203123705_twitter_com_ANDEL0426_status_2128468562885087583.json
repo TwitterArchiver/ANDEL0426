@@ -1,0 +1,297 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2128468562885087583",
+    "created_at": "2026-12-03T12:37:05.000Z",
+    "display_text_range": [
+      0,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T13:37:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2128468562885087583"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/andel0426/stat…",
+          "end": 37,
+          "expanded_url": "https://twitter.com/andel0426/status/2128147455288234088",
+          "start": 14,
+          "url": "https://t.co/QO3vvy3jDQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128468562885087583",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128147455288234088",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "这帖为啥这么多人看。好诡异 https://t.co/QO3vvy3jDQ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2128147429367386112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYiyz8UakAAgPki.jpg",
+        "width": 576
+      },
+      {
+        "height": 1024,
+        "media_key": "3_2128147429363220480",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYiyz8TbAAAva4g.jpg",
+        "width": 584
+      },
+      {
+        "height": 1024,
+        "media_key": "3_2128147429396713472",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYiyz8baEAAb0z1.jpg",
+        "width": 560
+      },
+      {
+        "height": 1024,
+        "media_key": "3_2128147429363212288",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYiyz8Ta4AA5NRE.jpg",
+        "width": 620
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2128468562885087583",
+        "created_at": "2026-12-03T12:37:05.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T13:37:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128468562885087583"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/andel0426/stat…",
+              "end": 37,
+              "expanded_url": "https://twitter.com/andel0426/status/2128147455288234088",
+              "start": 14,
+              "url": "https://t.co/QO3vvy3jDQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128468562885087583",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128147455288234088",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这帖为啥这么多人看。好诡异 https://t.co/QO3vvy3jDQ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128147429367386112",
+            "3_2128147429363220480",
+            "3_2128147429396713472",
+            "3_2128147429363212288"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2128147455288234088",
+        "created_at": "2026-12-02T15:21:07.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T16:21:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128147455288234088"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/tPii5qPT2j",
+              "end": 26,
+              "expanded_url": "https://x.com/ANDEL0426/status/2128147455288234088/photo/1",
+              "media_key": "3_2128147429367386112",
+              "start": 3,
+              "url": "https://t.co/tPii5qPT2j"
+            },
+            {
+              "display_url": "pic.x.com/tPii5qPT2j",
+              "end": 26,
+              "expanded_url": "https://x.com/ANDEL0426/status/2128147455288234088/photo/2",
+              "media_key": "3_2128147429363220480",
+              "start": 3,
+              "url": "https://t.co/tPii5qPT2j"
+            },
+            {
+              "display_url": "pic.x.com/tPii5qPT2j",
+              "end": 26,
+              "expanded_url": "https://x.com/ANDEL0426/status/2128147455288234088/photo/3",
+              "media_key": "3_2128147429396713472",
+              "start": 3,
+              "url": "https://t.co/tPii5qPT2j"
+            },
+            {
+              "display_url": "pic.x.com/tPii5qPT2j",
+              "end": 26,
+              "expanded_url": "https://x.com/ANDEL0426/status/2128147455288234088/photo/4",
+              "media_key": "3_2128147429363212288",
+              "start": 3,
+              "url": "https://t.co/tPii5qPT2j"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128147455288234088",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128147429367386112"
+          },
+          {
+            "media_key": "3_2128147429363220480"
+          },
+          {
+            "media_key": "3_2128147429396713472"
+          },
+          {
+            "media_key": "3_2128147429363212288"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 29,
+          "impression_count": 29680,
+          "like_count": 328,
+          "quote_count": 1,
+          "reply_count": 37,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "傻逼 https://t.co/tPii5qPT2j"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2128468562885087583",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2543,
+          "following_count": 1123,
+          "like_count": 7924,
+          "listed_count": 2,
+          "media_count": 470,
+          "tweet_count": 4346
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

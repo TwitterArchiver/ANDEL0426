@@ -1,0 +1,305 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2128186396334510080"
+      ],
+      "media_source_tweet_id": [
+        "2128186416278712776"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2128523558573965379",
+    "created_at": "2026-12-03T16:15:37.000Z",
+    "display_text_range": [
+      0,
+      73
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T17:15:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128523558573965379"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2063472440068485120",
+          "start": 3,
+          "username": "Picogirlng"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Dr635KtGkz",
+          "end": 73,
+          "expanded_url": "https://x.com/Picogirlng/status/2128186416278712776/photo/1",
+          "media_key": "3_2128186396334510080",
+          "start": 50,
+          "url": "https://t.co/Dr635KtGkz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128523558573965379",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2128186396334510080"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 99
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128186416278712776",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Picogirlng: Day1\n\nDraw Bf until week8 release https://t.co/Dr635KtGkz"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1620,
+        "media_key": "3_2128186396334510080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYjWQHlWUAA1BTn.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128186396334510080"
+          ],
+          "media_source_tweet_id": [
+            "2128186416278712776"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2128523558573965379",
+        "created_at": "2026-12-03T16:15:37.000Z",
+        "display_text_range": [
+          0,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T17:15:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128523558573965379"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2063472440068485120",
+              "start": 3,
+              "username": "Picogirlng"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Dr635KtGkz",
+              "end": 73,
+              "expanded_url": "https://x.com/Picogirlng/status/2128186416278712776/photo/1",
+              "media_key": "3_2128186396334510080",
+              "start": 50,
+              "url": "https://t.co/Dr635KtGkz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128523558573965379",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2128186396334510080"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 99
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128186416278712776",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Picogirlng: Day1\n\nDraw Bf until week8 release https://t.co/Dr635KtGkz"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128186396334510080"
+          ]
+        },
+        "author_id": "2063472440068485120",
+        "conversation_id": "2128186416278712776",
+        "created_at": "2026-12-02T17:55:56.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T18:55:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128186416278712776"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Dr635KtGkz",
+              "end": 57,
+              "expanded_url": "https://x.com/Picogirlng/status/2128186416278712776/photo/1",
+              "media_key": "3_2128186396334510080",
+              "start": 34,
+              "url": "https://t.co/Dr635KtGkz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128186416278712776",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2128186396334510080"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 69,
+          "impression_count": 3023,
+          "like_count": 623,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 99
+        },
+        "reply_settings": "everyone",
+        "text": "Day1\n\nDraw Bf until week8 release https://t.co/Dr635KtGkz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2128523558573965379",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2584,
+          "following_count": 1127,
+          "like_count": 8030,
+          "listed_count": 2,
+          "media_count": 475,
+          "tweet_count": 4419
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-07T04:11:02.000Z",
+        "description": "idk but I can draw Pico here as I want",
+        "id": "2063472440068485120",
+        "is_identity_verified": false,
+        "location": "NSFW? Idk",
+        "most_recent_tweet_id": "2128516801676103843",
+        "name": "Pico🆖",
+        "pinned_tweet_id": "2063719320975249729",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2063472440068485120/1796234390",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128187348869341184/SQF0wq6m_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 40,
+          "following_count": 56,
+          "like_count": 210,
+          "listed_count": 0,
+          "media_count": 11,
+          "tweet_count": 157
+        },
+        "url": "",
+        "username": "Picogirlng",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

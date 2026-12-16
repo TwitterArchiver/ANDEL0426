@@ -1,0 +1,249 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2131329017915814284",
+    "created_at": "2026-12-11T10:54:56.000Z",
+    "display_text_range": [
+      11,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T11:54:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131341960162206047"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2106290894404210688",
+          "start": 0,
+          "username": "kuuki_mp4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131341960162206047",
+    "in_reply_to_user_id": "2106290894404210688",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131329017915814284",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kuuki_mp4 我在意"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2131329017915814284",
+        "created_at": "2026-12-11T10:54:56.000Z",
+        "display_text_range": [
+          11,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T11:54:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131341960162206047"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2106290894404210688",
+              "start": 0,
+              "username": "kuuki_mp4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131341960162206047",
+        "in_reply_to_user_id": "2106290894404210688",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131329017915814284",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kuuki_mp4 我在意"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2106290894404210688",
+        "conversation_id": "2131329017915814284",
+        "created_at": "2026-12-11T10:03:30.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T11:03:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131329017915814284"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2131329017915814284",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 32,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "你們只會查看我的那則戀戀的推文\n我其他的推文都冇人在意😭😭😭😭"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2131341960162206047",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1796487446",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2623,
+          "following_count": 1135,
+          "like_count": 8469,
+          "listed_count": 2,
+          "media_count": 514,
+          "tweet_count": 4790
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-03T07:53:21.000Z",
+        "description": "ＡＳＥＸＵＡＬ｜ＮＯＮ−ＢＩＮＡＲＹ\n\nalt\n@kuukiwfn\nxxxx content: @kuuki_sex",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 33,
+                "start": 24,
+                "username": "kuukiwfn"
+              },
+              {
+                "end": 58,
+                "start": 48,
+                "username": "kuuki_sex"
+              }
+            ]
+          }
+        },
+        "id": "2106290894404210688",
+        "is_identity_verified": false,
+        "location": "キミの心",
+        "most_recent_tweet_id": "2131339102050299905",
+        "name": "✟ kuuki ✟",
+        "pinned_tweet_id": "2128895443635773840",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2106290894404210688/1796143210",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128495832718839808/AolCi_b1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 144,
+          "following_count": 132,
+          "like_count": 7054,
+          "listed_count": 0,
+          "media_count": 352,
+          "tweet_count": 1490
+        },
+        "url": "",
+        "username": "kuuki_mp4",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

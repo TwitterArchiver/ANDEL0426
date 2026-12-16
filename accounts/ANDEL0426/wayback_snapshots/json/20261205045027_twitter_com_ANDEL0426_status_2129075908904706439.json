@@ -1,0 +1,294 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2129075908904706439",
+    "created_at": "2026-12-05T04:50:27.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T05:50:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129075908904706439"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1259084005204471808",
+          "start": 3,
+          "username": "ImaginatorDX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129075908904706439",
+    "lang": "fr",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 101
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128822793190162710",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ImaginatorDX: Je pense que j’ai assez de poses pour bf, si vous avez d’autres poses pour gf, n’hésitez pas à me dire. Car la j’ai pu d’…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 772,
+        "media_key": "3_2128822049950896128",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYsYYB1XkAAVNNI.jpg",
+        "width": 1090
+      },
+      {
+        "height": 702,
+        "media_key": "3_2128822074479157248",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYsYZdNXIAAAwAX.jpg",
+        "width": 1317
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2129075908904706439",
+        "created_at": "2026-12-05T04:50:27.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T05:50:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129075908904706439"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1259084005204471808",
+              "start": 3,
+              "username": "ImaginatorDX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129075908904706439",
+        "lang": "fr",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 101
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128822793190162710",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ImaginatorDX: Je pense que j’ai assez de poses pour bf, si vous avez d’autres poses pour gf, n’hésitez pas à me dire. Car la j’ai pu d’…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128822049950896128",
+            "3_2128822074479157248"
+          ]
+        },
+        "author_id": "1259084005204471808",
+        "conversation_id": "2128822793190162710",
+        "created_at": "2026-12-04T12:04:40.000Z",
+        "display_text_range": [
+          0,
+          132
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T13:04:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128822793190162710"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/VDqygqmUtE",
+              "end": 156,
+              "expanded_url": "https://x.com/ImaginatorDX/status/2128822793190162710/photo/1",
+              "media_key": "3_2128822049950896128",
+              "start": 133,
+              "url": "https://t.co/VDqygqmUtE"
+            },
+            {
+              "display_url": "pic.x.com/VDqygqmUtE",
+              "end": 156,
+              "expanded_url": "https://x.com/ImaginatorDX/status/2128822793190162710/photo/2",
+              "media_key": "3_2128822074479157248",
+              "start": 133,
+              "url": "https://t.co/VDqygqmUtE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128822793190162710",
+        "lang": "fr",
+        "media_metadata": [
+          {
+            "media_key": "3_2128822049950896128"
+          },
+          {
+            "media_key": "3_2128822074479157248"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 305,
+          "impression_count": 12472,
+          "like_count": 872,
+          "quote_count": 1,
+          "reply_count": 8,
+          "retweet_count": 101
+        },
+        "reply_settings": "everyone",
+        "text": "Je pense que j’ai assez de poses pour bf, si vous avez d’autres poses pour gf, n’hésitez pas à me dire. Car la j’ai pu d’inspi mdr🖌️ https://t.co/VDqygqmUtE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2129075908904706439",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2645,
+          "following_count": 1131,
+          "like_count": 8145,
+          "listed_count": 2,
+          "media_count": 485,
+          "tweet_count": 4511
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-05-09T11:33:41.000Z",
+        "description": "Un mec de 26ans qui est Artiste, Spriter, Animateur, Musicien Débutant, Modder et Romhacker\nCréateur de Pokémon Cyber Titanium, Dexite Mod et FNF: Voyage Musclé",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/florianDX",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/florianDX",
+                "start": 0,
+                "url": "https://t.co/ZHcPtBbE3P"
+              }
+            ]
+          }
+        },
+        "id": "1259084005204471808",
+        "is_identity_verified": false,
+        "location": "Nichonville (69), LA FRONCE",
+        "most_recent_tweet_id": "2128965937273745737",
+        "name": "FlorianDX 🇫🇷",
+        "pinned_tweet_id": "2105260300064919697",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1259084005204471808/1794262467",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119915267006283777/uOvDF_R7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3641,
+          "following_count": 54,
+          "like_count": 194745,
+          "listed_count": 15,
+          "media_count": 2022,
+          "tweet_count": 4443
+        },
+        "url": "https://t.co/ZHcPtBbE3P",
+        "username": "ImaginatorDX",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

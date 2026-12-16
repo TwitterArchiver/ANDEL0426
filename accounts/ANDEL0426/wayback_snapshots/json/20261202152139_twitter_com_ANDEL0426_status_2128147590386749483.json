@@ -1,0 +1,373 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2128061160977248256"
+      ],
+      "media_source_tweet_id": [
+        "2128061166312464704"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2128147590386749483",
+    "created_at": "2026-12-02T15:21:39.000Z",
+    "display_text_range": [
+      0,
+      96
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T16:21:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128147590386749483"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 18,
+          "start": 14,
+          "tag": "fnf"
+        },
+        {
+          "end": 37,
+          "start": 19,
+          "tag": "fridaynightfunkin"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1644627825570500609",
+          "start": 3,
+          "username": "ehhew041"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/6TV9BV2Lrl",
+          "end": 96,
+          "expanded_url": "https://x.com/ehhew041/status/2128061166312464704/photo/1",
+          "media_key": "3_2128061160977248256",
+          "start": 73,
+          "url": "https://t.co/6TV9BV2Lrl"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128147590386749483",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2128061160977248256"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 77
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128061166312464704",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ehhew041: #fnf #fridaynightfunkin \nI really haven't drawn at all.... https://t.co/6TV9BV2Lrl"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1110,
+        "media_key": "3_2128061160977248256",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYhkWdhasAA9EL1.jpg",
+        "width": 1552
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128061160977248256"
+          ],
+          "media_source_tweet_id": [
+            "2128061166312464704"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2128147590386749483",
+        "created_at": "2026-12-02T15:21:39.000Z",
+        "display_text_range": [
+          0,
+          96
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T16:21:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128147590386749483"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 18,
+              "start": 14,
+              "tag": "fnf"
+            },
+            {
+              "end": 37,
+              "start": 19,
+              "tag": "fridaynightfunkin"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1644627825570500609",
+              "start": 3,
+              "username": "ehhew041"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/6TV9BV2Lrl",
+              "end": 96,
+              "expanded_url": "https://x.com/ehhew041/status/2128061166312464704/photo/1",
+              "media_key": "3_2128061160977248256",
+              "start": 73,
+              "url": "https://t.co/6TV9BV2Lrl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128147590386749483",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2128061160977248256"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 77
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128061166312464704",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ehhew041: #fnf #fridaynightfunkin \nI really haven't drawn at all.... https://t.co/6TV9BV2Lrl"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128061160977248256"
+          ]
+        },
+        "author_id": "1644627825570500609",
+        "conversation_id": "2128061166312464704",
+        "created_at": "2026-12-02T09:38:14.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T10:38:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128061166312464704"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 4,
+              "start": 0,
+              "tag": "fnf"
+            },
+            {
+              "end": 23,
+              "start": 5,
+              "tag": "fridaynightfunkin"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/6TV9BV2Lrl",
+              "end": 82,
+              "expanded_url": "https://x.com/ehhew041/status/2128061166312464704/photo/1",
+              "media_key": "3_2128061160977248256",
+              "start": 59,
+              "url": "https://t.co/6TV9BV2Lrl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128061166312464704",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2128061160977248256"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 49,
+          "impression_count": 2384,
+          "like_count": 430,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 77
+        },
+        "reply_settings": "everyone",
+        "text": "#fnf #fridaynightfunkin \nI really haven't drawn at all.... https://t.co/6TV9BV2Lrl"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2128147590386749483",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2352,
+          "following_count": 1122,
+          "like_count": 7872,
+          "listed_count": 2,
+          "media_count": 466,
+          "tweet_count": 4282
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-04-08T09:07:09.000Z",
+        "description": "🇰🇷 she/her | Im ehhew ᵒᴥᵒ ᶅ @ehnghew\n#late_night_funkin | #FNF_Pentagram_AU",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 55,
+                "start": 37,
+                "tag": "late_night_funkin"
+              },
+              {
+                "end": 75,
+                "start": 58,
+                "tag": "FNF_Pentagram_AU"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 36,
+                "start": 28,
+                "username": "ehnghew"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ehhew041.straw.page",
+                "end": 23,
+                "expanded_url": "https://ehhew041.straw.page",
+                "start": 0,
+                "url": "https://t.co/SWbEyOXV3a"
+              }
+            ]
+          }
+        },
+        "id": "1644627825570500609",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128121224253583408",
+        "name": "애휴",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1644627825570500609/1790288199",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124889890429313024/0v6zZzQH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4025,
+          "following_count": 364,
+          "like_count": 13443,
+          "listed_count": 5,
+          "media_count": 594,
+          "tweet_count": 10411
+        },
+        "url": "https://t.co/SWbEyOXV3a",
+        "username": "ehhew041",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

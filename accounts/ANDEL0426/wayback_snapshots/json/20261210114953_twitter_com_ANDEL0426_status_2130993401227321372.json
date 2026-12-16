@@ -1,0 +1,328 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2130497185443926016"
+      ],
+      "media_source_tweet_id": [
+        "2130497212983693433"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2130993401227321372",
+    "created_at": "2026-12-10T11:49:53.000Z",
+    "display_text_range": [
+      0,
+      47
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T12:49:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130993401227321372"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1977702669507874816",
+          "start": 3,
+          "username": "OMGa123456"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/P05mR0RxQk",
+          "end": 47,
+          "expanded_url": "https://x.com/OMGa123456/status/2130497212983693433/video/1",
+          "media_key": "13_2130497185443926016",
+          "start": 24,
+          "url": "https://t.co/P05mR0RxQk"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130993401227321372",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2130497185443926016"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 177
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130497212983693433",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @OMGa123456: 圣诞节我们来了 https://t.co/P05mR0RxQk"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 12538,
+        "height": 1092,
+        "media_key": "13_2130497185443926016",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2130497185443926016/img/2QNQhX78bxcWEcWT.jpg",
+        "public_metrics": {
+          "view_count": 22889
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130497185443926016/vid/avc1/320x606/xxUcPvFAUZGvYZyu.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130497185443926016/vid/avc1/480x910/_3Q-0lZJ66pksONm.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130497185443926016/vid/avc1/576x1092/h4xO-PFAixXJfDU5.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2130497185443926016/pl/UkK5pT0raDl9fniu.m3u8?v=cfc"
+          }
+        ],
+        "width": 576
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2130497185443926016"
+          ],
+          "media_source_tweet_id": [
+            "2130497212983693433"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2130993401227321372",
+        "created_at": "2026-12-10T11:49:53.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T12:49:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130993401227321372"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1977702669507874816",
+              "start": 3,
+              "username": "OMGa123456"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/P05mR0RxQk",
+              "end": 47,
+              "expanded_url": "https://x.com/OMGa123456/status/2130497212983693433/video/1",
+              "media_key": "13_2130497185443926016",
+              "start": 24,
+              "url": "https://t.co/P05mR0RxQk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130993401227321372",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2130497185443926016"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 177
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130497212983693433",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @OMGa123456: 圣诞节我们来了 https://t.co/P05mR0RxQk"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2130497185443926016"
+          ]
+        },
+        "author_id": "1977702669507874816",
+        "conversation_id": "2130497212983693433",
+        "created_at": "2026-12-09T02:58:12.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T03:58:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130497212983693433"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/P05mR0RxQk",
+              "end": 31,
+              "expanded_url": "https://x.com/OMGa123456/status/2130497212983693433/video/1",
+              "media_key": "13_2130497185443926016",
+              "start": 8,
+              "url": "https://t.co/P05mR0RxQk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130497212983693433",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2130497185443926016"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 52,
+          "impression_count": 55286,
+          "like_count": 1119,
+          "quote_count": 8,
+          "reply_count": 22,
+          "retweet_count": 177
+        },
+        "reply_settings": "everyone",
+        "text": "圣诞节我们来了 https://t.co/P05mR0RxQk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2130993401227321372",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1796487446",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2628,
+          "following_count": 1134,
+          "like_count": 8364,
+          "listed_count": 2,
+          "media_count": 510,
+          "tweet_count": 4701
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-13T11:47:36.000Z",
+        "description": "04 女//正处于一个探索自己的时期//Queen者自Queen🙄🪭",
+        "id": "1977702669507874816",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130978388118753678",
+        "name": "好吃好吃真好吃",
+        "pinned_tweet_id": "2129453790856364202",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1977702669507874816/1764864801",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2014461233752342528/5W1uQmvh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1684,
+          "following_count": 194,
+          "like_count": 13060,
+          "listed_count": 1,
+          "media_count": 176,
+          "tweet_count": 3341
+        },
+        "url": "",
+        "username": "OMGa123456",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

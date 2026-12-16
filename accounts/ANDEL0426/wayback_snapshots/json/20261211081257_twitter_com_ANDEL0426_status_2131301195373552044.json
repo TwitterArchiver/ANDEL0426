@@ -1,0 +1,337 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2131155130892582912"
+      ],
+      "media_source_tweet_id": [
+        "2131155146906452311"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2131301195373552044",
+    "created_at": "2026-12-11T08:12:57.000Z",
+    "display_text_range": [
+      0,
+      71
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T09:12:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131301195373552044"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1902317839895388160",
+          "start": 3,
+          "username": "a3gleseeker"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/MGubAIgJ8f",
+          "end": 71,
+          "expanded_url": "https://x.com/a3gleseeker/status/2131155146906452311/photo/1",
+          "media_key": "16_2131155130892582912",
+          "start": 48,
+          "url": "https://t.co/MGubAIgJ8f"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131301195373552044",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "16_2131155130892582912"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1404
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131155146906452311",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @a3gleseeker: theres really zero need for ai https://t.co/MGubAIgJ8f"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 560,
+        "media_key": "16_2131155130892582912",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HZNiTNoagAAfrjF.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HZNiTNoagAAfrjF.mp4"
+          }
+        ],
+        "width": 560
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2131155130892582912"
+          ],
+          "media_source_tweet_id": [
+            "2131155146906452311"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2131301195373552044",
+        "created_at": "2026-12-11T08:12:57.000Z",
+        "display_text_range": [
+          0,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T09:12:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131301195373552044"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1902317839895388160",
+              "start": 3,
+              "username": "a3gleseeker"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/MGubAIgJ8f",
+              "end": 71,
+              "expanded_url": "https://x.com/a3gleseeker/status/2131155146906452311/photo/1",
+              "media_key": "16_2131155130892582912",
+              "start": 48,
+              "url": "https://t.co/MGubAIgJ8f"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131301195373552044",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "16_2131155130892582912"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1404
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131155146906452311",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @a3gleseeker: theres really zero need for ai https://t.co/MGubAIgJ8f"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2131155130892582912"
+          ]
+        },
+        "author_id": "1902317839895388160",
+        "conversation_id": "2131155146906452311",
+        "created_at": "2026-12-10T22:32:36.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T23:32:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131155146906452311"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/MGubAIgJ8f",
+              "end": 54,
+              "expanded_url": "https://x.com/a3gleseeker/status/2131155146906452311/photo/1",
+              "media_key": "16_2131155130892582912",
+              "start": 31,
+              "url": "https://t.co/MGubAIgJ8f"
+            },
+            {
+              "display_url": "x.com/WXOOXXM/status…",
+              "end": 78,
+              "expanded_url": "https://twitter.com/WXOOXXM/status/2131041132142555162",
+              "start": 55,
+              "url": "https://t.co/A8a8eXagZ8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131155146906452311",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "16_2131155130892582912"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1490,
+          "impression_count": 123007,
+          "like_count": 13219,
+          "quote_count": 6,
+          "reply_count": 36,
+          "retweet_count": 1404
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131041132142555162",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "theres really zero need for ai https://t.co/MGubAIgJ8f https://t.co/A8a8eXagZ8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2131301195373552044",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1796487446",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2624,
+          "following_count": 1135,
+          "like_count": 8441,
+          "listed_count": 2,
+          "media_count": 512,
+          "tweet_count": 4766
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-19T11:14:59.000Z",
+        "description": "inconsistent 2hu, pm, s;g art\n\n~~~ ♡\nkagiyama hina is so moe\nbanner by @/yuevika",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ko-fi.com/a3gleseeker",
+                "end": 23,
+                "expanded_url": "https://ko-fi.com/a3gleseeker",
+                "start": 0,
+                "url": "https://t.co/dhX0Z4dzvu"
+              }
+            ]
+          }
+        },
+        "id": "1902317839895388160",
+        "is_identity_verified": false,
+        "location": "great youkai forest",
+        "most_recent_tweet_id": "2131157404113129806",
+        "name": "umbrie",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1902317839895388160/1795409064",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126689715411980288/4lSBqeZa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3049,
+          "following_count": 23,
+          "like_count": 1197,
+          "listed_count": 3,
+          "media_count": 168,
+          "tweet_count": 445
+        },
+        "url": "https://t.co/dhX0Z4dzvu",
+        "username": "a3gleseeker",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

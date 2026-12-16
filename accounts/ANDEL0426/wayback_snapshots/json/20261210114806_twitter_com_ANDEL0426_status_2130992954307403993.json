@@ -1,0 +1,316 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2130581120962211840"
+      ],
+      "media_source_tweet_id": [
+        "2130581125462655016"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2130992954307403993",
+    "created_at": "2026-12-10T11:48:06.000Z",
+    "display_text_range": [
+      0,
+      47
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T12:48:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130992954307403993"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1984231649144647680",
+          "start": 3,
+          "username": "smok3tower"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/a6E1UEDdai",
+          "end": 47,
+          "expanded_url": "https://x.com/smok3tower/status/2130581125462655016/photo/1",
+          "media_key": "3_2130581120962211840",
+          "start": 24,
+          "url": "https://t.co/a6E1UEDdai"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130992954307403993",
+    "lang": "ko",
+    "media_metadata": [
+      {
+        "media_key": "3_2130581120962211840"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 56
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130581125462655016",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @smok3tower: 이것저것많구나 https://t.co/a6E1UEDdai"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1262,
+        "media_key": "3_2130581120962211840",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZFYPcAbMAAkPkC.jpg",
+        "width": 1418
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130581120962211840"
+          ],
+          "media_source_tweet_id": [
+            "2130581125462655016"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2130992954307403993",
+        "created_at": "2026-12-10T11:48:06.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T12:48:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130992954307403993"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1984231649144647680",
+              "start": 3,
+              "username": "smok3tower"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/a6E1UEDdai",
+              "end": 47,
+              "expanded_url": "https://x.com/smok3tower/status/2130581125462655016/photo/1",
+              "media_key": "3_2130581120962211840",
+              "start": 24,
+              "url": "https://t.co/a6E1UEDdai"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130992954307403993",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "3_2130581120962211840"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 56
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130581125462655016",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @smok3tower: 이것저것많구나 https://t.co/a6E1UEDdai"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130581120962211840"
+          ]
+        },
+        "author_id": "1984231649144647680",
+        "conversation_id": "2130581125462655016",
+        "created_at": "2026-12-09T08:31:39.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T09:31:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130581125462655016"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/a6E1UEDdai",
+              "end": 31,
+              "expanded_url": "https://x.com/smok3tower/status/2130581125462655016/photo/1",
+              "media_key": "3_2130581120962211840",
+              "start": 8,
+              "url": "https://t.co/a6E1UEDdai"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130581125462655016",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "3_2130581120962211840"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 33,
+          "impression_count": 2917,
+          "like_count": 256,
+          "quote_count": 2,
+          "reply_count": 18,
+          "retweet_count": 56
+        },
+        "reply_settings": "everyone",
+        "text": "이것저것많구나 https://t.co/a6E1UEDdai"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2130992954307403993",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1796487446",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2628,
+          "following_count": 1134,
+          "like_count": 8362,
+          "listed_count": 2,
+          "media_count": 510,
+          "tweet_count": 4700
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-31T12:11:20.000Z",
+        "description": "",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "spin-spin.com/Ourspecialplace",
+                "end": 23,
+                "expanded_url": "https://spin-spin.com/Ourspecialplace",
+                "start": 0,
+                "url": "https://t.co/mB7Jq5gkvT"
+              }
+            ]
+          }
+        },
+        "id": "1984231649144647680",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130769398411805027",
+        "name": "Drakenfox",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1984231649144647680/1761914885",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122492148939669505/YFoLMLfW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 595,
+          "following_count": 71,
+          "like_count": 734,
+          "listed_count": 0,
+          "media_count": 219,
+          "tweet_count": 470
+        },
+        "url": "https://t.co/mB7Jq5gkvT",
+        "username": "smok3tower",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

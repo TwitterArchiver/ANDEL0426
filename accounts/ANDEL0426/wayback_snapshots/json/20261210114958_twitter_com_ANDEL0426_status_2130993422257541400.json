@@ -1,0 +1,444 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2130630153512591360"
+      ],
+      "media_source_tweet_id": [
+        "2130630161586668023"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1390782787301494785",
+          "name": "Touhou Project"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1390782787301494785",
+          "name": "Touhou Project"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1403427158953922560",
+          "name": "Shooting games"
+        }
+      }
+    ],
+    "conversation_id": "2130993422257541400",
+    "created_at": "2026-12-10T11:49:58.000Z",
+    "display_text_range": [
+      0,
+      65
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T12:49:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130993422257541400"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 34,
+          "start": 24,
+          "tag": "東方Project"
+        },
+        {
+          "end": 41,
+          "start": 35,
+          "tag": "十六夜咲夜"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 17,
+          "id": "702413979914731520",
+          "start": 3,
+          "username": "sora_phikageq"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/XfCwdKcOSe",
+          "end": 65,
+          "expanded_url": "https://x.com/sora_phikageq/status/2130630161586668023/photo/1",
+          "media_key": "3_2130630153512591360",
+          "start": 42,
+          "url": "https://t.co/XfCwdKcOSe"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130993422257541400",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2130630153512591360"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 261
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130630161586668023",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @sora_phikageq: 咲夜さん\n#東方Project #十六夜咲夜 https://t.co/XfCwdKcOSe"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2000,
+        "media_key": "3_2130630153512591360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZGE1gfaoAA096P.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130630153512591360"
+          ],
+          "media_source_tweet_id": [
+            "2130630161586668023"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1390782787301494785",
+              "name": "Touhou Project"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1390782787301494785",
+              "name": "Touhou Project"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1403427158953922560",
+              "name": "Shooting games"
+            }
+          }
+        ],
+        "conversation_id": "2130993422257541400",
+        "created_at": "2026-12-10T11:49:58.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T12:49:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130993422257541400"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 34,
+              "start": 24,
+              "tag": "東方Project"
+            },
+            {
+              "end": 41,
+              "start": 35,
+              "tag": "十六夜咲夜"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 17,
+              "id": "702413979914731520",
+              "start": 3,
+              "username": "sora_phikageq"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/XfCwdKcOSe",
+              "end": 65,
+              "expanded_url": "https://x.com/sora_phikageq/status/2130630161586668023/photo/1",
+              "media_key": "3_2130630153512591360",
+              "start": 42,
+              "url": "https://t.co/XfCwdKcOSe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130993422257541400",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2130630153512591360"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 261
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130630161586668023",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @sora_phikageq: 咲夜さん\n#東方Project #十六夜咲夜 https://t.co/XfCwdKcOSe"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130630153512591360"
+          ]
+        },
+        "author_id": "702413979914731520",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1390782787301494785",
+              "name": "Touhou Project"
+            }
+          }
+        ],
+        "conversation_id": "2130630161586668023",
+        "created_at": "2026-12-09T11:46:30.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T12:46:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130630161586668023"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 15,
+              "start": 5,
+              "tag": "東方Project"
+            },
+            {
+              "end": 22,
+              "start": 16,
+              "tag": "十六夜咲夜"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/XfCwdKcOSe",
+              "end": 46,
+              "expanded_url": "https://x.com/sora_phikageq/status/2130630161586668023/photo/1",
+              "media_key": "3_2130630153512591360",
+              "start": 23,
+              "url": "https://t.co/XfCwdKcOSe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130630161586668023",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2130630153512591360"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 178,
+          "impression_count": 9446,
+          "like_count": 1562,
+          "quote_count": 3,
+          "reply_count": 12,
+          "retweet_count": 261
+        },
+        "reply_settings": "everyone",
+        "text": "咲夜さん\n#東方Project #十六夜咲夜 https://t.co/XfCwdKcOSe"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2130993422257541400",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1796487446",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2628,
+          "following_count": 1134,
+          "like_count": 8364,
+          "listed_count": 2,
+          "media_count": 510,
+          "tweet_count": 4702
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-02-24T08:45:17.000Z",
+        "description": "東方＆創作メインでお絵描きしてます。自由気ままに活動してます。 成人済。 自創作タグ #空色空間\nskeb▶︎ https://t.co/XuDjPtpdLI",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 48,
+                "start": 43,
+                "tag": "空色空間"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "skeb.jp/@sora_phikageq",
+                "end": 79,
+                "expanded_url": "https://skeb.jp/@sora_phikageq",
+                "start": 56,
+                "url": "https://t.co/XuDjPtpdLI"
+              }
+            ]
+          }
+        },
+        "id": "702413979914731520",
+        "is_identity_verified": false,
+        "location": "ぴょんぴょんアイランド🏝",
+        "most_recent_tweet_id": "2130990763953861043",
+        "name": "ヒカゲ@Skeb募集中",
+        "pinned_tweet_id": "2130630161586668023",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/702413979914731520/1777719034",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2050175305852329985/RV3hp0ni_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2476,
+          "following_count": 958,
+          "like_count": 75712,
+          "listed_count": 41,
+          "media_count": 3260,
+          "tweet_count": 39859
+        },
+        "url": "",
+        "username": "sora_phikageq",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

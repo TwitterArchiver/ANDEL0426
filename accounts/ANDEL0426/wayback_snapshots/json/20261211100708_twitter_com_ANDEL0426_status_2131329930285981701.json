@@ -1,0 +1,373 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2130927631755317248"
+      ],
+      "media_source_tweet_id": [
+        "2130927693470532063"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2131329930285981701",
+    "created_at": "2026-12-11T10:07:08.000Z",
+    "display_text_range": [
+      0,
+      62
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T11:07:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131329930285981701"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1919340433655644160",
+          "start": 3,
+          "username": "sakithecrab"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/GKPz6jeGs1",
+          "end": 62,
+          "expanded_url": "https://x.com/sakithecrab/status/2130927693470532063/photo/1",
+          "media_key": "3_2130927631755317248",
+          "start": 39,
+          "url": "https://t.co/GKPz6jeGs1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131329930285981701",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2130927631755317248"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 176
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130927693470532063",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @sakithecrab: well that aint right. https://t.co/GKPz6jeGs1"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 808,
+        "media_key": "3_2130927631755317248",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZKTZBTXEAACsWb.png",
+        "width": 723
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130927631755317248"
+          ],
+          "media_source_tweet_id": [
+            "2130927693470532063"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2131329930285981701",
+        "created_at": "2026-12-11T10:07:08.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T11:07:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131329930285981701"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1919340433655644160",
+              "start": 3,
+              "username": "sakithecrab"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/GKPz6jeGs1",
+              "end": 62,
+              "expanded_url": "https://x.com/sakithecrab/status/2130927693470532063/photo/1",
+              "media_key": "3_2130927631755317248",
+              "start": 39,
+              "url": "https://t.co/GKPz6jeGs1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131329930285981701",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2130927631755317248"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 176
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130927693470532063",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @sakithecrab: well that aint right. https://t.co/GKPz6jeGs1"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130927631755317248"
+          ]
+        },
+        "author_id": "1919340433655644160",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2130927693470532063",
+        "created_at": "2026-12-10T07:28:47.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T08:28:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130927693470532063"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/GKPz6jeGs1",
+              "end": 45,
+              "expanded_url": "https://x.com/sakithecrab/status/2130927693470532063/photo/1",
+              "media_key": "3_2130927631755317248",
+              "start": 22,
+              "url": "https://t.co/GKPz6jeGs1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130927693470532063",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2130927631755317248"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 218,
+          "impression_count": 10247,
+          "like_count": 1465,
+          "quote_count": 2,
+          "reply_count": 8,
+          "retweet_count": 176
+        },
+        "reply_settings": "everyone",
+        "text": "well that aint right. https://t.co/GKPz6jeGs1"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2131329930285981701",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1796487446",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2624,
+          "following_count": 1135,
+          "like_count": 8460,
+          "listed_count": 2,
+          "media_count": 514,
+          "tweet_count": 4779
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-05T10:36:50.000Z",
+        "description": "PFP BY @qArtii_\nBanner art by @scopsilk\n17 y/o",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 7,
+                "username": "qArtii_"
+              },
+              {
+                "end": 39,
+                "start": 30,
+                "username": "scopsilk"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "funkinbackstage.net",
+                "end": 23,
+                "expanded_url": "https://funkinbackstage.net/",
+                "start": 0,
+                "url": "https://t.co/ONBWWGLjCE"
+              }
+            ]
+          }
+        },
+        "id": "1919340433655644160",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131278646770049505",
+        "name": "saki",
+        "pinned_tweet_id": "2014088168992022753",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1919340433655644160/1786310245",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121591813353992192/m23nri-q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1366,
+          "following_count": 211,
+          "like_count": 5362,
+          "listed_count": 1,
+          "media_count": 117,
+          "tweet_count": 1284
+        },
+        "url": "https://t.co/ONBWWGLjCE",
+        "username": "sakithecrab",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

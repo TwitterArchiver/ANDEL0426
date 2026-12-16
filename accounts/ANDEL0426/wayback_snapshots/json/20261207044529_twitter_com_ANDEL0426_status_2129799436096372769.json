@@ -1,0 +1,288 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2129524746488574113",
+    "created_at": "2026-12-07T04:45:29.000Z",
+    "display_text_range": [
+      13,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T05:45:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129799436096372769"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1987445988626481152",
+          "start": 0,
+          "username": "aka_yun8964"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129799436096372769",
+    "in_reply_to_user_id": "1987445988626481152",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129524746488574113",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@aka_yun8964 你赢了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 861,
+        "media_key": "3_2129524738691379200",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY2Xd5YbMAAwVEO.jpg",
+        "width": 1685
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2129524746488574113",
+        "created_at": "2026-12-07T04:45:29.000Z",
+        "display_text_range": [
+          13,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T05:45:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129799436096372769"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1987445988626481152",
+              "start": 0,
+              "username": "aka_yun8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129799436096372769",
+        "in_reply_to_user_id": "1987445988626481152",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129524746488574113",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@aka_yun8964 你赢了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129524738691379200"
+          ]
+        },
+        "author_id": "1987445988626481152",
+        "conversation_id": "2129524746488574113",
+        "created_at": "2026-12-06T10:33:58.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T11:33:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129524746488574113"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/oQbBPYLxOT",
+              "end": 45,
+              "expanded_url": "https://x.com/aka_yun8964/status/2129524746488574113/photo/1",
+              "media_key": "3_2129524738691379200",
+              "start": 22,
+              "url": "https://t.co/oQbBPYLxOT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129524746488574113",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129524738691379200"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 6046,
+          "like_count": 117,
+          "quote_count": 0,
+          "reply_count": 11,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "招笑了，怕不是不知道东方之前因为什么起家的 https://t.co/oQbBPYLxOT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2129799436096372769",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1796487446",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2644,
+          "following_count": 1132,
+          "like_count": 8245,
+          "listed_count": 2,
+          "media_count": 501,
+          "tweet_count": 4599
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-09T09:04:18.000Z",
+        "description": "FtX /poly/pan  术力口/百合/车万/pjsk/泛科幻 /日麻\n反出生主义 /intp/有NSFW内容和转发/follow≠endorse\n幽冥组的另一半：@Youmu_Reunion \n好妹妹：@RyousangataRei 好姐姐：@ShizukiMinori  \nqpr:@twilightmisty2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 98,
+                "start": 84,
+                "username": "Youmu_Reunion"
+              },
+              {
+                "end": 119,
+                "start": 104,
+                "username": "RyousangataRei"
+              },
+              {
+                "end": 138,
+                "start": 124,
+                "username": "ShizukiMinori"
+              },
+              {
+                "end": 160,
+                "start": 145,
+                "username": "twilightmisty2"
+              }
+            ]
+          }
+        },
+        "id": "1987445988626481152",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129798365068304884",
+        "name": "装男娘勾引8964i女被发现没有几把后怒打睾酮后被男同喜欢上了发现我没几把后感慨我要是有几把就好了",
+        "pinned_tweet_id": "2126722101298311397",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1987445988626481152/1795189065",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076687500924559360/zVUoTjaw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 694,
+          "following_count": 838,
+          "like_count": 26350,
+          "listed_count": 0,
+          "media_count": 74,
+          "tweet_count": 4809
+        },
+        "url": "",
+        "username": "aka_yun8964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

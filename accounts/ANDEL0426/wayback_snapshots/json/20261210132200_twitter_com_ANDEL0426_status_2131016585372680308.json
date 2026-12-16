@@ -1,0 +1,344 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2130756303295528960"
+      ],
+      "media_source_tweet_id": [
+        "2130756389966651718"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2131016585372680308",
+    "created_at": "2026-12-10T13:22:00.000Z",
+    "display_text_range": [
+      0,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T14:22:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131016585372680308"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "3014850291",
+          "start": 3,
+          "username": "kataya_mine"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/8zHDoyIjgX",
+          "end": 40,
+          "expanded_url": "https://x.com/kataya_mine/status/2130756389966651718/photo/1",
+          "media_key": "3_2130756303295528960",
+          "start": 17,
+          "url": "https://t.co/8zHDoyIjgX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131016585372680308",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2130756303295528960"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 279
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130756389966651718",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kataya_mine: https://t.co/8zHDoyIjgX"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 650,
+        "media_key": "3_2130756303295528960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZH3kZDawAA6iKD.png",
+        "width": 631
+      },
+      {
+        "height": 337,
+        "media_key": "3_2130756324116049920",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZH3lmnasAAEl5N.png",
+        "width": 246
+      },
+      {
+        "height": 325,
+        "media_key": "3_2130756359427911680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZH3nqKa8AAQ_rM.png",
+        "width": 276
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130756303295528960"
+          ],
+          "media_source_tweet_id": [
+            "2130756389966651718"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2131016585372680308",
+        "created_at": "2026-12-10T13:22:00.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T14:22:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131016585372680308"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "3014850291",
+              "start": 3,
+              "username": "kataya_mine"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/8zHDoyIjgX",
+              "end": 40,
+              "expanded_url": "https://x.com/kataya_mine/status/2130756389966651718/photo/1",
+              "media_key": "3_2130756303295528960",
+              "start": 17,
+              "url": "https://t.co/8zHDoyIjgX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131016585372680308",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2130756303295528960"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 279
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130756389966651718",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kataya_mine: https://t.co/8zHDoyIjgX"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130756303295528960",
+            "3_2130756324116049920",
+            "3_2130756359427911680"
+          ]
+        },
+        "author_id": "3014850291",
+        "conversation_id": "2130756389966651718",
+        "created_at": "2026-12-09T20:08:05.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T21:08:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130756389966651718"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/8zHDoyIjgX",
+              "end": 23,
+              "expanded_url": "https://x.com/kataya_mine/status/2130756389966651718/photo/1",
+              "media_key": "3_2130756303295528960",
+              "start": 0,
+              "url": "https://t.co/8zHDoyIjgX"
+            },
+            {
+              "display_url": "pic.x.com/8zHDoyIjgX",
+              "end": 23,
+              "expanded_url": "https://x.com/kataya_mine/status/2130756389966651718/photo/2",
+              "media_key": "3_2130756324116049920",
+              "start": 0,
+              "url": "https://t.co/8zHDoyIjgX"
+            },
+            {
+              "display_url": "pic.x.com/8zHDoyIjgX",
+              "end": 23,
+              "expanded_url": "https://x.com/kataya_mine/status/2130756389966651718/photo/3",
+              "media_key": "3_2130756359427911680",
+              "start": 0,
+              "url": "https://t.co/8zHDoyIjgX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130756389966651718",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2130756303295528960"
+          },
+          {
+            "media_key": "3_2130756324116049920"
+          },
+          {
+            "media_key": "3_2130756359427911680"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 515,
+          "impression_count": 24337,
+          "like_count": 3925,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 279
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/8zHDoyIjgX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2131016585372680308",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1796487446",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2628,
+          "following_count": 1134,
+          "like_count": 8380,
+          "listed_count": 2,
+          "media_count": 510,
+          "tweet_count": 4718
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-02-03T17:49:25.000Z",
+        "description": "rt多め",
+        "id": "3014850291",
+        "is_identity_verified": false,
+        "location": "広島",
+        "most_recent_tweet_id": "2131011465524236545",
+        "name": "まいん",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3014850291/1753010738",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1297959072906399745/VC_VHuy5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7497,
+          "following_count": 620,
+          "like_count": 93715,
+          "listed_count": 52,
+          "media_count": 1725,
+          "tweet_count": 73575
+        },
+        "url": "",
+        "username": "kataya_mine",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

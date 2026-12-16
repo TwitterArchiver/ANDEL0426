@@ -1,0 +1,262 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2128323143945404779",
+    "created_at": "2026-12-03T12:24:46.000Z",
+    "display_text_range": [
+      14,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T13:24:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128465465148334407"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2098600331265683456",
+          "start": 0,
+          "username": "_digitalward"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128465465148334407",
+    "in_reply_to_user_id": "2098600331265683456",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128463744401584538",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@_digitalward 你也萌喵"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2128323143945404779",
+        "created_at": "2026-12-03T12:24:46.000Z",
+        "display_text_range": [
+          14,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T13:24:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128465465148334407"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2098600331265683456",
+              "start": 0,
+              "username": "_digitalward"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128465465148334407",
+        "in_reply_to_user_id": "2098600331265683456",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128463744401584538",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@_digitalward 你也萌喵"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2098600331265683456",
+        "conversation_id": "2128323143945404779",
+        "created_at": "2026-12-03T12:17:56.000Z",
+        "display_text_range": [
+          11,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T13:17:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128463744401584538"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1782410129012670464",
+              "start": 0,
+              "username": "ANDEL0426"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128463744401584538",
+        "in_reply_to_user_id": "1782410129012670464",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128463258235666545",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ANDEL0426 可是老师真的好萌（（（"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2128465465148334407",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2537,
+          "following_count": 1122,
+          "like_count": 7916,
+          "listed_count": 2,
+          "media_count": 470,
+          "tweet_count": 4341
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-12T02:32:34.000Z",
+        "description": "✚ ID | 電子療養室 ໒꒱\n医療系 X 天使界隈 X 電子天使\nY2K・無機質・夢核・儚さ\n旅行 | EDM | 音ゲー | 創作 | 日常\n淡い電子世界で生息中… よろしく...",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "SystemOnline.IO",
+                "end": 23,
+                "expanded_url": "http://SystemOnline.IO",
+                "start": 0,
+                "url": "https://t.co/rx3yMkuwCK"
+              }
+            ]
+          }
+        },
+        "id": "2098600331265683456",
+        "is_identity_verified": false,
+        "location": "透明な記憶を保存する場所。",
+        "most_recent_tweet_id": "2128463744401584538",
+        "name": "電子療養室 ໒꒱",
+        "pinned_tweet_id": "2125680399267623144",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2098600331265683456/1795636779",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126698627087396864/9p3iNM16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 176,
+          "following_count": 219,
+          "like_count": 407,
+          "listed_count": 0,
+          "media_count": 56,
+          "tweet_count": 576
+        },
+        "url": "https://t.co/rx3yMkuwCK",
+        "username": "_digitalward",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

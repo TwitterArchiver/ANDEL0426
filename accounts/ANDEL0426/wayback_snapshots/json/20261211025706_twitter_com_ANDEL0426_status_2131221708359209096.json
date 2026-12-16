@@ -1,0 +1,311 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2130883639366037504"
+      ],
+      "media_source_tweet_id": [
+        "2130886001623204062"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2131221708359209096",
+    "created_at": "2026-12-11T02:57:06.000Z",
+    "display_text_range": [
+      0,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T03:57:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131221708359209096"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1450893562686541824",
+          "start": 3,
+          "username": "KK404error"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/5X5ZIMqnrp",
+          "end": 49,
+          "expanded_url": "https://x.com/KK404error/status/2130886001623204062/photo/1",
+          "media_key": "16_2130883639366037504",
+          "start": 26,
+          "url": "https://t.co/5X5ZIMqnrp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131221708359209096",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "16_2130883639366037504"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 431
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130886001623204062",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @KK404error: 这小玩意谁研究的呢 https://t.co/5X5ZIMqnrp"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 540,
+        "media_key": "16_2130883639366037504",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HZJrYU4asAAZysV.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HZJrYU4asAAZysV.mp4"
+          }
+        ],
+        "width": 960
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2130883639366037504"
+          ],
+          "media_source_tweet_id": [
+            "2130886001623204062"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2131221708359209096",
+        "created_at": "2026-12-11T02:57:06.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T03:57:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131221708359209096"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1450893562686541824",
+              "start": 3,
+              "username": "KK404error"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/5X5ZIMqnrp",
+              "end": 49,
+              "expanded_url": "https://x.com/KK404error/status/2130886001623204062/photo/1",
+              "media_key": "16_2130883639366037504",
+              "start": 26,
+              "url": "https://t.co/5X5ZIMqnrp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131221708359209096",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "16_2130883639366037504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 431
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130886001623204062",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @KK404error: 这小玩意谁研究的呢 https://t.co/5X5ZIMqnrp"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2130883639366037504"
+          ]
+        },
+        "author_id": "1450893562686541824",
+        "conversation_id": "2130886001623204062",
+        "created_at": "2026-12-10T04:43:07.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T05:43:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130886001623204062"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/5X5ZIMqnrp",
+              "end": 33,
+              "expanded_url": "https://x.com/KK404error/status/2130886001623204062/photo/1",
+              "media_key": "16_2130883639366037504",
+              "start": 10,
+              "url": "https://t.co/5X5ZIMqnrp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130886001623204062",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "16_2130883639366037504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 730,
+          "impression_count": 83079,
+          "like_count": 9053,
+          "quote_count": 3,
+          "reply_count": 19,
+          "retweet_count": 431
+        },
+        "reply_settings": "everyone",
+        "text": "这小玩意谁研究的呢 https://t.co/5X5ZIMqnrp"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2131221708359209096",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1796487446",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2627,
+          "following_count": 1136,
+          "like_count": 8416,
+          "listed_count": 2,
+          "media_count": 510,
+          "tweet_count": 4747
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-10-20T18:36:02.000Z",
+        "description": "叫我KK就好，或者你更喜欢叫卡玛／石头爱好者／偏头痛易感／OCPD／尼古homo／粥批／月丑／邦批会吐出很多以上游戏的meme\n\nJe veux la gloire à mes genoux",
+        "id": "1450893562686541824",
+        "is_identity_verified": false,
+        "location": "十一万四千五百一十四米",
+        "most_recent_tweet_id": "2131221227822071930",
+        "name": "Karma·Kaslana",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1450893562686541824/1756150342",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2035518449146056704/w7UGd6OR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13515,
+          "following_count": 5446,
+          "like_count": 83550,
+          "listed_count": 22,
+          "media_count": 1827,
+          "tweet_count": 41512
+        },
+        "url": "",
+        "username": "KK404error",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

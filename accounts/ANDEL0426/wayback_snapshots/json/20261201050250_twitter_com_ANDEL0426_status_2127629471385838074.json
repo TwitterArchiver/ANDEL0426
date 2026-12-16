@@ -1,0 +1,323 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2127629471385838074",
+    "created_at": "2026-12-01T05:02:50.000Z",
+    "display_text_range": [
+      0,
+      125
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T06:02:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127629471385838074"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1159716395069800448",
+          "start": 3,
+          "username": "ABB6160"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pet-the-cat.pages.dev",
+          "end": 45,
+          "expanded_url": "https://pet-the-cat.pages.dev",
+          "start": 22,
+          "status": 200,
+          "unwound_url": "https://pet-the-cat.pages.dev",
+          "url": "https://t.co/j4YsMnKuf8"
+        },
+        {
+          "display_url": "play.liyue.io/filament/",
+          "end": 79,
+          "expanded_url": "https://play.liyue.io/filament/",
+          "start": 56,
+          "status": 200,
+          "title": "Filament · 织物实验室",
+          "unwound_url": "https://play.liyue.io/filament/",
+          "url": "https://t.co/6QWA7CHckf"
+        },
+        {
+          "description": "女菩萨 — X (Twitter) 关注列表精选画廊与全量博主归档系统",
+          "display_url": "nv-pu-sa.pages.dev",
+          "end": 113,
+          "expanded_url": "https://nv-pu-sa.pages.dev",
+          "start": 90,
+          "status": 200,
+          "title": "女菩萨 · X 博主精选画廊",
+          "unwound_url": "https://nv-pu-sa.pages.dev",
+          "url": "https://t.co/ykXkXtdMIr"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127629471385838074",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 443
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127377597596418194",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ABB6160: 一个摸咪咪的网站\nhttps://t.co/j4YsMnKuf8\n\n一个摸腿腿的游戏\nhttps://t.co/6QWA7CHckf\n\n一个看穴穴的网址\nhttps://t.co/ykXkXtdMIr\n\n不要谢我，我是好人！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2127629471385838074",
+        "created_at": "2026-12-01T05:02:50.000Z",
+        "display_text_range": [
+          0,
+          125
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T06:02:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127629471385838074"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1159716395069800448",
+              "start": 3,
+              "username": "ABB6160"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pet-the-cat.pages.dev",
+              "end": 45,
+              "expanded_url": "https://pet-the-cat.pages.dev",
+              "start": 22,
+              "status": 200,
+              "unwound_url": "https://pet-the-cat.pages.dev",
+              "url": "https://t.co/j4YsMnKuf8"
+            },
+            {
+              "display_url": "play.liyue.io/filament/",
+              "end": 79,
+              "expanded_url": "https://play.liyue.io/filament/",
+              "start": 56,
+              "status": 200,
+              "title": "Filament · 织物实验室",
+              "unwound_url": "https://play.liyue.io/filament/",
+              "url": "https://t.co/6QWA7CHckf"
+            },
+            {
+              "description": "女菩萨 — X (Twitter) 关注列表精选画廊与全量博主归档系统",
+              "display_url": "nv-pu-sa.pages.dev",
+              "end": 113,
+              "expanded_url": "https://nv-pu-sa.pages.dev",
+              "start": 90,
+              "status": 200,
+              "title": "女菩萨 · X 博主精选画廊",
+              "unwound_url": "https://nv-pu-sa.pages.dev",
+              "url": "https://t.co/ykXkXtdMIr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127629471385838074",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 443
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127377597596418194",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ABB6160: 一个摸咪咪的网站\nhttps://t.co/j4YsMnKuf8\n\n一个摸腿腿的游戏\nhttps://t.co/6QWA7CHckf\n\n一个看穴穴的网址\nhttps://t.co/ykXkXtdMIr\n\n不要谢我，我是好人！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1159716395069800448",
+        "conversation_id": "2127377597596418194",
+        "created_at": "2026-11-30T12:21:58.000Z",
+        "display_text_range": [
+          0,
+          112
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T13:21:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127377597596418194"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pet-the-cat.pages.dev",
+              "end": 32,
+              "expanded_url": "https://pet-the-cat.pages.dev",
+              "start": 9,
+              "status": 200,
+              "unwound_url": "https://pet-the-cat.pages.dev",
+              "url": "https://t.co/j4YsMnKuf8"
+            },
+            {
+              "display_url": "play.liyue.io/filament/",
+              "end": 66,
+              "expanded_url": "https://play.liyue.io/filament/",
+              "start": 43,
+              "status": 200,
+              "title": "Filament · 织物实验室",
+              "unwound_url": "https://play.liyue.io/filament/",
+              "url": "https://t.co/6QWA7CHckf"
+            },
+            {
+              "description": "女菩萨 — X (Twitter) 关注列表精选画廊与全量博主归档系统",
+              "display_url": "nv-pu-sa.pages.dev",
+              "end": 100,
+              "expanded_url": "https://nv-pu-sa.pages.dev",
+              "start": 77,
+              "status": 200,
+              "title": "女菩萨 · X 博主精选画廊",
+              "unwound_url": "https://nv-pu-sa.pages.dev",
+              "url": "https://t.co/ykXkXtdMIr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127377597596418194",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 15507,
+          "impression_count": 1827429,
+          "like_count": 10266,
+          "quote_count": 46,
+          "reply_count": 62,
+          "retweet_count": 443
+        },
+        "reply_settings": "everyone",
+        "text": "一个摸咪咪的网站\nhttps://t.co/j4YsMnKuf8\n\n一个摸腿腿的游戏\nhttps://t.co/6QWA7CHckf\n\n一个看穴穴的网址\nhttps://t.co/ykXkXtdMIr\n\n不要谢我，我是好人！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2127629471385838074",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2349,
+          "following_count": 1105,
+          "like_count": 7808,
+          "listed_count": 2,
+          "media_count": 458,
+          "tweet_count": 4219
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-08-09T06:41:49.000Z",
+        "description": "AI学习ing |励志段子手|\n金融投资略懂 亿 点\n在对的方向坚持长期主义\n🫵早点睡觉",
+        "id": "1159716395069800448",
+        "is_identity_verified": false,
+        "location": "Scotland, United Kingdom",
+        "most_recent_tweet_id": "2127611559153385634",
+        "name": "炸鱼薯条",
+        "pinned_tweet_id": "2127377597596418194",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1159716395069800448/1654817512",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113130485392293888/1SXzbDyk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9831,
+          "following_count": 5606,
+          "like_count": 6928,
+          "listed_count": 7,
+          "media_count": 222,
+          "tweet_count": 7149
+        },
+        "url": "",
+        "username": "ABB6160",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

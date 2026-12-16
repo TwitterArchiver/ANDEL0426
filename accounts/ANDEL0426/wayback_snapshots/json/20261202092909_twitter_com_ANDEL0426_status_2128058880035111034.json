@@ -1,0 +1,325 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127898074362298368"
+      ],
+      "media_source_tweet_id": [
+        "2127898089117921483"
+      ]
+    },
+    "author_id": "1782410129012670464",
+    "conversation_id": "2128058880035111034",
+    "created_at": "2026-12-02T09:29:09.000Z",
+    "display_text_range": [
+      0,
+      66
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T10:29:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128058880035111034"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 42,
+          "start": 28,
+          "tag": "東方絵描きさんと繋がりたい"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1895589695591174144",
+          "start": 3,
+          "username": "yukkuri176978"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/cxPmZvONHP",
+          "end": 66,
+          "expanded_url": "https://x.com/yukkuri176978/status/2127898089117921483/photo/1",
+          "media_key": "3_2127898074362298368",
+          "start": 43,
+          "url": "https://t.co/cxPmZvONHP"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128058880035111034",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2127898074362298368"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 59
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127898089117921483",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @yukkuri176978: 再掲\n十六夜咲夜\n＃東方絵描きさんと繋がりたい https://t.co/cxPmZvONHP"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3000,
+        "media_key": "3_2127898074362298368",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYfQBkiaQAACdKA.jpg",
+        "width": 2250
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127898074362298368"
+          ],
+          "media_source_tweet_id": [
+            "2127898089117921483"
+          ]
+        },
+        "author_id": "1782410129012670464",
+        "conversation_id": "2128058880035111034",
+        "created_at": "2026-12-02T09:29:09.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T10:29:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128058880035111034"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 42,
+              "start": 28,
+              "tag": "東方絵描きさんと繋がりたい"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1895589695591174144",
+              "start": 3,
+              "username": "yukkuri176978"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/cxPmZvONHP",
+              "end": 66,
+              "expanded_url": "https://x.com/yukkuri176978/status/2127898089117921483/photo/1",
+              "media_key": "3_2127898074362298368",
+              "start": 43,
+              "url": "https://t.co/cxPmZvONHP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128058880035111034",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2127898074362298368"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 59
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127898089117921483",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @yukkuri176978: 再掲\n十六夜咲夜\n＃東方絵描きさんと繋がりたい https://t.co/cxPmZvONHP"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127898074362298368"
+          ]
+        },
+        "author_id": "1895589695591174144",
+        "conversation_id": "2127898089117921483",
+        "created_at": "2026-12-01T22:50:13.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T23:50:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127898089117921483"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 23,
+              "start": 9,
+              "tag": "東方絵描きさんと繋がりたい"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/cxPmZvONHP",
+              "end": 47,
+              "expanded_url": "https://x.com/yukkuri176978/status/2127898089117921483/photo/1",
+              "media_key": "3_2127898074362298368",
+              "start": 24,
+              "url": "https://t.co/cxPmZvONHP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127898089117921483",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2127898074362298368"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 38,
+          "impression_count": 2229,
+          "like_count": 410,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 59
+        },
+        "reply_settings": "everyone",
+        "text": "再掲\n十六夜咲夜\n＃東方絵描きさんと繋がりたい https://t.co/cxPmZvONHP"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrS47"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2128058880035111034",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1791997297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2353,
+          "following_count": 1119,
+          "like_count": 7842,
+          "listed_count": 2,
+          "media_count": 464,
+          "tweet_count": 4258
+        },
+        "url": "https://t.co/HuZvfIrS47",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-28T21:41:04.000Z",
+        "description": "気ままに、息抜きに投稿　AI学習禁止\n絵を描くときは常に音楽聴いてます。(特にルナダイアルやフラワリングナイトアレンジ)\nアラスターみたいなおどけたサイコキャラが好き",
+        "id": "1895589695591174144",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127898089117921483",
+        "name": "Y",
+        "pinned_tweet_id": "2094182717223223713",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1895589695591174144/1754712505",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103399695062310912/ziBf5nyn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 125,
+          "following_count": 35,
+          "like_count": 1943,
+          "listed_count": 0,
+          "media_count": 49,
+          "tweet_count": 224
+        },
+        "url": "",
+        "username": "yukkuri176978",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

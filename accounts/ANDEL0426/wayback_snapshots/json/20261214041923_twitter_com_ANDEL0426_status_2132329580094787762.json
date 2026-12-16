@@ -1,0 +1,249 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1782410129012670464",
+    "conversation_id": "2132318830437519418",
+    "created_at": "2026-12-14T04:19:23.000Z",
+    "display_text_range": [
+      16,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T05:19:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132329580094787762"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2071941290108018688",
+          "start": 0,
+          "username": "ArthurMorg6ln4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132329580094787762",
+    "in_reply_to_user_id": "2071941290108018688",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132322327551766865",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ArthurMorg6ln4 假奶子"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782410129012670464",
+        "conversation_id": "2132318830437519418",
+        "created_at": "2026-12-14T04:19:23.000Z",
+        "display_text_range": [
+          16,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T05:19:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132329580094787762"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2071941290108018688",
+              "start": 0,
+              "username": "ArthurMorg6ln4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132329580094787762",
+        "in_reply_to_user_id": "2071941290108018688",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132322327551766865",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ArthurMorg6ln4 假奶子"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071941290108018688",
+        "conversation_id": "2132318830437519418",
+        "created_at": "2026-12-14T03:50:34.000Z",
+        "display_text_range": [
+          11,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T04:50:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132322327551766865"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1782410129012670464",
+              "start": 0,
+              "username": "ANDEL0426"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132322327551766865",
+        "in_reply_to_user_id": "1782410129012670464",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132318830437519418",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ANDEL0426 老大你不是说你是男的吗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "里@PoisonN8964\n绘画号@6_Yk7mA0_4d\n蓝勾100%回fo 互fo请私信",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 1,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 29,
+                "start": 17,
+                "username": "6_Yk7mA0_4d"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/andel04141/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/andel04141/pub",
+                "start": 0,
+                "url": "https://t.co/HuZvfIrkez"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2132329580094787762",
+        "name": "A(｡-_-｡)D",
+        "pinned_tweet_id": "2119768688811507948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1796487446",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2645,
+          "following_count": 1156,
+          "like_count": 8585,
+          "listed_count": 2,
+          "media_count": 534,
+          "tweet_count": 4910
+        },
+        "url": "https://t.co/HuZvfIrkez",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T12:58:24.000Z",
+        "description": "迷茫的香港大一生，进入币圈一个多月，目前翻了十倍，开始逐步建立自己的交易体系了\n在探索市场之余，我们不妨探索探索什么是诗歌，爱，以及生命\n回笼教教主，业余武术爱好者，华尔街之螂\n笔名：云哲",
+        "id": "2071941290108018688",
+        "is_identity_verified": true,
+        "location": "hk",
+        "most_recent_tweet_id": "2132327881242267924",
+        "name": "Arthur Morgan",
+        "pinned_tweet_id": "2130525656593346788",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072186188572868608/H6EaeVI9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1362,
+          "following_count": 2185,
+          "like_count": 46128,
+          "listed_count": 0,
+          "media_count": 234,
+          "tweet_count": 6550
+        },
+        "url": "",
+        "username": "ArthurMorg6ln4",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
